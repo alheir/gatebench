@@ -7483,7 +7483,7 @@
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "06559e04-d4f4-419c-ac6d-7d8d4427fb76")
     (property "Reference" "U12"
-      (at 129.54 116.84 0)
+      (at 129.54 101.6 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -7494,7 +7494,7 @@
     			)
     )
     (property "Value" "MCP6002"
-      (at 129.54 106.68 0)
+      (at 129.54 100.33 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -7669,7 +7669,7 @@
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "1e535e10-56b9-4284-aacd-4b2cb433d132")
     (property "Reference" "TP27"
-      (at 160.02 159.258 0)
+      (at 160.02 149.86 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -7679,7 +7679,7 @@
     			)
     )
     (property "Value" "GND_ANA"
-      (at 160.02 157.48 0)
+      (at 160.02 148.59 0)
       (show_name no)
       (do_not_autoplace no)
       (effects

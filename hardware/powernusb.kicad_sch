@@ -7604,7 +7604,7 @@
 		(dnp no)
 		(uuid "74d65742-0452-4b6b-83d7-d43833b3c168")
 		(property "Reference" "C7"
-			(at 111.76 138.4299 0)
+			(at 111.76 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7615,7 +7615,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 111.76 140.9699 0)
+			(at 111.76 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10548,7 +10548,7 @@
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "157d6f4c-45dc-41b7-99f5-227ad3db0e53")
     (property "Reference" "U4"
-      (at 123.19 139.065 0)
+      (at 127.0 132.08 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -10558,7 +10558,7 @@
     			)
     )
     (property "Value" "AMS1117-3.3"
-      (at 127 139.065 0)
+      (at 127.0 130.81 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -10626,7 +10626,7 @@
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "b16207d6-7ff3-43c6-8ee4-e7b0512bfbf6")
     (property "Reference" "U5"
-      (at 165.1 144.145 0)
+      (at 170.18 132.08 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -10637,7 +10637,7 @@
 				)
     )
     (property "Value" "AP2112K-3.3"
-      (at 170.18 144.145 0)
+      (at 170.18 130.81 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -10707,25 +10707,25 @@
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "39e7af8d-5fd6-4946-9cdc-47c593c09ef4")
     (property "Reference" "C10"
-      (at 160.655 142.24 0)
+      (at 161.29 149.86 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
     )
     (property "Value" "1u"
-      (at 160.655 137.16 0)
+      (at 161.29 152.4 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify right)
 				)
     )
     (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -11043,31 +11043,33 @@
 		(at 175.26 138.43)
 		(uuid "179a263c-8c31-464a-b5f7-fd6087fa661a")
 	)
-  (symbol (lib_id "Device:R") (at 203.2 135.89 0) (unit 1)
+  (symbol (lib_id "Device:R") (at 210.82 135.89 0) (unit 1)
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "baff55e5-3b5b-454f-be69-b638c6430d19")
     (property "Reference" "R26"
-      (at 205.232 135.89 90)
+      (at 213.36 134.62 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
+				(justify left)
 					(font
 						(size 1.27 1.27)
 					)
 				)
     )
     (property "Value" "2k2"
-      (at 203.2 135.89 90)
+      (at 213.36 137.16 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
+				(justify left)
 					(font
 						(size 1.27 1.27)
 					)
 				)
     )
     (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-      (at 201.422 135.89 90)
+      (at 209.042 135.89 90)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11078,7 +11080,7 @@
 				)
     )
     (property "Datasheet" ""
-      (at 203.2 135.89 0)
+      (at 210.82 135.89 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11089,7 +11091,7 @@
 				)
     )
     (property "Description" "Resistor"
-      (at 203.2 135.89 0)
+      (at 210.82 135.89 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11111,7 +11113,7 @@
     )
   
 		(property "JLCPCB" "C4190"
-			(at 0 0 0)
+			(at 7.62 0 0)
 			(hide yes)
 			(effects
 				(font
@@ -11119,31 +11121,33 @@
 				)
 			)
 		))
-  (symbol (lib_id "Device:LED") (at 203.2 146.05 90) (unit 1)
+  (symbol (lib_id "Device:LED") (at 210.82 146.05 90) (unit 1)
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "2f99858b-38ce-42b9-bd37-80e32224c1d9")
     (property "Reference" "D8"
-      (at 205.74 146.05 0)
+      (at 217.17 144.78 90)
       (show_name no)
       (do_not_autoplace no)
       (effects
+				(justify left)
 					(font
 						(size 1.27 1.27)
 					)
 				)
     )
     (property "Value" "RED"
-      (at 200.66 146.05 0)
+      (at 217.17 147.32 90)
       (show_name no)
       (do_not_autoplace no)
       (effects
+				(justify left)
 					(font
 						(size 1.27 1.27)
 					)
 				)
     )
     (property "Footprint" "LED_SMD:LED_0805_2012Metric"
-      (at 203.2 146.05 0)
+      (at 210.82 146.05 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11154,7 +11158,7 @@
 				)
     )
     (property "Datasheet" ""
-      (at 203.2 146.05 0)
+      (at 210.82 146.05 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11165,7 +11169,7 @@
 				)
     )
     (property "Description" "Light emitting diode"
-      (at 203.2 146.05 0)
+      (at 210.82 146.05 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11187,7 +11191,7 @@
     )
   
 		(property "JLCPCB" "C84256"
-			(at 0 0 0)
+			(at 7.62 0 0)
 			(hide yes)
 			(effects
 				(font
@@ -11198,7 +11202,7 @@
 
 	(wire
 		(pts
-			(xy 203.2 139.7) (xy 203.2 142.24)
+			(xy 210.82 139.7) (xy 210.82 142.24)
 		)
 		(stroke
 			(width 0)
@@ -11208,7 +11212,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 149.86) (xy 203.2 152.4)
+			(xy 210.82 149.86) (xy 210.82 152.4)
 		)
 		(stroke
 			(width 0)
@@ -11216,11 +11220,11 @@
 		)
 		(uuid "c504178b-ce18-4827-a037-117b1c4dfa6e")
 	)
-  (symbol (lib_id "power:+3V3") (at 203.2 132.08 0) (unit 1)
+  (symbol (lib_id "power:+3V3") (at 210.82 132.08 0) (unit 1)
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "64fbefc7-bcf0-4e46-85b0-2399f99cef5b")
     (property "Reference" "#PWR0407"
-      (at 203.2 128.27 0)
+      (at 210.82 128.27 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11231,7 +11235,7 @@
 				)
     )
     (property "Value" "+3V3_ANA"
-      (at 203.2 135.636 0)
+      (at 210.82 128.27 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -11241,7 +11245,7 @@
 				)
     )
     (property "Footprint" ""
-      (at 203.2 132.08 0)
+      (at 210.82 132.08 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11252,7 +11256,7 @@
 				)
     )
     (property "Datasheet" ""
-      (at 203.2 132.08 0)
+      (at 210.82 132.08 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11263,7 +11267,7 @@
 				)
     )
     (property "Description" "Power symbol creates a global label with name \"+3V3\""
-      (at 203.2 132.08 0)
+      (at 210.82 132.08 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11283,11 +11287,11 @@
       )
     )
   )
-  (symbol (lib_id "power:GND") (at 203.2 152.4 0) (unit 1)
+  (symbol (lib_id "power:GND") (at 210.82 152.4 0) (unit 1)
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "664c312c-2b30-4b53-8f28-99ea20592804")
     (property "Reference" "#PWR0408"
-      (at 203.2 146.05 0)
+      (at 210.82 146.05 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11298,7 +11302,7 @@
 				)
     )
     (property "Value" "GND"
-      (at 203.2 148.59 0)
+      (at 210.82 156.21 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -11308,7 +11312,7 @@
 				)
     )
     (property "Footprint" ""
-      (at 203.2 152.4 0)
+      (at 210.82 152.4 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11319,7 +11323,7 @@
 				)
     )
     (property "Datasheet" ""
-      (at 203.2 152.4 0)
+      (at 210.82 152.4 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11330,7 +11334,7 @@
 				)
     )
     (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-      (at 203.2 152.4 0)
+      (at 210.82 152.4 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)

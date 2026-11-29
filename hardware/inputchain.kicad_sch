@@ -6743,7 +6743,7 @@
 		(dnp no)
 		(uuid "346b30ed-dd5f-43a2-8d68-cf0e6cfb721a")
 		(property "Reference" "RN1"
-			(at 46.482 172.974 0)
+			(at 40.64 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6753,7 +6753,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 46.482 174.752 0)
+			(at 40.64 166.36999999999998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -7556,7 +7556,7 @@
 		(dnp no)
 		(uuid "49bd70ef-d15d-4f74-9904-96fcc2965835")
 		(property "Reference" "R72"
-			(at 223.012 50.8 90)
+			(at 224.79 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7566,7 +7566,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 220.98 50.8 90)
+			(at 224.79 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7654,7 +7654,7 @@
 		(dnp no)
 		(uuid "b1f43cb0-058f-472f-96e6-50bc99cd491d")
 		(property "Reference" "U12"
-			(at 77.47 116.84 0)
+			(at 77.47 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7665,7 +7665,7 @@
 			)
 		)
 		(property "Value" "MCP6002"
-			(at 77.47 106.68 0)
+			(at 77.47 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7838,7 +7838,7 @@
 		(dnp no)
 		(uuid "839aaac3-e325-42cf-b167-b261e549ddb7")
 		(property "Reference" "C33"
-			(at 248.285 41.91 0)
+			(at 251.46 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7849,7 +7849,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 248.285 36.83 0)
+			(at 251.46 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8031,7 +8031,7 @@
 		(dnp no)
 		(uuid "e18e2c2e-586e-4a80-bd9d-8c1c3f55d693")
 		(property "Reference" "C38"
-			(at 55.88 160.02 0)
+			(at 55.88 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8042,7 +8042,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 55.88 165.1 0)
+			(at 55.88 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8121,7 +8121,7 @@
 		(dnp no)
 		(uuid "3132b550-c4e7-48b7-b135-768f9e5f5936")
 		(property "Reference" "R100"
-			(at 71.12 170.18 0)
+			(at 77.47 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8131,7 +8131,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 76.2 170.18 0)
+			(at 77.47 171.45000000000002 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8251,7 +8251,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb6a5ae0-108d-45b4-9f7f-b17ab2b2a543")
 		(property "Reference" "J10"
-			(at 99.06 143.51 0)
+			(at 99.06 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8261,7 +8261,7 @@
 			)
 		)
 		(property "Value" "AUDIO_OUT"
-			(at 99.06 146.05 0)
+			(at 99.06 146.04999999999998 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
