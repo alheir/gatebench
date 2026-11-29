@@ -2015,6 +2015,435 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x06"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x06"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x06_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 240.03 49.53)
@@ -2093,10 +2522,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed01a840-d138-4133-afd9-10c80ea55005")
-	)
-	(no_connect
-		(at 215.9 118.11)
-		(uuid "63847935-8a1b-4652-8092-7cca608f6fa9")
 	)
 	(wire
 		(pts
@@ -2230,13 +2655,23 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 39.37) (xy 240.03 44.45)
+			(xy 240.03 39.37) (xy 240.03 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "27754c9f-5bef-4146-9bc0-462cfd1ead52")
+	)
+	(wire
+		(pts
+			(xy 240.03 41.91) (xy 240.03 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e6cdda9-7d25-4195-b4b6-22ba93858e60")
 	)
 	(wire
 		(pts
@@ -2978,8 +3413,10 @@
 		)
 		(uuid "112713ea-21ad-421f-a0a8-122dda38ed21")
 	)
-	(label "KB_COL2"
+	(global_label "KB_COL2"
+		(shape bidirectional)
 		(at 110.49 38.1 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2987,6 +3424,17 @@
 			(justify left bottom)
 		)
 		(uuid "14a4a1a6-2ad7-4ce1-bbc4-5ea053083c73")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(label "595_1_TO_2"
 		(at 73.66 96.52 180)
@@ -3168,8 +3616,10 @@
 		)
 		(uuid "732ccbb6-9762-438e-80dc-d1d98fd3d592")
 	)
-	(label "KB_COL3"
+	(global_label "KB_COL3"
+		(shape bidirectional)
 		(at 110.49 40.64 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3177,6 +3627,17 @@
 			(justify left bottom)
 		)
 		(uuid "8391b887-ef14-41c5-b203-d961eac5ccb9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(label "SEG_CA2"
 		(at 81.28 172.72 0)
@@ -3338,8 +3799,10 @@
 		)
 		(uuid "e7461abc-f8bd-4509-8a55-984c1e1a0f5c")
 	)
-	(label "KB_COL4"
+	(global_label "KB_COL4"
+		(shape bidirectional)
 		(at 110.49 43.18 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3347,9 +3810,22 @@
 			(justify left bottom)
 		)
 		(uuid "ed6c3676-8067-44e5-92ef-0b3e65aa475f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
-	(label "KB_COL1"
+	(global_label "KB_COL1"
+		(shape bidirectional)
 		(at 110.49 35.56 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3357,6 +3833,17 @@
 			(justify left bottom)
 		)
 		(uuid "fb0adeec-061f-4ea2-804e-f1cbe67de8c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(global_label "SOUT_RCLK"
 		(shape input)
@@ -3708,6 +4195,15 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C5947"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "8-bit serial in/out Shift Register 3-State Outputs"
 			(at 205.74 105.41 0)
 			(hide yes)
@@ -3787,7 +4283,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04f834c7-7182-4b6c-b778-6509994a6f67")
-		(property "Reference" "R73"
+		(property "Reference" "R72"
 			(at 220.218 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3797,7 +4293,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "1k"
 			(at 224.79 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3840,7 +4336,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 224.79 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3860,7 +4356,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R73")
+					(reference "R72")
 					(unit 1)
 				)
 			)
@@ -3955,7 +4451,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0abfcbee-b1c5-4350-8600-13ed920e9e24")
-		(property "Reference" "R70"
+		(property "Reference" "R69"
 			(at 220.218 99.314 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3965,7 +4461,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "1k"
 			(at 224.79 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4008,7 +4504,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 224.79 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4028,7 +4524,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R70")
+					(reference "R69")
 					(unit 1)
 				)
 			)
@@ -4045,7 +4541,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11bc6c17-40ab-483d-ad22-cc08078399be")
-		(property "Reference" "R74"
+		(property "Reference" "R76"
 			(at 220.218 109.474 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4055,7 +4551,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "1k"
 			(at 224.79 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4098,7 +4594,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 224.79 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4118,7 +4614,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R74")
+					(reference "R76")
 					(unit 1)
 				)
 			)
@@ -4135,7 +4631,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bef92dd-0ee1-4769-ac80-7634b6e9ff18")
-		(property "Reference" "R72"
+		(property "Reference" "R71"
 			(at 220.218 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4145,7 +4641,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "1k"
 			(at 224.79 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4188,7 +4684,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 224.79 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4208,7 +4704,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R72")
+					(reference "R71")
 					(unit 1)
 				)
 			)
@@ -4225,7 +4721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21feda21-7c91-42c8-94c3-c7187f1c985c")
-		(property "Reference" "R65"
+		(property "Reference" "R55"
 			(at 220.218 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4235,7 +4731,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "2k2"
 			(at 224.79 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4278,7 +4774,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 224.79 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4298,7 +4794,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R65")
+					(reference "R55")
 					(unit 1)
 				)
 			)
@@ -4315,7 +4811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24dd844d-0cfc-4adb-bcdb-b95dd0ff7cae")
-		(property "Reference" "R66"
+		(property "Reference" "R56"
 			(at 220.218 48.514 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4325,7 +4821,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "2k2"
 			(at 224.79 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4368,7 +4864,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 224.79 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -4388,7 +4884,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R66")
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -4405,7 +4901,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "294c51ff-bfa3-4504-bdd3-d514853b1556")
-		(property "Reference" "LED4"
+		(property "Reference" "LED3"
 			(at 233.68 38.354 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4425,7 +4921,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4441,6 +4937,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2297"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4489,7 +4994,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "LED4")
+					(reference "LED3")
 					(unit 1)
 				)
 			)
@@ -4506,7 +5011,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ab75716-cb34-4f0d-90f2-520192ccbf1d")
-		(property "Reference" "R53"
+		(property "Reference" "R73"
 			(at 98.298 108.204 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4516,7 +5021,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 102.87 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4559,7 +5064,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 102.87 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4579,7 +5084,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R53")
+					(reference "R73")
 					(unit 1)
 				)
 			)
@@ -4596,7 +5101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c5e1042-8b14-49cf-9a34-f6b40b92a434")
-		(property "Reference" "R56"
+		(property "Reference" "R78"
 			(at 111.506 149.098 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4649,7 +5154,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 111.76 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -4669,7 +5174,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R56")
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -4706,7 +5211,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4722,6 +5227,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2296"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4787,7 +5301,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2cbd384f-214e-44cd-8571-8cb8edce2716")
-		(property "Reference" "R46"
+		(property "Reference" "R48"
 			(at 98.298 39.624 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4840,7 +5354,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22962"
 			(at 102.87 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4860,7 +5374,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R46")
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -4877,7 +5391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3332eca6-4997-44d3-a000-4aabad818e24")
-		(property "Reference" "R50"
+		(property "Reference" "R64"
 			(at 98.298 100.584 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4887,7 +5401,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 102.87 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4930,7 +5444,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 102.87 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4950,7 +5464,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R50")
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -4987,7 +5501,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5003,6 +5517,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2297"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5059,7 +5582,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 236.2028 41.9453 180)
+		(at 236.22 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5068,7 +5591,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ca9503a-5d83-4aec-a9f4-53574a60eade")
-		(property "Reference" "LED1"
+		(property "Reference" "LED4"
 			(at 233.6628 40.9293 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5088,8 +5611,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 236.2028 41.9453 0)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 236.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5100,7 +5623,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.2028 41.9453 0)
+			(at 236.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5110,8 +5633,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C2297"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Light emitting diode"
-			(at 236.2028 41.9453 0)
+			(at 236.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5122,7 +5654,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.2028 41.9453 0)
+			(at 236.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5133,7 +5665,7 @@
 			)
 		)
 		(property "LCSC Part #" "C12624"
-			(at 236.2028 41.9453 0)
+			(at 236.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5152,7 +5684,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "LED1")
+					(reference "LED4")
 					(unit 1)
 				)
 			)
@@ -5169,7 +5701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "406f83de-3c80-43d8-8f6b-176ec03bc2b9")
-		(property "Reference" "R54"
+		(property "Reference" "R74"
 			(at 98.298 110.744 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5179,7 +5711,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 102.87 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5222,7 +5754,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 102.87 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5242,7 +5774,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R54")
+					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -5493,7 +6025,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4731b7ce-5369-460f-b1b7-809bae2c4fd9")
-		(property "Reference" "R62"
+		(property "Reference" "R52"
 			(at 220.218 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5503,7 +6035,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "2k2"
 			(at 224.79 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5546,7 +6078,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 224.79 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -5566,7 +6098,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R62")
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -5622,6 +6154,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C5947"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5707,7 +6248,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a6647a0-0a5b-465b-8f92-b6dd09638d1c")
-		(property "Reference" "R69"
+		(property "Reference" "R68"
 			(at 220.218 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5717,7 +6258,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "1k"
 			(at 224.79 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,7 +6301,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 224.79 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5780,7 +6321,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R69")
+					(reference "R68")
 					(unit 1)
 				)
 			)
@@ -5797,7 +6338,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dc4dfa1-d277-482e-8a08-5017150e1b26")
-		(property "Reference" "R55"
+		(property "Reference" "R75"
 			(at 98.298 113.284 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5807,7 +6348,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 102.87 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5850,7 +6391,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 102.87 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5870,7 +6411,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R55")
+					(reference "R75")
 					(unit 1)
 				)
 			)
@@ -5887,7 +6428,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53dde684-baef-4eec-9a8a-f57527a0beb5")
-		(property "Reference" "R71"
+		(property "Reference" "R70"
 			(at 220.218 101.854 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5897,7 +6438,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "1k"
 			(at 224.79 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5940,7 +6481,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 224.79 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5960,7 +6501,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R71")
+					(reference "R70")
 					(unit 1)
 				)
 			)
@@ -6179,6 +6720,15 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C5947"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "8-bit serial in/out Shift Register 3-State Outputs"
 			(at 83.82 45.72 0)
 			(hide yes)
@@ -6278,7 +6828,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6294,6 +6844,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2296"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6379,7 +6938,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6395,6 +6954,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2296"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6460,7 +7028,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76848023-f88d-48ea-b586-fecaa3fea871")
-		(property "Reference" "R52"
+		(property "Reference" "R66"
 			(at 98.298 105.664 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6470,7 +7038,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 102.87 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6513,7 +7081,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 102.87 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6533,7 +7101,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R52")
+					(reference "R66")
 					(unit 1)
 				)
 			)
@@ -6573,7 +7141,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 125.73 149.225 0)
 			(hide yes)
 			(show_name no)
@@ -6596,6 +7164,15 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "JLCPCB" "C7420354"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23"
@@ -6660,7 +7237,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f9fb9d2-a372-4286-b52f-610f2d2fe5f4")
-		(property "Reference" "R57"
+		(property "Reference" "R80"
 			(at 111.506 169.418 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,7 +7290,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 111.76 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -6733,7 +7310,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R57")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -6773,7 +7350,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 158.75 182.245 0)
 			(hide yes)
 			(show_name no)
@@ -6796,6 +7373,15 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "JLCPCB" "C7420354"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23"
@@ -6939,7 +7525,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a5c03a0-cad5-4d99-bf32-711e70777ef9")
-		(property "Reference" "R60"
+		(property "Reference" "R50"
 			(at 220.218 33.274 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6949,7 +7535,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "2k2"
 			(at 224.79 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6992,7 +7578,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 224.79 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -7012,7 +7598,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R60")
+					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -7128,7 +7714,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7144,6 +7730,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2296"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7209,7 +7804,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f91c9ba-aa27-40c0-a5fa-a3dde738a180")
-		(property "Reference" "R51"
+		(property "Reference" "R65"
 			(at 98.298 103.124 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7219,7 +7814,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 102.87 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7262,7 +7857,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 102.87 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7282,7 +7877,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R51")
+					(reference "R65")
 					(unit 1)
 				)
 			)
@@ -7456,7 +8051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9162ab09-9af6-4527-9d18-8c0e686c548c")
-		(property "Reference" "R44"
+		(property "Reference" "R46"
 			(at 98.298 34.544 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7509,7 +8104,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22962"
 			(at 102.87 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7529,7 +8124,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R44")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -7546,7 +8141,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92a297df-a044-435e-9d65-3833275e541c")
-		(property "Reference" "R59"
+		(property "Reference" "R81"
 			(at 144.526 182.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7599,7 +8194,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 144.78 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -7619,7 +8214,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R59")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -7636,7 +8231,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96badc4f-527f-4fcf-b1db-6cec14fd1ed9")
-		(property "Reference" "R63"
+		(property "Reference" "R53"
 			(at 220.218 40.894 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7646,7 +8241,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "2k2"
 			(at 224.79 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7689,7 +8284,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 224.79 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7709,7 +8304,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R63")
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -7726,7 +8321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fe8cf08-8942-4a40-ad57-12ec5a300cbf")
-		(property "Reference" "R68"
+		(property "Reference" "R67"
 			(at 220.218 94.234 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7736,7 +8331,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "1k"
 			(at 224.79 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7779,7 +8374,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 224.79 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7799,7 +8394,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R68")
+					(reference "R67")
 					(unit 1)
 				)
 			)
@@ -7972,7 +8567,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4361fae-b6a3-4cb9-ba55-913f6c239566")
-		(property "Reference" "R61"
+		(property "Reference" "R51"
 			(at 220.218 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7982,7 +8577,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "2k2"
 			(at 224.79 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,7 +8620,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 224.79 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8045,7 +8640,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R61")
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -8141,7 +8736,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aaf2f520-09e4-46ae-b1f3-0887917c38b4")
-		(property "Reference" "R58"
+		(property "Reference" "R79"
 			(at 144.526 161.798 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8194,7 +8789,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 144.78 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -8214,7 +8809,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R58")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -8232,7 +8827,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b016d807-7780-481c-8be1-3822982fb7b7")
-		(property "Reference" "U5"
+		(property "Reference" "U9"
 			(at 53.34 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8324,7 +8919,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "U5")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -8420,7 +9015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b653f6c8-8dc5-4293-84f5-2de6c64fd797")
-		(property "Reference" "R47"
+		(property "Reference" "R49"
 			(at 98.298 42.164 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8473,7 +9068,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22962"
 			(at 102.87 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8493,7 +9088,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R47")
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -8608,7 +9203,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8624,6 +9219,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2297"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8787,7 +9391,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8803,6 +9407,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2297"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8868,7 +9481,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb34b206-73b6-4580-ae9b-ad7eef049a2a")
-		(property "Reference" "R75"
+		(property "Reference" "R77"
 			(at 220.218 112.014 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8878,7 +9491,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "1k"
 			(at 224.79 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8921,7 +9534,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 224.79 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -8941,7 +9554,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R75")
+					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -8978,7 +9591,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8994,6 +9607,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2296"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9137,7 +9759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c789ca90-556f-4e77-b35e-9fd8210d2489")
-		(property "Reference" "R49"
+		(property "Reference" "R63"
 			(at 98.298 98.044 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9147,7 +9769,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 102.87 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9190,7 +9812,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 102.87 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -9210,7 +9832,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R49")
+					(reference "R63")
 					(unit 1)
 				)
 			)
@@ -9227,7 +9849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8628f8a-39be-4ebf-a3f8-ab9ecbe0f2af")
-		(property "Reference" "R48"
+		(property "Reference" "R62"
 			(at 98.298 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9237,7 +9859,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 102.87 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9280,7 +9902,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 102.87 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9300,7 +9922,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R48")
+					(reference "R62")
 					(unit 1)
 				)
 			)
@@ -9317,7 +9939,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ceff1cdb-80e1-4f60-af86-c82c2d7da5ae")
-		(property "Reference" "R67"
+		(property "Reference" "R57"
 			(at 220.218 51.054 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9327,7 +9949,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "2k2"
 			(at 224.79 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9370,7 +9992,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 224.79 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9390,7 +10012,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R67")
+					(reference "R57")
 					(unit 1)
 				)
 			)
@@ -9486,7 +10108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5b7205a-5359-4607-88ab-1a6ff108016c")
-		(property "Reference" "R45"
+		(property "Reference" "R47"
 			(at 98.298 37.084 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9539,7 +10161,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22962"
 			(at 102.87 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9559,7 +10181,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R45")
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -9674,7 +10296,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9690,6 +10312,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2296"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9800,6 +10431,15 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C5947"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "8-bit serial in/out Shift Register 3-State Outputs"
 			(at 205.74 44.45 0)
 			(hide yes)
@@ -9879,7 +10519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e883b63d-f184-4e00-95e1-d49ed7890954")
-		(property "Reference" "R64"
+		(property "Reference" "R54"
 			(at 220.218 43.434 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9889,7 +10529,7 @@
 				)
 			)
 		)
-		(property "Value" "470"
+		(property "Value" "2k2"
 			(at 224.79 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9932,7 +10572,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C4190"
 			(at 224.79 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9952,7 +10592,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "R64")
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -9969,7 +10609,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8ec0e59-860a-40ac-99db-0390bf12b033")
-		(property "Reference" "LED2"
+		(property "Reference" "LED1"
 			(at 233.68 33.274 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9989,7 +10629,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -10005,6 +10645,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2297"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10053,7 +10702,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "LED2")
+					(reference "LED1")
 					(unit 1)
 				)
 			)
@@ -10169,7 +10818,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10185,6 +10834,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2296"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10348,7 +11006,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10364,6 +11022,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2296"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10430,7 +11097,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc3e0c6e-d4b5-4bb5-935b-794cec57356a")
-		(property "Reference" "Q3"
+		(property "Reference" "Q2"
 			(at 158.75 165.1001 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10452,7 +11119,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 158.75 161.925 0)
 			(hide yes)
 			(show_name no)
@@ -10475,6 +11142,15 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "JLCPCB" "C7420354"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23"
@@ -10522,7 +11198,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "Q3")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -10539,7 +11215,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd95b65e-a355-4c09-8cea-b1ded0308879")
-		(property "Reference" "LED3"
+		(property "Reference" "LED2"
 			(at 233.68 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10559,7 +11235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10575,6 +11251,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2297"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10623,7 +11308,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "LED3")
+					(reference "LED2")
 					(unit 1)
 				)
 			)
@@ -10660,7 +11345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 236.22 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10676,6 +11361,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C2297"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10742,7 +11436,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "feafbea0-6439-4099-8942-9bd530d76231")
-		(property "Reference" "Q2"
+		(property "Reference" "Q3"
 			(at 125.73 172.7201 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10764,7 +11458,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 125.73 169.545 0)
 			(hide yes)
 			(show_name no)
@@ -10787,6 +11481,15 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "JLCPCB" "C7420354"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, SOT-23"
@@ -10834,10 +11537,1571 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
-					(reference "Q2")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 260.35 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0838fb95-b46a-4155-a4e4-89372446bbac")
+		(property "Reference" "C23"
+			(at 257.81 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 262.89 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 261.315 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 260.35 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d0aa3c4-7b43-4a9e-9794-6f6ea4b7a3ab")
+		)
+		(pin "2"
+			(uuid "021e56d5-4220-4ec8-be56-18be9f870af9")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 266.7 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6fc60ba-827d-4c7f-99ca-a749ebeba117")
+		(property "Reference" "C24"
+			(at 264.16 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 269.24 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 267.665 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 266.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "698227e3-b629-44e2-a80f-f2b36c97eaf0")
+		)
+		(pin "2"
+			(uuid "34905aec-4ed4-476f-8ac6-0339273b68b9")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 273.05 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78422ac6-63c4-4bb4-bd6f-dc6c2fc58f08")
+		(property "Reference" "C25"
+			(at 270.51 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 275.59 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 274.015 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 273.05 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2448565-01c9-4279-b496-65eb6680a60e")
+		)
+		(pin "2"
+			(uuid "75640f1b-acf1-4aba-9c7d-6b519b903ebc")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 279.4 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "00240afe-c0ad-4534-baf2-5cfd47619ac1")
+		(property "Reference" "C26"
+			(at 276.86 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 281.94 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 280.365 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C14663"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 279.4 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b54fd00-ca68-4559-9147-70e674c6da11")
+		)
+		(pin "2"
+			(uuid "16f52206-bc80-45fb-8b8d-969890337b7f")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 260.35 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21bdd29c-61de-466c-9500-25e9c4b8bf73")
+		(property "Reference" "#PWR0301"
+			(at 260.35 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 260.35 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 260.35 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 260.35 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b438d863-37a4-469c-aa2a-aea2badfb430")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "#PWR0301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 266.7 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74b3be73-f610-43f3-bba7-4f031801301c")
+		(property "Reference" "#PWR0302"
+			(at 266.7 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 266.7 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 266.7 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c2d3eed-9a4e-48c4-939b-c99f96968cd4")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "#PWR0302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 273.05 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51f94bee-65da-41ba-bbd4-ef670f20fb1e")
+		(property "Reference" "#PWR0303"
+			(at 273.05 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 273.05 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 273.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bcd680c5-5a80-446e-8a82-6d61d37fc78a")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "#PWR0303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 279.4 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cfb5de02-d7b8-406a-b0a7-28d2cddd0bfd")
+		(property "Reference" "#PWR0304"
+			(at 279.4 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 279.4 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 279.4 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 279.4 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf719e16-ac0c-44f9-9630-52eaeedeabb7")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "#PWR0304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 260.35 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4bbbedf-0fc8-4ffe-9add-a99085e3b6b3")
+		(property "Reference" "#PWR0305"
+			(at 260.35 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 260.35 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 260.35 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 260.35 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b871635-0824-4904-9642-d226d14a261c")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "#PWR0305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 266.7 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc3cd697-8180-40c8-9c8e-9356478d2751")
+		(property "Reference" "#PWR0306"
+			(at 266.7 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 266.7 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 266.7 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7b59ba0-374e-4e13-b536-14c434d2a86e")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "#PWR0306")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 273.05 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "185131f7-b276-4b38-ba2b-1df7305aefac")
+		(property "Reference" "#PWR0307"
+			(at 273.05 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.05 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 273.05 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7184f31d-59b5-4f6f-95d2-023506191a5a")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "#PWR0307")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 279.4 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5b101e3-f6f4-49a1-8998-0260a9e2d3b7")
+		(property "Reference" "#PWR0308"
+			(at 279.4 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 279.4 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 279.4 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 279.4 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3d835e9-a759-4ffc-a2e7-a179271b7159")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "#PWR0308")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 152.4 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a35d871a-a593-4deb-915b-b11a1840d796")
+		(property "Reference" "R58"
+			(at 152.4 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 152.4 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 152.4 65.278 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C22775"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 152.4 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "540797f3-d98b-4c26-a938-f7deda39c2a6")
+		)
+		(pin "2"
+			(uuid "aadb6f64-9641-4197-ac90-c90c3e2511ff")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "R58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 152.4 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2dbb1b3e-30cc-4037-80c3-a5965d7d5129")
+		(property "Reference" "R59"
+			(at 152.4 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 152.4 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 152.4 72.898 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C22775"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 152.4 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6a96619-45b7-45fc-b711-8002d3516340")
+		)
+		(pin "2"
+			(uuid "6a3d6a5e-7e51-4214-9b24-479937deba47")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "R59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 152.4 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c50b2166-0ebe-493d-bf90-7afb3f717e2b")
+		(property "Reference" "R60"
+			(at 152.4 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 152.4 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 152.4 80.518 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C22775"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 152.4 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1a2db23-f6c8-486b-ad65-ff98993a6463")
+		)
+		(pin "2"
+			(uuid "ac82c543-2242-4d36-9f99-1b505a783ce0")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "R60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 152.4 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0fe58189-ff60-4dd5-9257-5e0c8975ec46")
+		(property "Reference" "R61"
+			(at 152.4 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 152.4 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 152.4 88.138 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C21190"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 152.4 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ebe1437-0922-4dd2-b193-e1825afdfd31")
+		)
+		(pin "2"
+			(uuid "15a99072-ac48-4020-a91f-195c44d6a628")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "R61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 180.34 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9254e217-85fc-4b23-9dbf-2c5887b25664")
+		(property "Reference" "J8"
+			(at 180.34 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CHAIN_EXT"
+			(at 180.34 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+			(at 180.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 180.34 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4450d34f-6aa7-4378-8f19-274cc4f4d6b8")
+		)
+		(pin "2"
+			(uuid "a0cea8ae-be5b-4862-992f-01e7489d5b2f")
+		)
+		(pin "3"
+			(uuid "f0632902-3573-4a07-8857-9042e9ca267f")
+		)
+		(pin "4"
+			(uuid "36278aa7-7993-41ed-a16e-4ec12fc098c0")
+		)
+		(pin "5"
+			(uuid "650ce21a-ff73-41a5-a0ab-2482113f7d0f")
+		)
+		(pin "6"
+			(uuid "b7b768bc-8efa-4af4-bc2b-db34c8156246")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/67fad0b4-a8ea-437e-a72c-823eb186afa0"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "EXT_QH"
+		(at 148.59 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5c493c14-1898-4a07-8be9-696ca7c0bd87")
+	)
+	(global_label "EXT_SER_OUT"
+		(at 156.21 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad2da58b-34ca-4f33-8513-6bd3fb7e37d2")
+	)
+	(global_label "SOUT_SCLK"
+		(at 148.59 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9b3291f3-7a8b-4824-b4e1-fb1aa56cb3ab")
+	)
+	(global_label "EXT_SCLK"
+		(at 156.21 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "10101457-cc31-49bb-a290-04ae2da02866")
+	)
+	(global_label "SOUT_RCLK"
+		(at 148.59 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "260e6564-3df2-4b2b-ac3a-b45a5dfb864a")
+	)
+	(global_label "EXT_RCLK"
+		(at 156.21 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0480847c-348b-43b2-be8b-82e23502f3bd")
+	)
+	(global_label "SER_RET"
+		(at 148.59 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1ce32251-ef07-4a1a-9032-18d21cca34ef")
+	)
+	(global_label "EXT_SER_RET"
+		(at 156.21 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c9d25c61-715f-40d6-9269-ff778c484411")
+	)
+	(global_label "EXT_SER_OUT"
+		(at 175.26 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6399d64e-1014-4466-8d84-667dc0a39d60")
+	)
+	(global_label "EXT_SCLK"
+		(at 175.26 71.11999999999999 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "82578502-ad92-4ac1-8603-ffee46518e51")
+	)
+	(global_label "EXT_RCLK"
+		(at 175.26 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "29bf9619-4493-43ea-9511-c238e2a8ea87")
+	)
+	(global_label "EXT_SER_RET"
+		(at 175.26 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "63c995a0-bdf5-4fbf-91f3-449eb29ea608")
+	)
+	(global_label "+3V3"
+		(at 175.26 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b7f81130-2b70-4b7d-af7e-055ee179bd68")
+	)
+	(global_label "GND"
+		(at 175.26 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "535b8010-d120-4011-a9af-0f37de181acb")
+	)
+	(global_label "EXT_QH"
+		(at 215.9 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "06904738-e4d0-4456-8365-2996a389039d")
 	)
 )

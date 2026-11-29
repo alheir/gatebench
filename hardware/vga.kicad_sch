@@ -2103,7 +2103,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a8ccd59-003d-4adf-8f4a-cf3a2db6664a")
-		(property "Reference" "R118"
+		(property "Reference" "R126"
 			(at 124.46 93.218 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2113,7 +2113,7 @@
 				)
 			)
 		)
-		(property "Value" "510-1%"
+		(property "Value" "510"
 			(at 124.46 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2156,7 +2156,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C23193"
 			(at 124.46 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2176,7 +2176,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R118")
+					(reference "R126")
 					(unit 1)
 				)
 			)
@@ -2193,7 +2193,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1fd87965-1296-4d46-8707-416138c53753")
-		(property "Reference" "R115"
+		(property "Reference" "R123"
 			(at 124.46 75.438 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2203,7 +2203,7 @@
 				)
 			)
 		)
-		(property "Value" "510-1%"
+		(property "Value" "510"
 			(at 124.46 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2246,7 +2246,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C23193"
 			(at 124.46 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -2266,7 +2266,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R115")
+					(reference "R123")
 					(unit 1)
 				)
 			)
@@ -2284,7 +2284,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25bf6c52-6e5d-49b4-afb3-dfa97ba760cd")
-		(property "Reference" "TP36"
+		(property "Reference" "TP32"
 			(at 214.122 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2307,7 +2307,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 204.47 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2346,7 +2346,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "TP36")
+					(reference "TP32")
 					(unit 1)
 				)
 			)
@@ -2363,7 +2363,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ac38e2f-36c4-4645-aad6-de3b72cfb9df")
-		(property "Reference" "J6"
+		(property "Reference" "J11"
 			(at 157.48 75.692 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2479,7 +2479,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "J6")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -2497,7 +2497,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2dadb9a7-2e90-4e48-879b-ca5921944159")
-		(property "Reference" "C24"
+		(property "Reference" "C39"
 			(at 166.37 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2517,7 +2517,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 162.56 115.8748 0)
 			(hide yes)
 			(show_name no)
@@ -2570,7 +2570,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "C24")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -2588,7 +2588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "37c59378-370e-456d-8bc5-cec490eaacfd")
-		(property "Reference" "TP37"
+		(property "Reference" "TP33"
 			(at 214.122 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2611,7 +2611,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 204.47 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2650,7 +2650,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "TP37")
+					(reference "TP33")
 					(unit 1)
 				)
 			)
@@ -2667,7 +2667,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "427113ec-7000-41d6-ad38-d1218180372f")
-		(property "Reference" "R114"
+		(property "Reference" "R122"
 			(at 124.46 70.358 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2677,7 +2677,7 @@
 				)
 			)
 		)
-		(property "Value" "1k1%"
+		(property "Value" "1k"
 			(at 124.46 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2720,7 +2720,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 124.46 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -2740,7 +2740,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R114")
+					(reference "R122")
 					(unit 1)
 				)
 			)
@@ -2757,7 +2757,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "498f1a96-ccb5-4e05-8aec-79fb7dbec215")
-		(property "Reference" "R123"
+		(property "Reference" "R129"
 			(at 179.07 93.218 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2810,7 +2810,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 179.07 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2830,7 +2830,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R123")
+					(reference "R129")
 					(unit 1)
 				)
 			)
@@ -2848,7 +2848,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54149952-d9ab-48a5-83d3-34c0246c74ef")
-		(property "Reference" "TP38"
+		(property "Reference" "TP34"
 			(at 214.122 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2871,7 +2871,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 204.47 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2910,7 +2910,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "TP38")
+					(reference "TP34")
 					(unit 1)
 				)
 			)
@@ -2927,7 +2927,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c498ae8-b3af-4654-bf82-3cca139f0385")
-		(property "Reference" "R122"
+		(property "Reference" "R132"
 			(at 166.116 108.458 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2980,7 +2980,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356623"
+		(property "JLCPCB" "C22935"
 			(at 166.37 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3000,7 +3000,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R122")
+					(reference "R132")
 					(unit 1)
 				)
 			)
@@ -3017,7 +3017,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6dbf4516-05f5-43ab-8fcc-8f65ae237a24")
-		(property "Reference" "R120"
+		(property "Reference" "R128"
 			(at 124.46 105.918 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3027,7 +3027,7 @@
 				)
 			)
 		)
-		(property "Value" "1k1%"
+		(property "Value" "1k"
 			(at 124.46 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3070,7 +3070,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 124.46 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3090,7 +3090,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R120")
+					(reference "R128")
 					(unit 1)
 				)
 			)
@@ -3107,7 +3107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "799420f5-b25e-4ca2-a96d-bff8e394b68b")
-		(property "Reference" "R121"
+		(property "Reference" "R131"
 			(at 124.46 110.998 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3117,7 +3117,7 @@
 				)
 			)
 		)
-		(property "Value" "510-1%"
+		(property "Value" "510"
 			(at 124.46 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3160,7 +3160,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C23193"
 			(at 124.46 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3180,7 +3180,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R121")
+					(reference "R131")
 					(unit 1)
 				)
 			)
@@ -3197,7 +3197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83fd32ad-3786-4290-824d-27e53cb79113")
-		(property "Reference" "R117"
+		(property "Reference" "R125"
 			(at 124.46 88.138 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3207,7 +3207,7 @@
 				)
 			)
 		)
-		(property "Value" "1k1%"
+		(property "Value" "1k"
 			(at 124.46 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3250,7 +3250,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C21190"
 			(at 124.46 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3270,7 +3270,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R117")
+					(reference "R125")
 					(unit 1)
 				)
 			)
@@ -3287,7 +3287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a826365-ec79-4154-8a4f-e6184ccf5fcd")
-		(property "Reference" "R113"
+		(property "Reference" "R121"
 			(at 124.46 65.278 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3297,7 +3297,7 @@
 				)
 			)
 		)
-		(property "Value" "2k1%"
+		(property "Value" "2k"
 			(at 124.46 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3340,7 +3340,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22975"
 			(at 124.46 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3360,7 +3360,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R113")
+					(reference "R121")
 					(unit 1)
 				)
 			)
@@ -3377,7 +3377,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f781c8e-2019-451f-85c9-253000701d18")
-		(property "Reference" "R124"
+		(property "Reference" "R130"
 			(at 179.07 98.298 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3430,7 +3430,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 179.07 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3450,7 +3450,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R124")
+					(reference "R130")
 					(unit 1)
 				)
 			)
@@ -3468,7 +3468,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d423e8e-3e27-4efe-873c-0a5eb849e2ba")
-		(property "Reference" "TP39"
+		(property "Reference" "TP35"
 			(at 214.122 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3491,7 +3491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 204.47 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3530,7 +3530,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "TP39")
+					(reference "TP35")
 					(unit 1)
 				)
 			)
@@ -3625,7 +3625,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be883164-5afb-485b-8fe5-67fe1456eb7c")
-		(property "Reference" "R119"
+		(property "Reference" "R127"
 			(at 124.46 100.838 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3635,7 +3635,7 @@
 				)
 			)
 		)
-		(property "Value" "2k1%"
+		(property "Value" "2k"
 			(at 124.46 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3678,7 +3678,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22975"
 			(at 124.46 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3698,7 +3698,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R119")
+					(reference "R127")
 					(unit 1)
 				)
 			)
@@ -3716,7 +3716,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d6df9fcb-ef10-4cb6-b106-ed27fd2b08ad")
-		(property "Reference" "TP35"
+		(property "Reference" "TP31"
 			(at 214.122 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3739,7 +3739,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 204.47 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3778,7 +3778,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "TP35")
+					(reference "TP31")
 					(unit 1)
 				)
 			)
@@ -3795,7 +3795,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d71062f2-77d3-48cd-a265-288b55a58519")
-		(property "Reference" "R116"
+		(property "Reference" "R124"
 			(at 124.46 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3805,7 +3805,7 @@
 				)
 			)
 		)
-		(property "Value" "2k1%"
+		(property "Value" "2k"
 			(at 124.46 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3848,7 +3848,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22975"
 			(at 124.46 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3868,7 +3868,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/a3c4557c-c544-4f42-ade0-8584472233ea"
-					(reference "R116")
+					(reference "R124")
 					(unit 1)
 				)
 			)
