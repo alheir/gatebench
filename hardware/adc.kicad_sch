@@ -4292,7 +4292,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3173b502-5019-4bfd-bfff-d14a7f0659b9")
-		(property "Reference" "R88"
+		(property "Reference" "R68"
 			(at 53.34 97.282 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4365,7 +4365,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R88")
+					(reference "R68")
 					(unit 1)
 				)
 			)
@@ -5065,7 +5065,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "626f4050-6c41-4c3b-9a0c-6f151d3f0e72")
-		(property "Reference" "R91"
+		(property "Reference" "R71"
 			(at 79.248 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5138,7 +5138,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R91")
+					(reference "R71")
 					(unit 1)
 				)
 			)
@@ -5830,7 +5830,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96cf03eb-901b-47a5-bb96-ae4d8d706a59")
-		(property "Reference" "R86"
+		(property "Reference" "R66"
 			(at 104.14 86.868 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5903,7 +5903,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R86")
+					(reference "R66")
 					(unit 1)
 				)
 			)
@@ -5998,7 +5998,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9df76f50-0adf-426e-a864-bcffe203fd8c")
-		(property "Reference" "R82"
+		(property "Reference" "R62"
 			(at 78.74 36.068 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6071,7 +6071,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R82")
+					(reference "R62")
 					(unit 1)
 				)
 			)
@@ -6342,7 +6342,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b531dfb5-89e1-47d7-9169-4689d198440e")
-		(property "Reference" "R90"
+		(property "Reference" "R70"
 			(at 78.74 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6407,7 +6407,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R90")
+					(reference "R70")
 					(unit 1)
 				)
 			)
@@ -6424,7 +6424,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bdac7ce8-80d3-4049-9ccc-37e80619f7d4")
-		(property "Reference" "R83"
+		(property "Reference" "R63"
 			(at 242.062 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6497,7 +6497,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R83")
+					(reference "R63")
 					(unit 1)
 				)
 			)
@@ -6514,7 +6514,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c63483e3-6425-473a-8d23-d178b75e9ca1")
-		(property "Reference" "R85"
+		(property "Reference" "R65"
 			(at 79.248 86.868 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6587,7 +6587,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R85")
+					(reference "R65")
 					(unit 1)
 				)
 			)
@@ -6604,7 +6604,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d18838ff-dbaa-4190-b009-235d48b9cfd5")
-		(property "Reference" "R89"
+		(property "Reference" "R69"
 			(at 79.248 94.488 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6677,7 +6677,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R89")
+					(reference "R69")
 					(unit 1)
 				)
 			)
@@ -6772,7 +6772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7184f8a-309d-43d9-97eb-ac238e50e5a1")
-		(property "Reference" "R84"
+		(property "Reference" "R64"
 			(at 53.34 89.408 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6845,7 +6845,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R84")
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -7400,7 +7400,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa907f2a-e49f-47a3-b9d7-f9a0963aeb87")
-		(property "Reference" "R87"
+		(property "Reference" "R67"
 			(at 127 86.868 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7473,7 +7473,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/d7a0d514-c8b3-4ae1-930e-8f9ed8b9c82d"
-					(reference "R87")
+					(reference "R67")
 					(unit 1)
 				)
 			)

@@ -9569,7 +9569,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e15b5497-556d-44ef-9574-0927095cd76f")
-		(property "Reference" "R10"
+		(property "Reference" "R9"
 			(at 107.95 117.348 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9642,7 +9642,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f"
-					(reference "R10")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -9737,7 +9737,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e83cf1da-4341-4e7d-bbfd-60ad3553ddda")
-		(property "Reference" "R9"
+		(property "Reference" "R10"
 			(at 107.95 112.268 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9810,7 +9810,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f"
-					(reference "R9")
+					(reference "R10")
 					(unit 1)
 				)
 			)

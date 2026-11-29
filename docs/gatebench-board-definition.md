@@ -81,7 +81,7 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 | 5 pulsadores (U/D/L/R/C) | cadena 165 | 0 |
 | DIP 2 bits (selector de clock lento) | cadena 165 | 0 |
 | Encoder rotativo (A/B/SW) | cadena 165 | 0 |
-| 16 LEDs 0805 (verdes con 2.2 K, amarillos con 1 K) | cadena 595 | 0 |
+| 16 LEDs 0805 (verdes con 4.7 K, amarillos con 1 K, en arrays de 4) | cadena 595 | 0 |
 | Display 4 dígitos 7 seg, ánodo común | cadena 595 | 0 |
 | 4×74HC595 + 4×74HC165 | las cadenas | 5 |
 | DAC R-2R 8 bits (74HC595 + escalera + opamp) | bus SPI | 1 (CS) |

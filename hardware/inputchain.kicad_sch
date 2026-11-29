@@ -5,6 +5,258 @@
 	(uuid "2adededc-d0c0-4db1-98be-8ddbccd7bc8b")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:R_Pack04_Split"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RN"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Pack04_Split"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4 resistor network, parallel topology, split"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R network parallel topology isolated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_1_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R1.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "R1.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_2_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R2.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "R2.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_3_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R3.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "R3.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "R_Pack04_Split_4_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "R4.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "R4.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "74xx:74HC165"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6233,7 +6485,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ef58c07-8b13-438a-a153-8619813d08a0")
-		(property "Reference" "R44"
+		(property "Reference" "R40"
 			(at 139.192 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6306,7 +6558,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/459d8a59-0b77-4b6c-82d5-f41286e1f969"
-					(reference "R44")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -6480,9 +6732,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 43.18 173.99 180)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6490,7 +6742,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "346b30ed-dd5f-43a2-8d68-cf0e6cfb721a")
-		(property "Reference" "R41"
+		(property "Reference" "RN1"
 			(at 46.482 172.974 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6510,7 +6762,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 44.958 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -6543,7 +6795,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C29718"
 			(at 43.18 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -6557,14 +6809,14 @@
 		(pin "2"
 			(uuid "787e1082-0776-47e5-8714-fbd32e2aef83")
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "bea4547b-d868-47c2-8a61-cb8970a64a33")
 		)
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/459d8a59-0b77-4b6c-82d5-f41286e1f969"
-					(reference "R41")
-					(unit 1)
+					(reference "RN1")
+					(unit 2)
 				)
 			)
 		)
@@ -7081,9 +7333,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 58.42 173.99 180)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7091,7 +7343,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4318db0d-d107-434f-9133-c6eacc834ac1")
-		(property "Reference" "R43"
+		(property "Reference" "RN1"
 			(at 61.722 172.974 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7111,7 +7363,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 60.198 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -7144,7 +7396,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C29718"
 			(at 58.42 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -7155,17 +7407,17 @@
 				)
 			)
 		)
-		(pin "2"
+		(pin "4"
 			(uuid "5304a8d8-3dff-480e-8f48-bda3b3db6620")
 		)
-		(pin "1"
+		(pin "5"
 			(uuid "3b9711cf-1f10-423f-b391-e9d69bd7e6ec")
 		)
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/459d8a59-0b77-4b6c-82d5-f41286e1f969"
-					(reference "R43")
-					(unit 1)
+					(reference "RN1")
+					(unit 4)
 				)
 			)
 		)
@@ -7362,9 +7614,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 55.88 173.99 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7372,7 +7624,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a20c05d-1f88-424c-8cfd-eef1ce6cf150")
-		(property "Reference" "R42"
+		(property "Reference" "RN1"
 			(at 52.578 175.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7392,7 +7644,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 54.102 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -7425,7 +7677,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C29718"
 			(at 55.88 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -7436,17 +7688,17 @@
 				)
 			)
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "00316edd-a168-432a-a33e-3b64e97aad9a")
 		)
-		(pin "1"
+		(pin "6"
 			(uuid "0e74a8cb-7ec4-4fc8-b727-c18c4e95692f")
 		)
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/459d8a59-0b77-4b6c-82d5-f41286e1f969"
-					(reference "R42")
-					(unit 1)
+					(reference "RN1")
+					(unit 3)
 				)
 			)
 		)
@@ -10335,7 +10587,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Pack04_Split")
 		(at 40.64 173.99 0)
 		(unit 1)
 		(body_style 1)
@@ -10345,7 +10597,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92dbb882-35ba-4100-9170-2855b41e881e")
-		(property "Reference" "R40"
+		(property "Reference" "RN1"
 			(at 37.338 175.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10365,7 +10617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 38.862 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -10398,7 +10650,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C29718"
 			(at 40.64 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10409,16 +10661,16 @@
 				)
 			)
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "9169c67e-bc86-4071-b9d7-666f3fa4dded")
 		)
-		(pin "1"
+		(pin "8"
 			(uuid "a6378335-8204-4c60-9dcb-3369ed552a94")
 		)
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/459d8a59-0b77-4b6c-82d5-f41286e1f969"
-					(reference "R40")
+					(reference "RN1")
 					(unit 1)
 				)
 			)
@@ -11518,7 +11770,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0f4ef12-9593-4e10-b138-b9249571fcdc")
-		(property "Reference" "R45"
+		(property "Reference" "R41"
 			(at 146.812 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11591,7 +11843,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/459d8a59-0b77-4b6c-82d5-f41286e1f969"
-					(reference "R45")
+					(reference "R41")
 					(unit 1)
 				)
 			)

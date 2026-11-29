@@ -1921,7 +1921,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09be9065-9dc2-4647-b9f6-95a6088d7a94")
-		(property "Reference" "R134"
+		(property "Reference" "R114"
 			(at 101.6 53.848 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1994,7 +1994,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/17e1ad07-452b-4fbf-8d40-3efeb01fbc33"
-					(reference "R134")
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -6646,7 +6646,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a2c8ae5-9784-4339-9b10-47a6718e81e6")
-		(property "Reference" "R135"
+		(property "Reference" "R115"
 			(at 45.72 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6717,7 +6717,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/17e1ad07-452b-4fbf-8d40-3efeb01fbc33"
-					(reference "R135")
+					(reference "R115")
 					(unit 1)
 				)
 			)
@@ -6874,7 +6874,7 @@
   (symbol (lib_id "Device:R") (at 105.41 30.48 90) (unit 1)
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "be8107dd-0e68-4573-8dbd-f5bbadd67c42")
-    (property "Reference" "R133"
+    (property "Reference" "R113"
       (at 105.41 28.448 90)
       (show_name no)
       (do_not_autoplace no)
@@ -6932,7 +6932,7 @@
     (instances
       (project "gatebench"
         (path "/f24451ff-caac-4926-9774-6edc1451b63f/17e1ad07-452b-4fbf-8d40-3efeb01fbc33"
-          (reference "R133")
+          (reference "R113")
           (unit 1)
         )
       )
@@ -6972,7 +6972,7 @@
     				(justify left)
     			)
     )
-    (property "Footprint" "Capacitor_SMD:CP_Elec_8x10.5"
+    (property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
       (at 102.565 30.48 0)
       (hide yes)
       (show_name no)
@@ -7016,7 +7016,7 @@
       )
     )
   
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C335982"
 			(at 0 0 0)
 			(hide yes)
 			(effects
