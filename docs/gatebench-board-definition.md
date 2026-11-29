@@ -81,16 +81,16 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 | 5 pulsadores (U/D/L/R/C) | cadena 165 | 0 |
 | DIP 2 bits (selector de clock lento) | cadena 165 | 0 |
 | Encoder rotativo (A/B/SW) | cadena 165 | 0 |
-| 16 LEDs + 330 Ω | cadena 595 | 0 |
+| 16 LEDs 0805 (verdes con 2.2 K, amarillos con 1 K) | cadena 595 | 0 |
 | Display 4 dígitos 7 seg, ánodo común | cadena 595 | 0 |
 | 4×74HC595 + 4×74HC165 | las cadenas | 5 |
 | DAC R-2R 8 bits (74HC595 + escalera + opamp) | bus SPI | 1 (CS) |
 | ADC MCP3204 (4 canales, 12 bit) | bus SPI | 1 (CS) |
 | Potenciómetro 10 K | → ADC CH0 | 0 |
-| 8× WS2812B + 74AHCT125 | | 1 |
+| 8× WS2812B + 74AHCT1G125 | | 1 |
 | VGA: escaleras + DB15 | | 11 |
-| CP2102N + USB-C (UART) | | 2 |
-| EEPROM 24LC + bus I²C | | 2 |
+| CH340N + USB-B (UART) | | 2 |
+| EEPROM M24C02 + bus I²C | | 2 |
 | Pulsador con RC + 74HC14 bypasseable | | 1 |
 | Alimentación (ver §6) | | 0 |
 
@@ -107,8 +107,8 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 | Salida WS2812 | JST 3 pines + 5 V | extender tira externa | 0 |
 | Entrada analógica externa | 2 pines o jack | → ADC CH1 | 0 |
 | GPIO libre | 1×4 (3 señales + GND) | reserva de diseño | 3 |
-| Salida DAC | jack 3.5 mm y/o BNC | osciloscopio, parlante activo | 0 |
-| Alimentación | USB-C | ver §6 | 0 |
+| Salida DAC | jack 3.5 mm (line out, acople AC) + ganchos en DAC_OUT y RDAC_OUT | osciloscopio, parlante activo | 0 |
+| Alimentación | USB-B, o 5 V externos por bornera o Molex | ver §6 | 0 |
 
 ---
 
@@ -186,8 +186,8 @@ y ve la cadena. Esto es tan importante como el PCB.
 al header de GPIO libre. El Basys 3 usa 4 bits por canal (escalera 4K/2K/1K/510 Ω por canal,
 hoja 2 de su esquemático); acá se usa el mismo principio con un resistor menos por canal.
 
-Los footprints del cuarto resistor por canal **quedan puestos y sin poblar**, por si en una
-revisión futura se liberan pines.
+Los footprints del cuarto resistor por canal **no se pusieron**: con el presupuesto de 32 pines
+no hay forma de liberar los 3 que harían falta, y ocupaban lugar al lado del DB15.
 
 Escalera binaria terminando en los 75 Ω del monitor. Calcular los valores para que el fondo de
 escala dé 0.7 V sobre 75 Ω es un ejercicio de guía directo.
@@ -212,7 +212,9 @@ Dimensionamiento, siguiendo lo que hace el Basys 3 (100 Ω por segmento, PNP en 
 - Con duty 25%: promedio 3.3 mA por segmento
 - Pico por dígito con los 8 segmentos: ~104 mA a través del PNP
 
-Un MMBT3906 (200 mA) queda justo. **Usar MMBT2907A o un P-MOS pequeño**, que además cae menos.
+Ese cálculo ignora la resistencia de salida del 595 a 3.3 V (~50 Ω) y la caída del PNP. Con
+100 Ω el pico real queda en ~7 mA por segmento y ~56 mA por dígito, así que **se usa MMBT3906**
+(200 mA, parte preferida en JLCPCB). Promedio con duty 25%: ~1.7 mA por segmento.
 
 ### 5.3 Teclado matricial: sólo conector
 
@@ -222,8 +224,9 @@ comerciales de 4×4, que traen justamente un flex de 8 vías con ese paso.
 Ventajas sobre montarlo onboard: no ocupa área de PCB, permite usar el teclado del TP3 sin
 modificaciones, y el teclado de membrana es reemplazable y barato.
 
-Las columnas salen de los bits 3..0 de la cadena 595 y las filas entran por los bits 10..7 de la
-cadena 165. Costo en pines de FPGA: cero.
+Las columnas salen de los bits 3..0 de la cadena 595 y las filas entran por los bits 19..16 de la
+cadena 165 (mapa completo de bits en el encabezado de `gateware/bsp/gb_board_io.v`). Costo en
+pines de FPGA: cero.
 
 **A verificar en el esquemático:** los teclados de membrana no traen pull-ups. La cadena 165
 necesita pull-downs de 10 K en las cuatro filas, en la placa.
@@ -233,8 +236,10 @@ necesita pull-downs de 10 K en las cuatro filas, en la placa.
 Los finales piden textualmente *"una FPGA y un DAC paralelo... señal triangular de 100 kHz de
 8 bits signados"*. Un R-2R de 8 bits directo se come 8 pines, así que:
 
-> **74HC595 dedicado + escalera R-2R de 8 bits + buffer con opamp (MCP6002 / TLV9062) + salida a
-> jack 3.5 mm y BNC.** Cuelga del bus SPI con su propio CS (que además hace de RCLK). Actualizar
+> **74HC595 dedicado + escalera R-2R de 8 bits + buffer con MCP6002 + salida a jack 3.5 mm.**
+> El segundo canal del MCP6002 bufferea la entrada de audio del ADC. El 595 del DAC tiene su
+> propio filtro RC (10 Ω + 10 µF) desde 3.3 V, porque su VCC es la referencia de la escalera.
+> Cuelga del bus SPI con su propio CS (que además hace de RCLK). Actualizar
 > son 8 clocks: a 5 MHz eso es 1.6 µs, o sea ~600 kSps. Sobra para el triangular de 100 kHz.
 
 Es un DAC SPI hecho con lógica discreta. Didácticamente vale más que un chip.
@@ -288,15 +293,19 @@ ahora con hardware real en la mano.
 
 8 en línea + conector para extender tira externa. Necesita:
 
-- Level shifter 3.3 → 5 V (74AHCT125 o SN74LVC1T45): obligatorio, no opcional
+- Level shifter 3.3 → 5 V (74AHCT1G125): obligatorio, no opcional
 - 330 Ω en serie en DIN
-- 470–1000 µF de bulk en el riel de 5 V
+- 470 µF de bulk (electrolítico) en el riel de 5 V, con 1 Ω en serie para limitar el pico de
+  corriente al enchufar el USB
+- Brillo máximo limitado en la BSP (~25%): 8 LEDs en blanco pleno son ~480 mA, casi todo lo que
+  da un puerto USB 2.0. El PTC de 750 mA protege si alguien saltea el límite
 
 El protocolo NRZ de 800 kbps es un ejercicio de timing y FSM excelente, y visualmente paga.
 
 ### 5.9 UART
 
-CP2102N o CH340 + USB-C propio. Consola serie de la FPGA a la PC. Es el periférico que más
+CH340N + USB-B propio. El USB-B aguanta mejor que un USB-C el uso de decenas de alumnos, y el
+CH340N es barato y tiene drivers en todos lados. Consola serie de la FPGA a la PC. Es el periférico que más
 proyectos habilita y el mejor mecanismo de debug que van a tener.
 
 **No intentar multiplexar el FT232H de la UPduino:** está en modo MPSSE para programar.
@@ -329,15 +338,20 @@ conmutación acoplado al riel analógico), más barato, y no necesita inductor n
 9 V disiparía (9 − 3.3) × 0.4 A ≈ 2.3 W en el regulador, que es inviable en encapsulado SMD.
 Con 5 V la caída es (5 − 3.3) × 0.4 A ≈ 0.7 W, manejable en SOT-223 o DPAK con pour de cobre.
 
-Por eso: **entrada única por USB-C a 5 V. Sin jack de alimentación.** Menos formas de que un
-alumno queme la placa.
+Por eso: **entrada de 5 V por USB-B, o 5 V externos por bornera o Molex** (con Schottky para que
+no se peleen con el USB). **Sin jack de 9–12 V.** Menos formas de que un alumno queme la placa.
 
 ```
-USB-C (5 V)
-  → PTC + protección de polaridad inversa (P-MOSFET)
+USB-B (5 V) ─────────────┐
+5 V externo → Schottky ──┴→ PTC 750 mA → TVS 5 V → ferrite
   → riel 5 V   (WS2812, level shifters)
-  → LDO ≥1 A, SOT-223/DPAK con pour → riel 3.3 V   (74HC, DAC, ADC, periféricos)
+  → AMS1117-3.3 (1 A, SOT-223 con pour) → riel 3.3 V   (74HC, 595 del DAC vía RC, periféricos)
+  → AP2112K-3.3 dedicado → riel 3.3 V_ANA   (ADC, opamp)
 ```
+
+El LDO aparte para el riel analógico cuesta centavos y saca del ADC los escalones de carga
+digital (LEDs, display, FPGA) que el regulador principal no filtra. Reemplaza a la ferrite que
+había entre los dos rieles, que además podía resonar con los cerámicos.
 
 **Presupuesto estimado del riel de 3.3 V:** 16 LEDs (~80 mA), display multiplexado (~100 mA
 pico, ~26 mA promedio), 8×74HC (~10 mA), CP2102N (~20 mA), DAC + ADC + opamp (~30 mA). Total
@@ -358,7 +372,7 @@ pico, ~26 mA promedio), 8×74HC (~10 mA), CP2102N (~20 mA), DAC + ADC + opamp (~
 ### 6.3 Agregados
 
 - Llave de encendido general
-- LED indicador por riel (5 V y 3.3 V)
+- LED indicador por riel (5 V, 3.3 V y 3.3 V_ANA)
 - **Shunt de sensado + test points en el riel de 3.3 V**, para que puedan medir cuánto consume su
   diseño. Conecta directo con los criterios eléctricos que ya se evalúan en el TP3
 - Bulk de 100 µF por riel, 100 nF local por integrado
@@ -392,8 +406,10 @@ que la FPGA no puede dar.
   de KiCad del repo, no estimarlo.**
 - 4 capas con plano de masa sólido. Con VGA a 25 MHz y clock de 12 MHz dos capas con pour anda,
   pero la diferencia de precio en JLCPCB ya no justifica el riesgo.
-- SMD ensamblado en fábrica (escaleras R-2R apareadas, level shifters, CP2102N); through-hole
-  para switches, pulsadores y LEDs, que es lo que se rompe y se reemplaza.
+- Todo el SMD ensamblado en JLCPCB, LEDs incluidos (0805, más fáciles de ver que 0603). Se
+  prioriza la lista *basic* de JLC; cada parte *extended* suma un cargo fijo, así que se repiten
+  partes donde se puede (los dos jacks son el mismo PJ-320A). Through-hole para switches,
+  pulsadores y conectores, que es lo que se rompe y se reemplaza.
 - Serigrafía con el nombre de cada señal al lado de cada conector, como hace bien el Basys 3.
   `GATEBENCH rev.A` + fecha + QR al repo. Patas de goma (el Basys 3 tiene F1–F4 para eso).
 
@@ -417,10 +433,17 @@ El PCB es la mitad del trabajo. Lo que hace que la placa se use:
 
 | # | Decisión | Elegido | Razón |
 |---|---|---|---|
-| 1 | Profundidad de color VGA | **3-3-3** | 512 colores alcanzan para el UP5K; libera 3 GPIO de reserva. Footprints del 4º resistor puestos sin poblar |
+| 1 | Profundidad de color VGA | **3-3-3** | 512 colores alcanzan para el UP5K; libera 3 GPIO de reserva. Sin footprints del 4º resistor |
 | 2 | Teclado matricial | **Sólo conector 1×8** | Compatible con membranas comerciales 4×4 y con la placa del TP3. No ocupa área |
 | 3 | Cantidad de dígitos | **4** | Mínimo del TP3, y coincide con el Basys 3 (KW4-281ASB, ánodos A1–A4) |
 | 4 | Regulador 3.3 V | **LDO** | Más silencioso para ADC/DAC, más barato, sin inductor. **Fuerza entrada de 5 V únicamente** |
+| 5 | LDOs | **AMS1117-3.3 + AP2112K-3.3 para el riel analógico** | AMS1117 es basic en JLC y aguanta 1 A en SOT-223; el AP2112K separa el ADC de la carga digital |
+| 6 | UART y USB | **CH340N + USB-B** | Barato, drivers en todos lados, conector robusto |
+| 7 | Alimentación | **USB-B o 5 V externos (bornera/Molex)** | La entrada externa sirve para demos sin PC; sigue siendo 5 V por el LDO |
+| 8 | LEDs | **SMD 0805, ensamblados en JLC** | Los tres colores son basic en 0805; resistencias elegidas para vista directa a 3.3 V |
+| 9 | PNP del display | **MMBT3906** | Alcanza con la corriente real (~56 mA por dígito) y es preferida en JLC |
+| 10 | WS2812 | **8 + salida encadenable** | Con bulk de 470 µF y brillo limitado en la BSP para no pasar los 500 mA de un USB |
+| 11 | Salida del DAC | **Jack 3.5 mm line out, sin BNC** | Mismo PJ-320A que la entrada (una sola parte extended); los ganchos sirven para el osciloscopio |
 
 ### Pendiente
 
