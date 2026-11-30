@@ -79,7 +79,7 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 |---|---|---|
 | 16 switches SPST + pull-down 10 K | entran a la cadena 165 | 0 |
 | 5 pulsadores (U/D/L/R/C) | cadena 165 | 0 |
-| DIP 2 bits (selector de clock lento) | cadena 165 | 0 |
+| DIP 2 bits de uso general (p. ej. selector de clock lento) | cadena 165 | 0 |
 | Encoder rotativo (A/B/SW) | cadena 165 | 0 |
 | 16 LEDs 0805 (verdes con 4.7 K, amarillos con 1 K, en arrays de 4) | cadena 595 | 0 |
 | Display 4 dígitos 7 seg, ánodo común | cadena 595 | 0 |
@@ -132,7 +132,7 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 | 10..7 | filas del teclado matricial (del conector) |
 | 6..5 | encoder A/B |
 | 4 | pulsador del encoder |
-| 3..2 | DIP selector de clock lento |
+| 3..2 | DIP (uso general; p. ej. selector de clock lento) |
 | 1..0 | reserva (test points) |
 
 ### 4.3 Pines y timing
@@ -269,6 +269,10 @@ Autotest de fábrica y ejercicio de laboratorio en el mismo cable.
 
 No hace falta hardware: la UPduino tiene 12 MHz y la división se hace adentro. El bloque físico
 es sólo un **DIP de 2 bits + un pulsador**, ambos en la cadena 165, costo cero en pines.
+
+El DIP y el pulsador son entradas comunes: la función de selector de clock **la define el gateware**
+(`gb_slow_clock`), no la placa. Por eso la serigrafía dice solo `DIP` con el número de bit de cada
+llave, y cualquier otro diseño puede usarlos para lo que quiera. Convención sugerida:
 
 | DIP | Clock del usuario |
 |---|---|
