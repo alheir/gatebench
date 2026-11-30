@@ -166,5 +166,7 @@ que serigrafía.
 - [ ] Modelos 3D apoyados en la placa y conectores mirando hacia afuera en el render (`glbz.py`).
 - [ ] Protección de entrada junto al conector.
 - [ ] Planos sin islas después del ruteo.
+- [ ] ERC en cero, sin excluir avisos: limpiarlos hizo aparecer un CS y un CLK cruzados en el ADC.
+- [ ] En el netlist, cada pin con función (CS, CLK, MOSI…) contra el nombre de su red: el ERC no lo detecta.
 - [ ] DRC: 0 sin conectar, 0 eléctricos, paridad 0.
 - [ ] Serigrafía al final.

@@ -159,7 +159,7 @@
 				)
 			)
 			(symbol "PJ-320A_1_1"
-				(pin bidirectional line
+				(pin passive line
 					(at 0.635 3.175 180)
 					(length 2.54)
 					(name "Sleeve"
@@ -177,7 +177,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 0.635 14.605 180)
 					(length 2.0066)
 					(name "Tip"
@@ -195,7 +195,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 0.635 10.795 180)
 					(length 2.54)
 					(name "Ring1"
@@ -213,7 +213,7 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin passive line
 					(at 0.635 6.985 180)
 					(length 2.54)
 					(name "Ring2"
@@ -8240,7 +8240,7 @@
 
 	(symbol
 		(lib_id "PJ-320A_Library:PJ-320A")
-		(at 99.06 165.1 0)
+		(at 99.695 165.735 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8251,7 +8251,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb6a5ae0-108d-45b4-9f7f-b17ab2b2a543")
 		(property "Reference" "J10"
-			(at 99.06 147.32 0)
+			(at 99.695 147.955 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8261,7 +8261,7 @@
 			)
 		)
 		(property "Value" "AUDIO_OUT"
-			(at 99.06 146.04999999999998 0)
+			(at 99.695 146.685 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8271,7 +8271,7 @@
 			)
 		)
 		(property "Footprint" "PJ-320A_Library:PJ-320A"
-			(at 99.06 165.1 0)
+			(at 99.695 165.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8282,7 +8282,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 165.1 0)
+			(at 99.695 165.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8293,7 +8293,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 99.06 165.1 0)
+			(at 99.695 165.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8304,7 +8304,7 @@
 			)
 		)
 		(property "JLCPCB" "C18185602"
-			(at 99.06 165.1 0)
+			(at 99.695 165.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8337,7 +8337,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.695 150.495) (xy 106.68 150.495)
+			(xy 100.33 151.13) (xy 106.68 151.13)
 		)
 		(stroke
 			(width 0)
@@ -8347,7 +8347,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.695 154.305) (xy 106.68 154.305)
+			(xy 100.33 154.94) (xy 106.68 154.94)
 		)
 		(stroke
 			(width 0)
@@ -8357,7 +8357,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 150.495) (xy 106.68 154.305)
+			(xy 106.68 151.13) (xy 106.68 154.94)
 		)
 		(stroke
 			(width 0)
@@ -8366,14 +8366,14 @@
 		(uuid "cec494e0-b7f7-4fae-bdba-737f12406b29")
 	)
 	(junction
-		(at 106.68 150.495)
+		(at 106.68 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "377284a2-02e8-4dd8-a2f9-d43a99234f2e")
 	)
 	(wire
 		(pts
-			(xy 99.695 161.925) (xy 104.14 161.925)
+			(xy 100.33 162.56) (xy 104.14 162.56)
 		)
 		(stroke
 			(width 0)
@@ -8383,7 +8383,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 161.925) (xy 104.14 165.1)
+			(xy 104.14 162.56) (xy 104.14 165.1)
 		)
 		(stroke
 			(width 0)
@@ -8392,12 +8392,12 @@
 		(uuid "832e2a2d-2227-492f-b7e2-f9b5d38bbc42")
 	)
 	(no_connect
-		(at 99.695 158.115)
+		(at 100.33 158.75)
 		(uuid "686862c9-69fa-4889-8370-6da499e20d1c")
 	)
 	(wire
 		(pts
-			(xy 106.68 150.495) (xy 111.76 150.495)
+			(xy 106.68 151.13) (xy 111.76 151.13)
 		)
 		(stroke
 			(width 0)
@@ -8406,7 +8406,7 @@
 		(uuid "2a7c02fe-132e-40c3-a533-50058ac78cf7")
 	)
 	(global_label "AUDIO_OUT"
-		(at 111.76 150.495 0)
+		(at 111.76 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)

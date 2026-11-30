@@ -55,3 +55,4 @@ Quedan como ejemplo de uso; tienen referencias y coordenadas de esta placa.
 | `silk8.py` | Mueve los rótulos que quedan tapados por cuerpos (UPduino montada, conectores, botones) al lugar visible libre más cercano |
 | `silk7.py` | Nombres de bloque en pestaña knockout (`DRAW_LINES=True` dibuja además el recuadro poligonal: unión de courtyards y rótulos, cierre morfológico con chaflanes, borde compartido una vez, cortes en pads y textos ajenos). En GateBench se descartaron las líneas |
 | `silktabs.py` | Reubica pestañas de bloque al lugar libre más cercano a un punto (`ANALOG_X ANALOG_Y WS_X WS_Y`) |
+| `adcswap.py` | Corrige en el cobre el CS/CLK cruzados del ADC: intercambia las llegadas a U10 y mueve el pull-up R63 al tramo de CS. Borra por texto y agrega con `pcbnew` |
