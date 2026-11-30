@@ -21084,6 +21084,17 @@
 			(uuid "6608c960-c067-4b2a-a9cf-aa339cb0c702")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/AUDIO-TH_PJ-320A-4P-DIP.step"
+			(offset
+				(xyz 9.2 -2.3 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -45822,15 +45833,15 @@
 			(uuid "da3ce2f2-6554-4f26-a987-8f3548141c1c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_B_OST_USB-B1HSxx_Horizontal.step"
+		(model "${KIPRJMOD}/3dmodels/USB-B_TH_BF90.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 2.45 -1.25 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -49488,6 +49499,17 @@
 			(uuid "3cd5576c-6131-46ce-be70-efd477e24b75")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/AUDIO-TH_PJ-320A-4P-DIP.step"
+			(offset
+				(xyz 9.2 -2.3 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
 		(layer "F.Cu")
@@ -58089,15 +58111,15 @@
 			(uuid "f852010e-fc61-47f9-bde0-409b1f5a105e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Alps_RK09K_Single_Vertical.step"
+		(model "${KIPRJMOD}/3dmodels/RES-ADJ-TH_RK09K1130A5R.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 3.5 -2.5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -60911,15 +60933,15 @@
 			(uuid "351f4588-2ec2-4e36-bd09-abf3d649fcfa")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Rotary_Encoder.3dshapes/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.step"
+		(model "${KIPRJMOD}/3dmodels/SW-TH_EC11E18244A5-L11.7-W12.0-H24.5-P2.5-LS14.5.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 7.25 -2.54 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)

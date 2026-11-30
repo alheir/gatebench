@@ -32,6 +32,7 @@ Las rutas (`D:/dev/itba/gatebench/...`), el origen de la placa (`X0, Y0 = 72.5, 
 | `silkrefs.py` | Referencias a 1,0 mm, valores fuera de la serigrafía, cada referencia al primer lado libre de su pieza; oculta (queda en Fab) si no entra |
 | `svglogo.py` | Importa un logo SVG a serigrafía conservando huecos (resta booleana) y con espejado opcional para la cara de abajo |
 | `chamfer.py` | Reemplaza esquinas de 90° de pistas por un tramo a 45° (hasta 1 mm por lado), salvo sobre pads o vias. Cargar y guardar en la ruta real del proyecto |
+| `align3d.py` | Monta un modelo 3D hecho para otro footprint (p. ej. EasyEDA vía `easyeda2kicad --3d --footprint --lcsc_id C…`) sobre el nuestro: busca la rotación y traslación que superpone los pads. `REF@ANG` fuerza la rotación si el patrón es simétrico. Siempre revisar en 3D que el conector mire hacia afuera |
 
 ## Específicos de GateBench (`gatebench/`)
 
