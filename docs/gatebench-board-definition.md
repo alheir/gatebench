@@ -295,8 +295,10 @@ ahora con hardware real en la mano.
 
 - Level shifter 3.3 → 5 V (74AHCT1G125): obligatorio, no opcional
 - 330 Ω en serie en DIN
-- 470 µF de bulk (electrolítico) en el riel de 5 V, con 1 Ω en serie para limitar el pico de
-  corriente al enchufar el USB
+- 470 µF de bulk (electrolítico) en el riel de 5 V, con 0,47 Ω en serie: amortigua el rebote LC del
+  cable al enchufar y sostiene en parte el riel ante los pulsos de los LED (no es un reservorio: con la
+  resistencia en serie su ubicación importa poco). Supera el límite de 10 µF de USB al conectar; la
+  solución limpia (load switch con arranque suave y bulk sin resistencia) queda para la rev B
 - Brillo máximo limitado en la BSP (~25%): 8 LEDs en blanco pleno son ~480 mA, casi todo lo que
   da un puerto USB 2.0. El PTC de 750 mA protege si alguien saltea el límite
 
