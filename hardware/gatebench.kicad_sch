@@ -5237,7 +5237,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAV199DW"
+		(property "Value" "BAV99DW"
 			(at 241.554 20.066 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5270,7 +5270,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C459846"
+		(property "JLCPCB" "C150465"
 			(at 247.65 22.86 0)
 			(hide yes)
 			(effects
@@ -6848,7 +6848,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 85.09 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -6870,7 +6870,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C238124"
+		(property "JLCPCB" "C492400"
 			(at 85.09 25.4 0)
 			(hide yes)
 			(effects
@@ -7027,7 +7027,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 66.04 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7049,7 +7049,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C238124"
+		(property "JLCPCB" "C492400"
 			(at 66.04 25.4 0)
 			(hide yes)
 			(effects
@@ -8022,7 +8022,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 130.81 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -8044,7 +8044,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C238123"
+		(property "JLCPCB" "C492400"
 			(at 135.89 171.45 0)
 			(hide yes)
 			(effects
@@ -10514,7 +10514,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAV199DW"
+		(property "Value" "BAV99DW"
 			(at 272.03 20.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10547,7 +10547,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C459846"
+		(property "JLCPCB" "C150465"
 			(at 278.13 22.86 0)
 			(hide yes)
 			(effects
