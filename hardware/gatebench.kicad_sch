@@ -5270,6 +5270,15 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C459846"
+			(at 247.65 22.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Quad Surface Mount Low Leakage Diode, SOT-363"
 			(at 247.65 22.86 0)
 			(hide yes)
@@ -5640,7 +5649,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8785,6 +8794,33 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C2883741"
+			(at 160.02 90.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 160.02 90.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "2 tiras hembra 1x24 2,54 mm 8,5 mm (la UPduino va enchufada)"
+			(at 160.02 90.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "UPduino v3.1, by tinyvVsion.ai inc."
 			(at 160.02 90.17 0)
 			(hide yes)
@@ -10505,6 +10541,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C459846"
+			(at 278.13 22.86 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

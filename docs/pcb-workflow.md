@@ -170,3 +170,4 @@ que serigrafía.
 - [ ] En el netlist, cada pin con función (CS, CLK, MOSI…) contra el nombre de su red: el ERC no lo detecta.
 - [ ] DRC: 0 sin conectar, 0 eléctricos, paridad 0.
 - [ ] Serigrafía al final.
+- [ ] Archivos de fabricación con `fab.py`: ninguna pieza de la BOM sin LCSC, lo que no monta JLC marcado `Assembly=hand`, y la vista previa de JLC revisada (rotaciones).

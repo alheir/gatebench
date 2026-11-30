@@ -9121,6 +9121,33 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C38183"
+			(at 53.34 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 53.34 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "FJ5461BH (verificar pinout contra CA56-12EWA)"
+			(at 53.34 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "4 digit 7 segment high efficiency red LED, common anode"
 			(at 53.34 167.64 0)
 			(hide yes)
@@ -13162,6 +13189,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C37208"
+			(at 180.34 73.66 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

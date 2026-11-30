@@ -4531,6 +4531,15 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C18185602"
+			(at 41.275 106.045 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 41.275 106.045 0)
 			(hide yes)
@@ -4936,6 +4945,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C32816"
+			(at 217.17 86.36 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5477,6 +5495,15 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C49257"
+			(at 92.71 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 92.71 88.9 0)
 			(hide yes)
@@ -5725,6 +5752,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C459846"
+			(at 111.76 88.9 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6427,6 +6463,24 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C10081"
+			(at 76.2 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 76.2 133.35 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7282,6 +7336,33 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C202373"
+			(at 67.31 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 67.31 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Alps RK09K 10k lineal: verificar valor y curva del codigo antes de comprar"
+			(at 67.31 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Potentiometer"
 			(at 67.31 38.1 0)
 			(hide yes)
@@ -7902,6 +7983,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C459846"
+			(at 165.10 129.54 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

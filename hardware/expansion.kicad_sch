@@ -5001,6 +5001,15 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C492434"
+			(at 143.51 77.47 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Generic connector, double row, 02x06, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 143.51 77.47 0)
 			(hide yes)
@@ -5112,6 +5121,15 @@
 				(font
 					(size 1.27 1.27)
 					(italic yes)
+				)
+			)
+		)
+		(property "JLCPCB" "C160404"
+			(at 135.89 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6419,6 +6437,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C124382"
+			(at 101.6 81.28 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

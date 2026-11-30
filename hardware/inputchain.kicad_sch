@@ -7476,6 +7476,15 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C492416"
+			(at 71.12 171.45 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
 			(at 71.12 171.45 0)
 			(hide yes)
@@ -8436,6 +8445,24 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C255515"
+			(at 175.26 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 175.26 111.76 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9852,6 +9879,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C492401"
+			(at 215.9 109.22 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
