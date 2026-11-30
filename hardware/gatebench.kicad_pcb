@@ -7413,7 +7413,7 @@
 				)
 			)
 		)
-		(property "Value" "1"
+		(property "Value" "0.47"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "734564c9-4c5f-4576-b48b-0eda52f390b0")
@@ -7458,7 +7458,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22936"
+		(property "JLCPCB" "C23411"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
