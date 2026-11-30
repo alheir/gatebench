@@ -114,6 +114,7 @@ que serigrafía.
 | Freerouting 2.4.1 ignora `--max-passes` | Para solo cuando deja de mejorar; usar `-oit 5` y un `timeout` holgado |
 | Autorouter clavado en ~130 sin rutear | Eran los nets de plano: sacarles los pines en el DSN |
 | Ruteo incremental clavado (121 sin rutear con pocas nets libres) | Hacer el ruteo completo de nuevo; es más confiable |
+| DRC con cientos de `via_diameter`/`annular_width` y netclasses perdidas después de un script | `pcbnew` guardó una placa cargada desde fuera de la carpeta del proyecto y reescribió el `.kicad_pro` con valores por defecto. Siempre cargar y guardar la placa en su ruta real; si pasa, `git checkout` del `.kicad_pro` |
 | `pcbnew` crashea al iterar pistas o zonas después de `Remove()` | Borrar pistas editando el texto del `.kicad_pcb` |
 | Aviso `PCB_VIA::GetWidth called without a layer` | En KiCad 10 las vias tienen ancho por capa: `GetWidth(pcbnew.F_Cu)` |
 | `kipy` `begin_commit()` cierra KiCad | No editar por IPC; editar archivos con KiCad cerrado |
