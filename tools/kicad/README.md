@@ -1,0 +1,45 @@
+# tools/kicad
+
+Scripts para automatizar esquemático y PCB en KiCad 10 desde Python. Salieron de rutear GateBench con
+asistencia de IA; el porqué de cada uno está en [`docs/pcb-workflow.md`](../../docs/pcb-workflow.md).
+
+Las rutas (`D:/dev/itba/gatebench/...`), el origen de la placa (`X0, Y0 = 72.5, 21.2`) y el tamaño
+(170×130) están fijos en cada script. Para otro proyecto, cambiarlos arriba de cada archivo.
+
+## Cómo se corren
+
+- Los que importan `pcbnew` van con el Python de KiCad: `"C:/Program Files/KiCad/10.0/bin/python.exe" script.py`.
+- Los de texto (`schedit.py`, `stripnets.py`, `reannotate.py`, `bomcross.py`) van con cualquier Python 3.
+- En Git Bash, `MSYS_NO_PATHCONV=1` para pasar nombres de net que empiezan con `/`, y rutas de script
+  en formato `C:/...`.
+- KiCad no tiene que tener abierto el PCB mientras corren: escriben el archivo.
+
+## Genéricos
+
+| Script | Qué hace |
+|---|---|
+| `schedit.py` | Helpers para editar `.kicad_sch` como texto: bloques, propiedades, cables, junctions. Entiende el formato con tabs de KiCad y el de 2 espacios de la MCP |
+| `reannotate.py` | Renumera referencias sin huecos, hoja por hoja y de arriba a la izquierda hacia abajo a la derecha. Respeta una lista de referencias fijas. Primero simula; `--apply` aplica |
+| `bomcross.py` | Cruza la BOM (netlist XML) con la lista basic/preferred de JLCPCB |
+| `pcbsync.py` | "Update PCB from Schematic" por script: empareja por UUID, cambia footprints, agrega y borra piezas, reasigna nets. `PCBSYNC_KEEP=1` conserva el ruteo |
+| `pcbfields.py` | Copia campos (JLCPCB, Description, Datasheet) y atributos BOM/DNP del esquemático a los footprints |
+| `spot.py` | Mueve cada pieza al lugar libre (por courtyard) más cercano a un punto |
+| `legalize.py` | Elimina solapes: fija las piezas grandes y corre las chicas al lugar libre más cercano. Las referencias que se pasan como argumento quedan fijas |
+| `fanout.py` | Via + pista corta junto a cada pad SMD de los nets de plano (GND, +3V3). Esquiva pads, pistas y vias de otros nets. Variables: `FANOUT_VD`, `FANOUT_CL`, `FANOUT_FORCE`; argumentos: sólo esas referencias |
+| `stripnets.py` | Borra pistas y vias de ciertos nets, o las que tocan ciertos puntos (`--at X,Y`), editando el texto |
+| `route.sh` | Receta de ruteo: exporta DSN, saca los nets de plano, prohíbe In1/In2 y corre Freerouting 2.4.1 |
+| `powercheck.py` | Mide por el cobre la distancia de cada pin de alimentación a la fuente y a su capacitor más cercano |
+
+## Específicos de GateBench (`gatebench/`)
+
+Quedan como ejemplo de uso; tienen referencias y coordenadas de esta placa.
+
+| Script | Qué hizo |
+|---|---|
+| `place4.py`, `place4b.py` | Placement por bloques: anclas explícitas más empaquetado de piezas chicas cerca de lo que conectan |
+| `aesthetic.py` | Escalera R-2R en grilla y test points a 5 mm o más de botones y switches |
+| `usb2.py` | Par USB D+/D− a mano, con el ESD junto al conector |
+| `stripkeep.py` | Borra el ruteo salvo lo hecho a mano |
+| `rpack.py` | Reemplaza grupos de 4 resistencias por arrays `R_Pack04_Split` |
+| `fields.py` | Unificación de valores y números de parte JLCPCB |
+| `ws8.py` | Cadena de WS2812 de 10 a 8 |

@@ -1,0 +1,128 @@
+# Flujo de PCB asistido por IA: lo que aprendimos con GateBench
+
+Notas para reusar en otras placas. Cubre herramientas, el flujo que funcionó, decisiones de diseño,
+problemas comunes y trucos. Los scripts están en [`tools/kicad/`](../tools/kicad/README.md).
+
+GateBench: 4 capas, 170×130 mm, ~320 piezas, todo de un lado, ensamblado en JLCPCB.
+
+## 1. Herramientas
+
+| Herramienta | Para qué | Comentario |
+|---|---|---|
+| `kicad-cli` (KiCad 10.0.4) | ERC, DRC, netlist XML, exports | Determinístico y rápido. Siempre la verificación final |
+| Python de KiCad + `pcbnew` (SWIG) | Placement, sync, fanout, importar SES | Hace el trabajo pesado. Editar con KiCad cerrado |
+| MCP de KiCad | Agregar símbolos al esquemático, ver regiones, pin locations | Útil para el esquemático. Lenta, y Freerouting la colgó una vez |
+| IPC API (`kipy` 0.8.0) | Leer la placa abierta en vivo | Leer anda; `begin_commit()` cierra KiCad 10.0.4. No la usamos para editar |
+| Freerouting 2.4.1 en JDK 25 | Autoruteo | La 2.1 nunca termina en modo headless. La 2.4.1 termina sola y lista lo que no ruteó |
+| Base de partes de JLC (CDFER) | Elegir basic/preferred, stock | `basic-preferred.csv` (~3 MB) y la SQLite completa en stock (~500 MB) |
+| Inkscape / script propio | Vectorizar logos para serigrafía | El trace de Inkscape por CLI no funcionó; un script de contornos con numpy sí |
+
+## 2. Flujo que funcionó
+
+1. **Revisar el esquemático contra el documento de definición.** Encontró desvíos reales: footprint de
+   5 pines para un chip de 6 (el ESD SRV05-4, que dejaba D− sin protección), LEDs mal mapeados a sus
+   bits y la BSP leyendo las entradas cruzadas.
+2. **Cerrar el esquemático antes de tocar la placa:** valores unificados, números de parte JLC reales,
+   referencias renumeradas sin huecos, ERC limpio.
+3. **Sincronizar el PCB por UUID** (`pcbsync.py` + `pcbfields.py`) hasta paridad 0.
+4. **Placement por bloques:** primero las anclas (conectores en el borde mirando hacia afuera,
+   agujeros, módulos, filas de LEDs y switches), después las piezas chicas cerca de lo que conectan, y
+   al final el legalizador.
+5. **Fanout de los planos** (`fanout.py`): via + pista corta en cada pad SMD de GND y +3V3.
+6. **Ruteo** (`route.sh`): DSN sin los nets de plano y con las capas internas prohibidas. Freerouting
+   rutea en ~6–10 min.
+7. **Importar, rellenar zonas y correr DRC.** Lo que falte (1–4 conexiones) se cierra a mano.
+8. **Medir la potencia** (`powercheck.py`) y corregir placement o topología.
+9. **Serigrafía al final**, cuando nada más se mueve.
+
+Regla de orden: **lo que invalida trabajo va primero.** Placement antes que potencia, potencia antes
+que serigrafía.
+
+## 3. Decisiones de diseño
+
+- **Stackup:** F.Cu señal / In1 GND sólido / In2 +3V3 sólido / B.Cu señal. Dejar que el autorouter
+  use In2 partió el plano de +3V3 en hasta 34 islas. Con In2 prohibida igual ruteó el 100%.
+- **Planos en vez de pistas para GND y +3V3.** Con planos, lo que importa es tener el desacople cerca
+  del pin y vias cortas, no que "la pista pase por el capacitor".
+- **Rieles por pista con topología controlada desde el esquemático.** El autorouter arma cadenas
+  arbitrarias. Para que el LDO analógico no colgara del final de la tira de WS2812, se agregó una
+  ferrite que crea un net propio (`+5V_ANA`) desde la entrada. Así queda una estrella forzada por la
+  netlist.
+- **Protección de entrada junto al conector:** PTC → TVS → ferrite, a pocos milímetros del USB.
+- **LDO principal AMS1117 (basic, 1 A, SOT-223) y un LDO aparte de bajo ruido para lo analógico.**
+- **Mixed-signal:** un solo GND continuo, partición física en lugar de cortes en el plano, bloque
+  analógico en una esquina con sus jacks hacia el borde, lejos de los WS2812 y del VGA.
+- **Clases de net:** Power 0,5 mm, Power_High 0,8 mm, Analog con 0,3 mm de clearance. La lista de
+  Analog se genera desde el netlist, porque contiene nombres automáticos que cambian al renumerar.
+- **JLCPCB:** priorizar basic y preferred; cada parte extended suma un cargo fijo, así que se repiten
+  partes cuando se puede (los dos jacks son el mismo). Arrays de resistencias donde no importa la
+  tolerancia (LEDs, pull-downs), discretas al 1% en la escalera R-2R.
+- **LEDs a 3,3 V:** elegir la resistencia por la Vf. El verde esmeralda (Vf ~2,8 V) encandila con
+  470 Ω y varía mucho entre lotes; con 4,7k queda parejo con los demás.
+- **Placa educativa:** conectores mirando hacia afuera, test points a 5 mm o más de lo que se presiona,
+  cosas a la vista (nada debajo de módulos, salvo resistencias serie y desacoples).
+
+## 4. Qué aportó cada uno
+
+- **Diseñador:** requisitos, decisiones de layout y estética, y detectar lo que una revisión
+  automática no ve: el USB-B apuntando para cualquier lado, un jack mirando hacia adentro, test points
+  pegados a botones, el riesgo de una pista fina.
+- **Gemini (segunda opinión dirigida):** criterios mixed-signal con fuentes (Ott, ADI MT-031/MT-101,
+  AN-1368): LDO analógico aparte, bulk de los WS2812 con resistencia serie, buffer en la entrada del
+  ADC, R-2R de 10k, resonancia de ferrites. Rinde más con un prompt concreto que lista las partes
+  reales.
+- **Claude:** auditoría del esquemático contra el documento, automatización con scripts, cruce con la
+  base de JLC, iteraciones de placement y ruteo, mediciones y verificación con DRC/ERC.
+
+## 5. Problemas comunes
+
+| Problema | Solución |
+|---|---|
+| Freerouting 2.1 nunca termina en modo headless | Usar 2.4.1 (requiere JDK 25, se puede usar portable) |
+| Freerouting 2.4.1 ignora `--max-passes` | Para solo cuando deja de mejorar; usar `-oit 5` y un `timeout` holgado |
+| Autorouter clavado en ~130 sin rutear | Eran los nets de plano: sacarles los pines en el DSN |
+| Ruteo incremental clavado (121 sin rutear con pocas nets libres) | Hacer el ruteo completo de nuevo; es más confiable |
+| `pcbnew` crashea al iterar pistas o zonas después de `Remove()` | Borrar pistas editando el texto del `.kicad_pcb` |
+| Aviso `PCB_VIA::GetWidth called without a layer` | En KiCad 10 las vias tienen ancho por capa: `GetWidth(pcbnew.F_Cu)` |
+| `kipy` `begin_commit()` cierra KiCad | No editar por IPC; editar archivos con KiCad cerrado |
+| La MCP no encuentra símbolos de bibliotecas legacy (`.lib`) | Copiar la definición desde otra hoja que ya lo use |
+| La MCP escribe bloques con 2 espacios y a veces pegados a un `)` | Parsear ambos formatos; separar con salto de línea |
+| Una regex no-greedy borró la mitad de una propiedad y desbalanceó el archivo | Verificar el balance de paréntesis después de cada edición |
+| Git Bash convierte `/net` en una ruta de Windows | `MSYS_NO_PATHCONV=1` y rutas de script `C:/...` |
+| Git Bash se come las barras invertidas de los heredocs | Escribir los scripts a archivo con un editor, no por heredoc |
+| El sync no cambia footprints ni borra piezas eliminadas (MCP) | `pcbsync.py` por UUID |
+| Al girar un footprint, el conector quedó mirando hacia adentro | Verificar la orientación con los pads, no con la rotación |
+| El scratchpad de la sesión se borra | Scripts y backups en carpetas persistentes, o en el repo |
+| Freerouting se come la RAM | `-Xmx4g` |
+
+## 6. Tips & tricks
+
+- **Medir antes de suponer.** El mapa de congestión, la ocupación por courtyards, `powercheck.py` y
+  la paridad del DRC cambiaron decisiones más de una vez.
+- **Backups con nombre en cada paso grande** (`pcb_routed_v5`, `pcb_pre_power`...). Volver atrás es más
+  barato que desarmar un intento fallido.
+- **Lo hecho a mano, bloqueado.** Las pistas bloqueadas pasan al DSN como `fix` y Freerouting las respeta.
+- **El legalizador acepta piezas fijas:** sin eso, una grilla prolija se desarma por un capacitor que
+  estaba en el medio.
+- **Fanout con via de 0,45 mm y clearance de 0,22** como segunda pasada para los pads apretados.
+- **Si no entra una via, ir por superficie** hasta el GND más cercano (D9: pista de 0,13 mm entre filas
+  de pines, con mínimo de placa bajado a 0,127 mm, que JLC fabrica).
+- **Para forzar topología, usar el esquemático** (un net nuevo con una ferrite o una resistencia de
+  0 Ω), no pelearse con el autorouter.
+- **Ubicar por el centro del cuerpo, no por el origen del footprint:** en THT el origen suele ser el
+  pin 1.
+- **USB de full speed (12 Mbps):** no exige impedancia controlada. Rutear el par paralelo y corto, con
+  el ESD junto al conector y sin ramales largos.
+
+## 7. Checklist para la próxima placa
+
+- [ ] Documento de definición y esquemático revisados juntos (footprints con la cantidad de pines
+      correcta, mapeo de bits, nets de alimentación).
+- [ ] Números de parte JLC reales en cada símbolo, con basic y preferred primero.
+- [ ] Clases de net y patrones definidos, y la lista de Analog generada desde el netlist.
+- [ ] Conectores mirando hacia afuera, verificado con los pads.
+- [ ] Desacoples a menos de ~3 mm de su pin, medido.
+- [ ] Protección de entrada junto al conector.
+- [ ] Planos sin islas después del ruteo.
+- [ ] DRC: 0 sin conectar, 0 eléctricos, paridad 0.
+- [ ] Serigrafía al final.
