@@ -808,6 +808,14 @@
       {
         "netclass": "Analog",
         "pattern": "RDAC_OUT"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/Power & USB/+5V_ANA"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V_UP"
       }
     ]
   },

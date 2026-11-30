@@ -346,8 +346,11 @@ USB-B (5 V) ─────────────┐
 5 V externo → Schottky ──┴→ PTC 750 mA → TVS 5 V → ferrite
   → riel 5 V   (WS2812, level shifters)
   → AMS1117-3.3 (1 A, SOT-223 con pour) → riel 3.3 V   (74HC, 595 del DAC vía RC, periféricos)
-  → AP2112K-3.3 dedicado → riel 3.3 V_ANA   (ADC, opamp)
+  → ferrite propia → AP2112K-3.3 dedicado → riel 3.3 V_ANA   (ADC, opamp)
 ```
+
+La rama del LDO analógico sale de la entrada de 5 V por su propia ferrite (net `+5V_ANA`), así no
+comparte pista con la cadena de WS2812 y no ve sus picos de corriente.
 
 El LDO aparte para el riel analógico cuesta centavos y saca del ADC los escalones de carga
 digital (LEDs, display, FPGA) que el regulador principal no filtra. Reemplaza a la ferrite que
