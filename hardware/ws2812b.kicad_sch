@@ -4987,6 +4987,15 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C52140417"
+			(at 63.5 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
 			(at 63.5 55.88 0)
 			(hide yes)
@@ -6770,6 +6779,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C157928"
+			(at 68.58 114.3 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
