@@ -160,6 +160,10 @@ que serigrafía.
 - [ ] Clases de net y patrones definidos, y la lista de Analog generada desde el netlist.
 - [ ] Conectores mirando hacia afuera, verificado con los pads.
 - [ ] Desacoples a menos de ~3 mm de su pin, medido.
+- [ ] Bulk en el camino de la corriente (fuente → capacitor → carga), no en una rama al final.
+      Si lleva resistencia en serie es un amortiguador y su posición importa poco (`railpath.py`).
+- [ ] Tramos de alimentación que solo llegan a test points: angostos (`railpath.py`).
+- [ ] Modelos 3D apoyados en la placa y conectores mirando hacia afuera en el render (`glbz.py`).
 - [ ] Protección de entrada junto al conector.
 - [ ] Planos sin islas después del ruteo.
 - [ ] DRC: 0 sin conectar, 0 eléctricos, paridad 0.
