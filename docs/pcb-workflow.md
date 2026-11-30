@@ -62,19 +62,51 @@ que serigrafía.
 - **Placa educativa:** conectores mirando hacia afuera, test points a 5 mm o más de lo que se presiona,
   cosas a la vista (nada debajo de módulos, salvo resistencias serie y desacoples).
 
-## 4. Qué aportó cada uno
+## 4. Cómo se trabajó
 
-- **Diseñador:** requisitos, decisiones de layout y estética, y detectar lo que una revisión
-  automática no ve: el USB-B apuntando para cualquier lado, un jack mirando hacia adentro, test points
-  pegados a botones, el riesgo de una pista fina.
-- **Gemini (segunda opinión dirigida):** criterios mixed-signal con fuentes (Ott, ADI MT-031/MT-101,
-  AN-1368): LDO analógico aparte, bulk de los WS2812 con resistencia serie, buffer en la entrada del
-  ADC, R-2R de 10k, resonancia de ferrites. Rinde más con un prompt concreto que lista las partes
-  reales.
-- **Claude:** auditoría del esquemático contra el documento, automatización con scripts, cruce con la
-  base de JLC, iteraciones de placement y ruteo, mediciones y verificación con DRC/ERC.
+- **Revisión humana en cada etapa.** La revisión automática no detecta cosas como el USB-B apuntando
+  para cualquier lado, un jack mirando hacia adentro, test points pegados a botones o el riesgo de una
+  pista fina. Mirar la placa renderizada después de cada pasada.
+- **Segunda opinión dirigida para temas de criterio** (mixed-signal, alimentación): rinde mucho más
+  con un prompt concreto que lista las partes reales, el stackup y preguntas puntuales, y pidiendo
+  fuentes.
+- **Automatizar lo repetitivo y medir lo dudoso:** scripts para sync, placement, fanout y ruteo;
+  DRC/ERC y mediciones propias como verificación, nunca "debería andar".
 
-## 5. Problemas comunes
+## 5. Referencias
+
+**Diseño mixed-signal, masa y desacople**
+
+- Henry W. Ott, *Partitioning and Layout of a Mixed-Signal PCB*, Printed Circuit Design, junio 2001.
+- Henry W. Ott, *Electromagnetic Compatibility Engineering*, Wiley, 2009 (cap. 16, mixed-signal).
+- Analog Devices, MT-031, *Grounding Data Converters and Solving the Mystery of "AGND" and "DGND"*.
+- Analog Devices, MT-101, *Decoupling Techniques*.
+- Analog Devices, AN-1368, *Ferrite Bead Demystified* (resonancia LC y amortiguamiento).
+- Microchip, AN688 (Bonnie C. Baker), *Layout Tips for 12-Bit A/D Converter Applications*.
+- Eric Bogatin, *Signal and Power Integrity — Simplified*, Prentice Hall (caminos de retorno, planos).
+
+**Componentes**
+
+- Microchip, MCP3204/3208, hoja de datos DS21298.
+- Diodes Inc., AP2112; Advanced Monolithic Systems, AMS1117.
+- Murata, BLM18 (ferrites); Worldsemi, WS2812B; WCH, CH340.
+- Nexperia/TI, 74HC595 y 74HC165.
+
+**Estándares y fabricación**
+
+- USB-IF, *Universal Serial Bus Specification Revision 2.0* (full speed, límite de capacidad en VBUS).
+- JLCPCB, *PCB Capabilities* (ancho y separación mínimos, stackups de 4 capas):
+  <https://jlcpcb.com/capabilities/pcb-capabilities>
+- Digilent, *Basys 3 Reference Manual* y esquemático (referencia de placa educativa).
+
+**Herramientas**
+
+- KiCad, documentación (formatos de archivo, scripting en Python, IPC API): <https://docs.kicad.org>
+- Freerouting: <https://github.com/freerouting/freerouting>
+- Base de partes de JLCPCB: <https://github.com/yaqwsx/jlcparts> y
+  <https://github.com/CDFER/jlcpcb-parts-database>
+
+## 6. Problemas comunes
 
 | Problema | Solución |
 |---|---|
@@ -95,7 +127,7 @@ que serigrafía.
 | El scratchpad de la sesión se borra | Scripts y backups en carpetas persistentes, o en el repo |
 | Freerouting se come la RAM | `-Xmx4g` |
 
-## 6. Tips & tricks
+## 7. Tips & tricks
 
 - **Medir antes de suponer.** El mapa de congestión, la ocupación por courtyards, `powercheck.py` y
   la paridad del DRC cambiaron decisiones más de una vez.
@@ -114,7 +146,7 @@ que serigrafía.
 - **USB de full speed (12 Mbps):** no exige impedancia controlada. Rutear el par paralelo y corto, con
   el ESD junto al conector y sin ramales largos.
 
-## 7. Checklist para la próxima placa
+## 8. Checklist para la próxima placa
 
 - [ ] Documento de definición y esquemático revisados juntos (footprints con la cantidad de pines
       correcta, mapeo de bits, nets de alimentación).
