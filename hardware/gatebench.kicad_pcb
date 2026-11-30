@@ -73510,6 +73510,28 @@
 			)
 		)
 	)
+	(gr_text "0"
+		(at 149.6 96.94 0)
+		(layer "F.SilkS")
+		(uuid "9b72c4e4-912d-44d6-8516-b2dcb39596a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "1"
+		(at 149.6 99.48 0)
+		(layer "F.SilkS")
+		(uuid "72ee7f26-bbc6-4a87-a64e-154b02839dad")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "DM"
 		(at 149.748745 44.796249 0)
 		(layer "F.SilkS")
@@ -73554,18 +73576,7 @@
 			)
 		)
 	)
-	(gr_text "00 BTN  01 1Hz\n10 10Hz 11 12M"
-		(at 155.109487 104.6475 0)
-		(layer "F.SilkS")
-		(uuid "ad4e81e0-6746-4bce-8c98-96475da100da")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "CLK SEL"
+	(gr_text "DIP"
 		(at 156.063444 90.073076 0)
 		(layer "F.SilkS")
 		(uuid "9209f7eb-fa8e-4041-93ad-b8375d66c747")
