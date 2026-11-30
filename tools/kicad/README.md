@@ -49,3 +49,5 @@ Quedan como ejemplo de uso; tienen referencias y coordenadas de esta placa.
 | `silklabels.py` | Rótulos: pinout del LA y de la cadena, conectores, números de bit, nets de test points, UPduino, JP2, recuadro de inventario |
 | `silk2.py`–`silk5.py` | Segunda pasada: rótulos de jacks y jumpers, polaridades, D-pad, tabla del DIP, contornos de bloques |
 | `silk6.py` | Cara de abajo: tablas de las cadenas, árbol de alimentación, parche blanco para el N° de placa y QR al repo (`PCB_BARCODE`, armado en F y espejado con `Flip`) |
+| `silk8.py` | Mueve los rótulos que quedan tapados por cuerpos (UPduino montada, conectores, botones) al lugar visible libre más cercano |
+| `silk7.py` | Recuadros de bloque como polígonos: unión de courtyards y rótulos de cada bloque, cierre morfológico con chaflanes, borde compartido dibujado una vez, cortes en pads, textos ajenos y serigrafía de otros footprints; nombre en pestaña knockout |
