@@ -21086,7 +21086,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3dmodels/AUDIO-TH_PJ-320A-4P-DIP.step"
 			(offset
-				(xyz 9.2 -2.3 0)
+				(xyz 7.016 -2.3 2.5)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -49501,7 +49501,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3dmodels/AUDIO-TH_PJ-320A-4P-DIP.step"
 			(offset
-				(xyz 9.2 -2.3 0)
+				(xyz 7.016 -2.3 2.5)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -58113,7 +58113,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3dmodels/RES-ADJ-TH_RK09K1130A5R.step"
 			(offset
-				(xyz 3.5 -2.5 0)
+				(xyz 6.177 -2.5 7.78)
 			)
 			(scale
 				(xyz 1 1 1)
