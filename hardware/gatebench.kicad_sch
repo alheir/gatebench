@@ -3841,15 +3841,29 @@
 		)
 		(uuid "1bd1be42-06e8-4aea-85d1-0fe5249c12c3")
 	)
-	(label "IOB_25B_G3"
+	(global_label "PMOD_1"
+		(shape bidirectional)
 		(at 190.5 71.12 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "1ecd59c6-eb4c-4e63-b6e3-24e22a39f901")
+		(uuid "39c42ce8-ceb7-48e1-aff8-8dcc6847c72b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 190.5 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(global_label "PMOD_1"
 		(shape bidirectional)
@@ -3930,15 +3944,29 @@
 			)
 		)
 	)
-	(label "SCL"
+	(global_label "SCL"
+		(shape input)
 		(at 195.58 101.6 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "6852b345-44c5-4a86-8f4c-e14a765a608f")
+		(uuid "40adb061-860d-4330-9851-c50868a7e1f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(global_label "PMOD_3"
 		(shape bidirectional)
@@ -3963,25 +3991,53 @@
 			)
 		)
 	)
-	(label "SDA"
+	(global_label "SDA"
+		(shape input)
 		(at 195.58 99.06 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "c5150b37-f53d-4a97-ad9d-0bb3ca57b236")
+		(uuid "1916d476-3441-4393-a5c7-70b1e268efca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(label "IOB_25B_G3"
+	(global_label "PMOD_1"
+		(shape bidirectional)
 		(at 262.89 34.29 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "cea63229-3cde-45ff-ac22-b41210b61a37")
+		(uuid "223f61b2-d208-498e-ab08-489fd21a53b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 262.89 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(label "CLK_12M_EXT"
 		(at 245.11 34.29 180)
@@ -10372,6 +10428,108 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Diode:BAV199DW")
+		(at 278.13 22.86 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dda7c3fc-f47f-40a4-93f5-d845df8f33ef")
+		(property "Reference" "D1"
+			(at 278.64 25.40 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAV199DW"
+			(at 272.03 20.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 278.13 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds30417.pdf"
+			(at 278.13 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Quad Surface Mount Low Leakage Diode, SOT-363"
+			(at 278.13 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0c133e77-2cd6-492c-be13-3ff8114f8a27")
+		)
+		(pin "3"
+			(uuid "5dc1a81e-9ca2-4c8a-a871-c588f227269c")
+		)
+		(pin "6"
+			(uuid "c11badfb-5650-4dac-a598-8bec129d16b6")
+		)
+		(pin "4"
+			(uuid "80ff9f46-0790-461d-9a22-ba4fa797150e")
+		)
+		(pin "5"
+			(uuid "149cdb42-c239-4f69-b1f2-af5893616d31")
+		)
+		(pin "1"
+			(uuid "2d9f9d11-4ac9-400e-85e1-ead6439075f3")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f"
+					(reference "D1")
+					(unit 2)
+				)
+			)
+		)
+	)(no_connect
+		(at 278.13 27.94)
+		(uuid "f85f22ae-793a-424e-97e6-ef1b164b26a6")
+	)(no_connect
+		(at 270.51 22.86)
+		(uuid "ee7265f6-ad19-44e9-bd70-41d437b1a67e")
+	)(no_connect
+		(at 285.75 22.86)
+		(uuid "d807f708-3e6d-48ed-b0e7-0b940dc190c1")
 	)
 	(sheet_instances
 		(path "/"

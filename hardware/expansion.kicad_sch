@@ -1532,7 +1532,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 0)
 					(length 5.08)
 					(name "1"
@@ -1550,7 +1550,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -2.54 0)
 					(length 5.08)
 					(name "2"
@@ -1568,7 +1568,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -5.08 0)
 					(length 5.08)
 					(name "3"
@@ -1586,7 +1586,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -7.62 0)
 					(length 5.08)
 					(name "4"
@@ -1798,7 +1798,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 0)
 					(length 5.08)
 					(name "1"
@@ -1816,7 +1816,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -2.54 0)
 					(length 5.08)
 					(name "2"
@@ -1834,7 +1834,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -5.08 0)
 					(length 5.08)
 					(name "3"
@@ -1852,7 +1852,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -7.62 0)
 					(length 5.08)
 					(name "4"
@@ -3250,25 +3250,53 @@
 		)
 		(uuid "e3ad5226-eae6-45e7-b3ec-6046b1fd4572")
 	)
-	(label "SDA"
+	(global_label "SDA"
+		(shape input)
 		(at 124.46 111.76 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
-		(uuid "06b511f0-de24-4454-9bdb-97a23a7b6e17")
+		(uuid "b19c606c-ac7b-4a13-8c39-1a7d2ee90716")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(label "SCL"
+	(global_label "SCL"
+		(shape input)
 		(at 124.46 114.3 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
-		(uuid "82c1a751-6900-4509-a51a-0b55b1727fb7")
+		(uuid "9f2245a2-e5c8-4eef-9211-53276758913d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "PMOD_2"
 		(shape input)
@@ -3390,7 +3418,7 @@
 			)
 		)
 	)
-	(global_label "PMOD_7"
+	(global_label "SPI_MISO"
 		(shape input)
 		(at 38.1 97.79 180)
 		(fields_autoplaced yes)
@@ -3414,7 +3442,7 @@
 			)
 		)
 	)
-	(global_label "PMOD_7"
+	(global_label "SPI_MISO"
 		(shape input)
 		(at 152.4 72.39 0)
 		(fields_autoplaced yes)
@@ -3510,7 +3538,7 @@
 			)
 		)
 	)
-	(global_label "PMOD_8"
+	(global_label "SPI_MOSI"
 		(shape input)
 		(at 38.1 102.87 180)
 		(fields_autoplaced yes)
@@ -3582,7 +3610,7 @@
 			)
 		)
 	)
-	(global_label "PMOD_9"
+	(global_label "SPI_SCK"
 		(shape input)
 		(at 152.4 77.47 0)
 		(fields_autoplaced yes)
@@ -3630,7 +3658,7 @@
 			)
 		)
 	)
-	(global_label "PMOD_8"
+	(global_label "SPI_MOSI"
 		(shape input)
 		(at 152.4 74.93 0)
 		(fields_autoplaced yes)
@@ -3750,7 +3778,7 @@
 			)
 		)
 	)
-	(global_label "PMOD_9"
+	(global_label "SPI_SCK"
 		(shape input)
 		(at 63.5 97.79 0)
 		(fields_autoplaced yes)
@@ -6633,7 +6661,7 @@
 		)
 		(uuid "9e7980aa-3ed4-4368-81e0-4f5ff99e1a1d")
 	)
-	(global_label "PMOD_9"
+	(global_label "SPI_SCK"
 		(at 96.52 78.74 180)
 		(effects
 			(font
@@ -6653,7 +6681,7 @@
 		)
 		(uuid "af3b3027-51e8-4e18-be3a-a4b287be60e4")
 	)
-	(global_label "PMOD_8"
+	(global_label "SPI_MOSI"
 		(at 96.52 81.28 180)
 		(effects
 			(font
@@ -6673,7 +6701,7 @@
 		)
 		(uuid "ae6efdc1-0930-4da9-a942-ed390c706f2b")
 	)
-	(global_label "PMOD_7"
+	(global_label "SPI_MISO"
 		(at 96.52 83.82000000000001 180)
 		(effects
 			(font
