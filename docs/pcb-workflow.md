@@ -126,6 +126,9 @@ que serigrafía.
 | Al girar un footprint, el conector quedó mirando hacia adentro | Verificar la orientación con los pads, no con la rotación |
 | El scratchpad de la sesión se borra | Scripts y backups en carpetas persistentes, o en el repo |
 | Freerouting se come la RAM | `-Xmx4g` |
+| La MCP importa SVG sin huecos (logo macizo) | `svglogo.py`: contorno menos la unión de los huecos |
+| Campos de simulación (`Sim.Pins`, `Sim.Device`) aparecen en la serigrafía | No copiarlos al PCB; ocultar todo campo que no sea referencia o valor |
+| Mover piezas después de rutear rompe sus conexiones | Serigrafía sin mover footprints; si hay que mover, volver a rutear |
 
 ## 7. Tips & tricks
 
@@ -143,6 +146,7 @@ que serigrafía.
   0 Ω), no pelearse con el autorouter.
 - **Ubicar por el centro del cuerpo, no por el origen del footprint:** en THT el origen suele ser el
   pin 1.
+- **Logos y títulos en la cara de abajo** cuando no hay componentes de ese lado: hay lugar de sobra. Espejarlos.
 - **USB de full speed (12 Mbps):** no exige impedancia controlada. Rutear el par paralelo y corto, con
   el ESD junto al conector y sin ramales largos.
 

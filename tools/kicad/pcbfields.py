@@ -18,7 +18,7 @@ for f in b.GetFootprints():
         continue
     fields, nobom, dnp = info[f.GetReference()]
     for k, v in fields.items():
-        if k in ('Footprint', 'Value', 'Reference'):
+        if k in ('Footprint', 'Value', 'Reference') or k.startswith(('Sim.', 'KiLib')):
             continue
         isnew = not f.HasField(k)
         f.SetField(k, v)

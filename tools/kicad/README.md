@@ -29,6 +29,8 @@ Las rutas (`D:/dev/itba/gatebench/...`), el origen de la placa (`X0, Y0 = 72.5, 
 | `stripnets.py` | Borra pistas y vias de ciertos nets, o las que tocan ciertos puntos (`--at X,Y`), editando el texto |
 | `route.sh` | Receta de ruteo: exporta DSN, saca los nets de plano, prohíbe In1/In2 y corre Freerouting 2.4.1 |
 | `powercheck.py` | Mide por el cobre la distancia de cada pin de alimentación a la fuente y a su capacitor más cercano |
+| `silkrefs.py` | Referencias a 1,0 mm, valores fuera de la serigrafía, cada referencia al primer lado libre de su pieza; oculta (queda en Fab) si no entra |
+| `svglogo.py` | Importa un logo SVG a serigrafía conservando huecos (resta booleana) y con espejado opcional para la cara de abajo |
 
 ## Específicos de GateBench (`gatebench/`)
 
@@ -43,3 +45,4 @@ Quedan como ejemplo de uso; tienen referencias y coordenadas de esta placa.
 | `rpack.py` | Reemplaza grupos de 4 resistencias por arrays `R_Pack04_Split` |
 | `fields.py` | Unificación de valores y números de parte JLCPCB |
 | `ws8.py` | Cadena de WS2812 de 10 a 8 |
+| `silklabels.py` | Rótulos: pinout del LA y de la cadena, conectores, números de bit, nets de test points, UPduino, JP2, recuadro de inventario |
