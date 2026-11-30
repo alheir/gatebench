@@ -5093,7 +5093,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 43.18 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5115,7 +5115,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C238123"
+		(property "JLCPCB" "C492400"
 			(at 38.1 133.35 0)
 			(hide yes)
 			(effects
@@ -7508,7 +7508,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 38.1 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7530,7 +7530,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C238123"
+		(property "JLCPCB" "C492400"
 			(at 38.1 147.32 0)
 			(hide yes)
 			(effects
