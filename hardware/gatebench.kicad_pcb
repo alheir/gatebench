@@ -17939,6 +17939,17 @@
 			(uuid "d46159da-80ea-4cc1-a553-85ebc7df46bd")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step"
+			(offset
+				(xyz 1.5 -2 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "TestPoint:TestPoint_Pad_D1.5mm"
 		(layer "F.Cu")
@@ -23113,7 +23124,7 @@
 			(uuid "298592d8-8990-4f52-abd4-dfb79615c2d6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24793,7 +24804,7 @@
 			(uuid "c4932217-d2f6-4524-9e7f-8d2ad62d9051")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32777,7 +32788,7 @@
 			(uuid "845f672a-ccea-4a34-aa18-574067cf9e4c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38680,7 +38691,7 @@
 			(uuid "fa579fee-069e-40d4-8c36-ea01166473e4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47868,7 +47879,7 @@
 			(uuid "544d057a-c9b0-41c8-8ca8-73cf65dfb799")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -55892,7 +55903,7 @@
 			(uuid "78a5d7eb-b62a-40de-823f-3f50134e45b3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H8mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
