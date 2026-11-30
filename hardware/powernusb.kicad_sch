@@ -5013,7 +5013,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "+3V3_ANA"
 			(at 198.12 132.5879 0)
 			(hide yes)
 			(show_name no)
@@ -5025,7 +5025,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 195.58 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5041,6 +5041,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238124"
+			(at 200.66 134.62 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5341,7 +5350,7 @@
 				)
 			)
 		)
-		(property "Value" "TestPoint_Probe"
+		(property "Value" "5V_EXT"
 			(at 37.7825 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -5352,7 +5361,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 39.37 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5368,6 +5377,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238124"
+			(at 39.37 59.69 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5403,7 +5421,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -5419,7 +5437,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "UART_TX"
 			(at 189.23 69.3421 0)
 			(hide yes)
 			(show_name no)
@@ -5769,7 +5787,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint_Probe"
+		(property "Value" "GND"
 			(at 252.73 133.0324 0)
 			(hide yes)
 			(show_name no)
@@ -5781,7 +5799,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 254 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5797,6 +5815,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238122"
+			(at 248.92 133.35 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5849,7 +5876,7 @@
 				)
 			)
 		)
-		(property "Value" "TestPoint_Probe"
+		(property "Value" "GND"
 			(at 247.3324 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5861,7 +5888,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 247.65 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5877,6 +5904,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238122"
+			(at 247.65 133.35 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7239,7 +7275,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7255,7 +7291,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "DP"
 			(at 128.27 75.6921 0)
 			(hide yes)
 			(show_name no)
@@ -7319,7 +7355,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7335,7 +7371,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "UART_RX"
 			(at 189.23 57.6579 0)
 			(hide yes)
 			(show_name no)
@@ -7415,7 +7451,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "GND"
 			(at 246.38 136.6521 0)
 			(hide yes)
 			(show_name no)
@@ -7427,7 +7463,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 243.84 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7443,6 +7479,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238122"
+			(at 248.92 134.62 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8169,7 +8214,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "VBUS"
 			(at 66.04 66.5479 0)
 			(hide yes)
 			(show_name no)
@@ -8181,7 +8226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 63.5 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8197,6 +8242,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238124"
+			(at 68.58 68.58 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8393,7 +8447,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8409,7 +8463,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "DM"
 			(at 130.81 75.6921 0)
 			(hide yes)
 			(show_name no)
@@ -8489,7 +8543,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint_Probe"
+		(property "Value" "GND"
 			(at 39.37 82.8674 90)
 			(hide yes)
 			(show_name no)
@@ -8501,7 +8555,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 35.56 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8517,6 +8571,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238122"
+			(at 35.56 80.01 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9714,7 +9777,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "+5V"
 			(at 172.2121 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9726,7 +9789,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 170.18 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9742,6 +9805,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238124"
+			(at 170.18 31.75 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9794,7 +9866,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "+3V3"
 			(at 146.05 132.5879 0)
 			(hide yes)
 			(show_name no)
@@ -9806,7 +9878,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 143.51 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -9822,6 +9894,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238124"
+			(at 148.59 134.62 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10128,7 +10209,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "GND"
 			(at 250.19 136.6521 0)
 			(hide yes)
 			(show_name no)
@@ -10140,7 +10221,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 252.73 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10156,6 +10237,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238122"
+			(at 247.65 134.62 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

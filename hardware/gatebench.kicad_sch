@@ -5890,7 +5890,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -5906,7 +5906,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "CLK_12M"
 			(at 236.7279 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6827,7 +6827,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "+3V3_UP"
 			(at 87.1221 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -6839,7 +6839,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 85.09 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -6855,6 +6855,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238124"
+			(at 85.09 25.4 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6997,7 +7006,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "+5V_UP"
 			(at 64.0079 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -7009,7 +7018,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 66.04 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7025,6 +7034,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238124"
+			(at 66.04 25.4 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7547,7 +7565,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7563,7 +7581,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "SDA"
 			(at 92.2021 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -7983,7 +8001,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "BTN_CLK"
 			(at 133.35 169.4179 0)
 			(hide yes)
 			(show_name no)
@@ -7995,7 +8013,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
 			(at 130.81 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -8011,6 +8029,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C238123"
+			(at 135.89 171.45 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9541,7 +9568,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -9557,7 +9584,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "SCL"
 			(at 92.2021 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -9988,7 +10015,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10004,7 +10031,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "PMOD_1"
 			(at 271.2721 38.1 0)
 			(hide yes)
 			(show_name no)
