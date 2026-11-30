@@ -10781,11 +10781,11 @@
 				)
 			)
 		))
-  (symbol (lib_id "power:+5V") (at 162.56 128.27 0) (unit 1)
+  (symbol (lib_id "power:+5V") (at 162.56 120.65 0) (unit 1)
     (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
     (uuid "5901be70-8aad-4b44-afc5-5d81a297ad14")
     (property "Reference" "#PWR0401"
-      (at 162.56 124.46 0)
+      (at 162.56 116.84 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -10796,7 +10796,7 @@
 				)
     )
     (property "Value" "+5V"
-      (at 162.56 131.826 0)
+      (at 162.56 124.206 0)
       (show_name no)
       (do_not_autoplace no)
       (effects
@@ -10806,7 +10806,7 @@
 				)
     )
     (property "Footprint" ""
-      (at 162.56 128.27 0)
+      (at 162.56 120.65 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -10817,7 +10817,7 @@
 				)
     )
     (property "Datasheet" ""
-      (at 162.56 128.27 0)
+      (at 162.56 120.65 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -10828,7 +10828,7 @@
 				)
     )
     (property "Description" "Power symbol creates a global label with name \"+5V\""
-      (at 162.56 128.27 0)
+      (at 162.56 120.65 0)
       (hide yes)
       (show_name no)
       (do_not_autoplace no)
@@ -11354,4 +11354,90 @@
       )
     )
   )
-)
+  (symbol (lib_id "Device:FerriteBead") (at 162.56 124.46 0) (unit 1)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (uuid "beb37cda-5e4e-4237-99d2-24d450bd1647")
+    (property "Reference" "FB2"
+      (at 158.75 125.095 90)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Value" "BLM18PG121SN1D"
+      (at 166.37 124.46 90)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+      (at 160.782 124.46 90)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Datasheet" ""
+      (at 162.56 124.46 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Description" "Ferrite bead"
+      (at 162.56 124.46 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (pin "1" (uuid "f3754b56-2c40-4816-b36f-d388583f23c3"))
+    (pin "2" (uuid "eb4b7f36-8363-4777-b82d-98d7ce0b8385"))
+    (instances
+      (project "gatebench"
+        (path "/f24451ff-caac-4926-9774-6edc1451b63f/f1e36a76-d4f7-4739-93d9-8a7e171e9ab1"
+          (reference "FB2")
+          (unit 1)
+        )
+      )
+    )
+  
+		(property "JLCPCB" "C14709"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+
+	(label "+5V_ANA"
+		(at 162.56 132.08 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0804ecce-5ae8-45a8-83dc-a852bf176663")
+	))
