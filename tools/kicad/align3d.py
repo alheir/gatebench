@@ -3,6 +3,9 @@
 # (pads matched by position, not number), then write that as the model offset/rotation.
 # usage: align3d.py  REF[@ANG]=other_lib.pretty:FOOTPRINT=model.step  [...]     (edits the board in place)
 # @ANG forces the rotation when the pad pattern is symmetric (check the 3D view: connectors must face out)
+# optional 4th field  =DX,DY,DZ  is where the model sits in the OTHER footprint (mm, y down, z up);
+# for EasyEDA: DX,DY = (c_origin - head) * 0.254 from the SVGNODE attrs (easyeda2kicad 1.0.1 drops them);
+# their z is not consistent between models, so set DZ by measuring with glbz.py (body bottom must sit at board top)
 import math, sys
 import pcbnew
 
@@ -33,7 +36,8 @@ def fit(src, dst, only=None):
 
 b = pcbnew.LoadBoard(PCB)
 for arg in sys.argv[1:]:
-    ref, other, model = arg.split('=')
+    ref, other, model, *rest = arg.split('=')
+    dx, dy, dz = map(float, rest[0].split(',')) if rest else (0.0, 0.0, 0.0)
     ref, _, force = ref.partition('@')
     f = b.FindFootprintByReference(ref)
     lib, name = f.GetFPID().GetLibNickname().wx_str(), f.GetFPID().GetLibItemName().wx_str()
@@ -48,7 +52,10 @@ for arg in sys.argv[1:]:
         ms.pop()
     m = pcbnew.FP_3DMODEL()
     m.m_Filename = model
-    m.m_Offset = pcbnew.VECTOR3D(tx, -ty, 0)              # 3D y points up
+    a = math.radians(ang)
+    ox = dx * math.cos(a) - dy * math.sin(a) + tx         # model origin carried through the same fit
+    oy = dx * math.sin(a) + dy * math.cos(a) + ty
+    m.m_Offset = pcbnew.VECTOR3D(ox, -oy, dz)             # 3D y points up
     m.m_Rotation = pcbnew.VECTOR3D(0, 0, -ang)             # board angles are clockwise on screen
     ms.append(m)
 b.Save(PCB)
