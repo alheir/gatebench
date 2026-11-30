@@ -2022,7 +2022,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "10u"
 			(at 200.66 142.2401 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2066,7 +2066,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C14663"
+		(property "JLCPCB" "C19702"
 			(at 204.47 143.51 0)
 			(hide yes)
 			(show_name no)

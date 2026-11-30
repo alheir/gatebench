@@ -29,6 +29,7 @@ Las rutas (`D:/dev/itba/gatebench/...`), el origen de la placa (`X0, Y0 = 72.5, 
 | `stripnets.py` | Borra pistas y vias de ciertos nets, o las que tocan ciertos puntos (`--at X,Y`), editando el texto |
 | `route.sh` | Receta de ruteo: exporta DSN, saca los nets de plano, prohíbe In1/In2 y corre Freerouting 2.4.1 |
 | `powercheck.py` | Mide por el cobre la distancia de cada pin de alimentación a la fuente y a su capacitor más cercano |
+| `railpath.py` | Topología de un riel por el cobre: distancia de cada carga a la fuente y a un capacitor, y si el capacitor queda en el camino. Lista los tramos anchos que solo llegan a un test point; `RAILPATH_NARROW=0.3` los angosta |
 | `silkrefs.py` | Referencias a 1,0 mm, valores fuera de la serigrafía, cada referencia al primer lado libre de su pieza; oculta (queda en Fab) si no entra |
 | `svglogo.py` | Importa un logo SVG a serigrafía conservando huecos (resta booleana) y con espejado opcional para la cara de abajo |
 | `chamfer.py` | Reemplaza esquinas de 90° de pistas por un tramo a 45° (hasta 1 mm por lado), salvo sobre pads o vias. Cargar y guardar en la ruta real del proyecto |

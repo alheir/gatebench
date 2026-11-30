@@ -58119,7 +58119,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -60941,7 +60941,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -90)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -72468,7 +72468,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "10u"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "5d71b93d-1245-4a28-9b53-935c72f88dc3")
@@ -72513,7 +72513,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C14663"
+		(property "JLCPCB" "C19702"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -81992,7 +81992,7 @@
 	(segment
 		(start 207.5 58.5399)
 		(end 203.0445 62.9954)
-		(width 0.5)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "+3V3_ANA")
 		(uuid "c88bfb5a-d6b7-48ea-91bc-aa7a418715ba")
@@ -82032,7 +82032,7 @@
 	(segment
 		(start 207.5 57.2)
 		(end 207.5 58.5399)
-		(width 0.5)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "+3V3_ANA")
 		(uuid "fdfafb88-ecf6-48b8-bee9-15db3fc814d9")
@@ -83248,7 +83248,7 @@
 	(segment
 		(start 174 40.0736)
 		(end 174.2905 40.0736)
-		(width 0.8)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "/Power & USB/preVBUS")
 		(uuid "1a39d943-391a-41dc-b124-f71efef24514")
@@ -83288,7 +83288,7 @@
 	(segment
 		(start 165.1449 31.4128)
 		(end 165.3392 31.4128)
-		(width 0.8)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "/Power & USB/preVBUS")
 		(uuid "64570be0-8a7c-4adb-b791-b6847e9734c4")
@@ -83312,7 +83312,7 @@
 	(segment
 		(start 165.3392 31.4128)
 		(end 174 40.0736)
-		(width 0.8)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "/Power & USB/preVBUS")
 		(uuid "f8d80860-ccc1-47da-bbd2-86ad85cdfdaa")
@@ -83352,7 +83352,7 @@
 	(segment
 		(start 185.0564 55.5564)
 		(end 175.596 55.5564)
-		(width 0.8)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "/Power & USB/preVBUS")
 		(uuid "b7cd965f-03ec-4d08-8465-5d213998ff62")
@@ -83360,7 +83360,7 @@
 	(segment
 		(start 175.596 55.5564)
 		(end 174.2905 54.2509)
-		(width 0.8)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "/Power & USB/preVBUS")
 		(uuid "e0928684-d6e8-42fe-9ad0-d338f8ee0a29")
@@ -83368,7 +83368,7 @@
 	(segment
 		(start 186.7 57.2)
 		(end 185.0564 55.5564)
-		(width 0.8)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "/Power & USB/preVBUS")
 		(uuid "f3aeae2d-67c2-49ba-8534-93b07bb67875")
@@ -83376,7 +83376,7 @@
 	(segment
 		(start 174.2905 54.2509)
 		(end 174.2905 40.0736)
-		(width 0.8)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "/Power & USB/preVBUS")
 		(uuid "f78d0107-06b9-4a22-bd81-a593f8c15448")
@@ -86912,7 +86912,7 @@
 	(segment
 		(start 93.4667 65.4)
 		(end 89.3537 65.4)
-		(width 0.5)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "+5V_UP")
 		(uuid "14a7a690-371c-4037-a47b-48549b3526d2")
@@ -86920,7 +86920,7 @@
 	(segment
 		(start 89.3537 65.4)
 		(end 84.5514 60.5977)
-		(width 0.5)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "+5V_UP")
 		(uuid "1dcf1ccd-6c11-4a38-b287-514a78d7d3a8")
@@ -87480,7 +87480,7 @@
 	(segment
 		(start 90.2571 67.2958)
 		(end 99.9833 67.2958)
-		(width 0.5)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "+3V3_UP")
 		(uuid "0e690cb4-6932-4def-864a-96b418d07ce0")
@@ -87504,7 +87504,7 @@
 	(segment
 		(start 83.8449 60.8836)
 		(end 90.2571 67.2958)
-		(width 0.5)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "+3V3_UP")
 		(uuid "288628d8-0d6f-47ee-826e-dc217d1270aa")
@@ -87512,7 +87512,7 @@
 	(segment
 		(start 83.8449 60.241)
 		(end 83.8449 60.8836)
-		(width 0.5)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "+3V3_UP")
 		(uuid "2f4c8f6f-5017-47d3-bc77-3d6778f643ba")
@@ -98044,7 +98044,7 @@
 	(segment
 		(start 177.5659 39.0966)
 		(end 178.7067 40.2374)
-		(width 0.8)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "VBUS")
 		(uuid "019afae1-cf4a-42ea-a06a-ec4832270008")
@@ -98140,7 +98140,7 @@
 	(segment
 		(start 191.9 57.2)
 		(end 190.9499 57.2)
-		(width 0.8)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "VBUS")
 		(uuid "4c5a2251-7813-4c85-aa17-4dac5a8253e8")
@@ -98148,7 +98148,7 @@
 	(segment
 		(start 190.9499 57.2)
 		(end 178.7067 44.9568)
-		(width 0.8)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "VBUS")
 		(uuid "89f534ec-f0ff-4cef-9b71-5eac05a0f79f")
@@ -98156,7 +98156,7 @@
 	(segment
 		(start 178.7067 44.9568)
 		(end 178.7067 40.2374)
-		(width 0.8)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "VBUS")
 		(uuid "dec95610-b19a-44a1-9cea-c344c0958ad3")
