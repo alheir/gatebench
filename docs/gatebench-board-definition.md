@@ -295,10 +295,12 @@ ahora con hardware real en la mano.
 
 - Level shifter 3.3 → 5 V (74AHCT1G125): obligatorio, no opcional
 - 330 Ω en serie en DIN
-- 470 µF de bulk (electrolítico) en el riel de 5 V, con 0,47 Ω en serie: amortigua el rebote LC del
-  cable al enchufar y sostiene en parte el riel ante los pulsos de los LED (no es un reservorio: con la
-  resistencia en serie su ubicación importa poco). Supera el límite de 10 µF de USB al conectar; la
-  solución limpia (load switch con arranque suave y bulk sin resistencia) queda para la rev B
+- Bulk de 470 µF + 1 Ω (C40, R113) **no poblado (DNP)**, con el footprint en la placa. El rebote LC al
+  enchufar ya queda amortiguado por la resistencia del cable y del PTC (~0,6 Ω frente a ~0,2 Ω de
+  impedancia característica), y con el brillo limitado los pulsos de los LED los cubren los 10 µF de cada
+  punta de la cadena y los 100 nF por LED. Sin el bulk, la placa respeta el límite de 10 µF de USB al
+  conectar. Si en las pruebas aparece caída o rebote, se sueldan a mano. Para la rev B: load switch con
+  arranque suave y bulk sin resistencia junto a los LEDs
 - Brillo máximo limitado en la BSP (~25%): 8 LEDs en blanco pleno son ~480 mA, casi todo lo que
   da un puerto USB 2.0. El PTC de 750 mA protege si alguien saltea el límite
 

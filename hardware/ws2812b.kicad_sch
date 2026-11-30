@@ -6872,7 +6872,7 @@
 		(uuid "287aa9c7-12e4-4bf6-854a-648edc385bd4")
 	)
   (symbol (lib_id "Device:R") (at 105.41 30.48 90) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes)
     (uuid "be8107dd-0e68-4573-8dbd-f5bbadd67c42")
     (property "Reference" "R113"
       (at 105.41 27.94 0)
@@ -6884,7 +6884,7 @@
 					)
 				)
     )
-    (property "Value" "0.47"
+    (property "Value" "1"
       (at 105.41 26.67 0)
       (show_name no)
       (do_not_autoplace no)
@@ -6938,7 +6938,7 @@
       )
     )
   
-		(property "JLCPCB" "C23411"
+		(property "JLCPCB" "C22936"
 			(at 0 0 0)
 			(hide yes)
 			(effects
@@ -6948,7 +6948,7 @@
 			)
 		))
   (symbol (lib_id "Device:C_Polarized") (at 101.6 34.29 0) (unit 1)
-    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes)
     (uuid "4314ffef-1435-4ab4-a203-b2822da2ea5e")
     (property "Reference" "C40"
       (at 105.41 34.29 0)
