@@ -449,7 +449,7 @@ El PCB es la mitad del trabajo. Lo que hace que la placa se use:
 | 7 | Alimentación | **USB-B o 5 V externos (bornera/Molex)** | La entrada externa sirve para demos sin PC; sigue siendo 5 V por el LDO |
 | 8 | LEDs | **SMD 0805, ensamblados en JLC** | Los tres colores son basic en 0805; resistencias elegidas para vista directa a 3.3 V |
 | 9 | PNP del display | **MMBT3906** | Alcanza con la corriente real (~56 mA por dígito) y es preferida en JLC |
-| 10 | WS2812 | **8 + salida encadenable** | Con bulk de 470 µF y brillo limitado en la BSP para no pasar los 500 mA de un USB |
+| 10 | WS2812 | **8 + salida encadenable** | Brillo limitado en la BSP para no pasar los 500 mA de un USB; bulk de 470 µF previsto pero no poblado |
 | 11 | Salida del DAC | **Jack 3.5 mm line out, sin BNC** | Mismo PJ-320A que la entrada (una sola parte extended); los ganchos sirven para el osciloscopio |
 
 ### Pendiente
