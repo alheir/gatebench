@@ -2129,7 +2129,7 @@
 				)
 			)
 			(symbol "upduino_v3_1_1_1"
-				(pin power_out line
+				(pin power_in line
 					(at -20.32 29.21 0)
 					(length 2.54)
 					(name "GND"
@@ -2291,7 +2291,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin power_in line
 					(at -20.32 6.35 0)
 					(length 2.54)
 					(name "GND"
@@ -2867,7 +2867,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin power_in line
 					(at 20.32 13.97 180)
 					(length 2.54)
 					(name "GND"
