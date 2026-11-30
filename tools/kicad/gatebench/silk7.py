@@ -84,6 +84,7 @@ def overlaps(a, c, g=0):
 
 tabs = []
 done_polys = []
+DRAW_LINES = False      # outlines looked busy on this board: tabs only (lines still used to place them)
 RCLOSE = {'WS2812': 4.0}
 TAB_NEAR = {'ANALOG': (140.0, 52.0)}       # preferred tab spot (board mm); default: topmost edge
 TAB_INSIDE = {'ANALOG'}                     # off-line tabs must sit inside the block
@@ -193,7 +194,7 @@ for name, refs in BLOCKS.items():
     # draw the outline, broken around pads, foreign texts and the tab
     blockers = [p for p in PADS] + foreign + ([placed] if placed else [])
     nseg = 0
-    for a, c in edges:
+    for a, c in (edges if DRAW_LINES else []):
         eb = pcbnew.BOX2I(pcbnew.VECTOR2I(min(a.x, c.x), min(a.y, c.y)), pcbnew.VECTOR2L(abs(c.x - a.x) + 1, abs(c.y - a.y) + 1))
         near_sh = [g for g in SHAPES if overlaps(eb, g.GetBoundingBox(), MM(0.6))]
         L = math.hypot(c.x - a.x, c.y - a.y)
