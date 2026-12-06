@@ -14,7 +14,7 @@ J7,Conn_01x02_Pin,PinHeader_1x02_P2.54mm_Vertical,C492401,
 J8,CHAIN_EXT,PinHeader_1x06_P2.54mm_Vertical,C37208,
 J9,ANALOG_SEL,PinHeader_1x03_P2.54mm_Vertical,C49257,
 J10,AUDIO_OUT,PJ-320A,C18185602,
-J11,DE15_Socket_HighDensity_MountingHoles,DSUB-15-HD_Socket_Horizontal_P2.29x2.54mm_EdgePinOffset8.35mm_Housed_MountingHolesOffset10.89mm,,VGA HD15 hembra RA (verificar footprint antes de comprar)
+J11,DE15_Socket_HighDensity_MountingHoles,DSUB-15-HD_Socket_Horizontal_P2.29x2.54mm_EdgePinOffset8.35mm_Housed_MountingHolesOffset10.89mm,C75754,"VGA HD15 hembra RA, CONNFLY DS1038-15FBNSiA74-0CC (footprint verificado contra plano)"
 J12,WS2812_OUT,JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal,C157928,
 JP3,Jumper_2_Open,PinHeader_1x02_P2.54mm_Vertical,C492401,
 KEYBOARD1,KEYBOARD,PinHeader_1x08_P2.54mm_Horizontal,C492416,
