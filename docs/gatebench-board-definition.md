@@ -251,6 +251,12 @@ Los finales piden textualmente *"una FPGA y un DAC paralelo... señal triangular
 
 Es un DAC SPI hecho con lógica discreta. Didácticamente vale más que un chip.
 
+**Orden de los bits: el DAC se escribe LSB first.** En la escalera, QA del 595 es el MSB (el nodo
+que va al buffer, U12 pin 3) y QH el LSB (el nodo con la terminación R98+R99 a masa). El 595
+desplaza SER → QA → … → QH, así que el primer bit que entra termina en QH: con SPI MSB first el
+valor sale invertido bit a bit. El driver manda el byte LSB first (o lo invierte antes de mandarlo).
+El MCP3204, en el mismo bus, sigue siendo MSB first: el orden se elige por transacción, según el CS.
+
 **Sobre los bits:** un R-2R de 8 bits con resistores al 1% **no garantiza monotonicidad**. La
 precisión depende del apareamiento de relaciones, no del valor absoluto. Opciones: poblar con
 0.1% (en 0603 no es caro) → 8 bits reales; o poblar con 1% y asumir ~6 bits efectivos.
