@@ -424,9 +424,8 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:BAV199DW"
+		(symbol "Diode:BAV99"
 			(pin_names
-				(offset 0.0254)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -435,16 +434,6 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "BAV199DW"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -454,7 +443,17 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(property "Value" "BAV99"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -465,7 +464,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds30417.pdf"
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -476,7 +475,7 @@
 					)
 				)
 			)
-			(property "Description" "Quad Surface Mount Low Leakage Diode, SOT-363"
+			(property "Description" "BAV99 High-speed switching diodes, SOT-23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -487,17 +486,7 @@
 					)
 				)
 			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Quad diode"
+			(property "ki_keywords" "diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -508,7 +497,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?363*"
+			(property "ki_fp_filters" "SOT?23*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -519,7 +508,7 @@
 					)
 				)
 			)
-			(symbol "BAV199DW_0_1"
+			(symbol "BAV99_0_1"
 				(polyline
 					(pts
 						(xy -5.08 0) (xy 5.08 0)
@@ -532,12 +521,14 @@
 						(type none)
 					)
 				)
+			)
+			(symbol "BAV99_1_1"
 				(polyline
 					(pts
 						(xy -3.81 1.27) (xy -1.27 0) (xy -3.81 -1.27) (xy -3.81 1.27) (xy -3.81 1.27) (xy -3.81 1.27)
 					)
 					(stroke
-						(width 0.254)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
@@ -549,7 +540,7 @@
 						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -1.27 1.27)
 					)
 					(stroke
-						(width 0.254)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
@@ -584,7 +575,7 @@
 						(xy 1.27 1.27) (xy 3.81 0) (xy 1.27 -1.27) (xy 1.27 1.27) (xy 1.27 1.27) (xy 1.27 1.27)
 					)
 					(stroke
-						(width 0.254)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
@@ -596,21 +587,7 @@
 						(xy 3.81 1.27) (xy 3.81 -1.27) (xy 3.81 -1.27)
 					)
 					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BAV199DW_1_1"
-				(polyline
-					(pts
-						(xy 6.35 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
@@ -620,7 +597,7 @@
 				(pin passive line
 					(at -7.62 0 0)
 					(length 2.54)
-					(name "A1"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -638,7 +615,7 @@
 				(pin passive line
 					(at 7.62 0 180)
 					(length 2.54)
-					(name "K2"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -656,39 +633,7 @@
 				(pin passive line
 					(at 0 -5.08 90)
 					(length 2.54)
-					(name "K3A4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "BAV199DW_2_1"
-				(polyline
-					(pts
-						(xy 6.35 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "K1A2"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -696,42 +641,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "A3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "K4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5225,7 +5134,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAV199DW")
+		(lib_id "Diode:BAV99")
 		(at 247.65 22.86 0)
 		(unit 1)
 		(body_style 1)
@@ -5246,7 +5155,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAV99DW"
+		(property "Value" "BAV99W"
 			(at 241.554 20.066 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5257,7 +5166,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
 			(at 247.65 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5268,7 +5177,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds30417.pdf"
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf"
 			(at 247.65 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -5279,7 +5188,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C150465"
+		(property "JLCPCB" "C7502727"
 			(at 247.65 22.86 0)
 			(hide yes)
 			(effects
@@ -5288,7 +5197,7 @@
 				)
 			)
 		)
-		(property "Description" "Quad Surface Mount Low Leakage Diode, SOT-363"
+		(property "Description" "High-speed switching diodes, series pair, SOT-323"
 			(at 247.65 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -5302,18 +5211,12 @@
 		(pin "2"
 			(uuid "e723f503-d062-4da9-b712-ff725bf43409")
 		)
+		
 		(pin "3"
-			(uuid "bf7bd4df-538d-48a0-b547-83c52245dd06")
-		)
-		(pin "6"
 			(uuid "24d99a9c-af44-4496-a876-21b164a61712")
 		)
-		(pin "4"
-			(uuid "bac3c748-8c94-4e7f-b07f-1f233b5662e7")
-		)
-		(pin "5"
-			(uuid "924f1825-ba3c-4f2c-bf01-946dbe4760de")
-		)
+		
+		
 		(pin "1"
 			(uuid "2af0d9be-8a70-4fa0-83c3-8fc7a72ce3a4")
 		)
@@ -10528,117 +10431,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Diode:BAV199DW")
-		(at 278.13 22.86 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dda7c3fc-f47f-40a4-93f5-d845df8f33ef")
-		(property "Reference" "D1"
-			(at 278.64 25.40 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAV99DW"
-			(at 272.03 20.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 278.13 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds30417.pdf"
-			(at 278.13 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C150465"
-			(at 278.13 22.86 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Quad Surface Mount Low Leakage Diode, SOT-363"
-			(at 278.13 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0c133e77-2cd6-492c-be13-3ff8114f8a27")
-		)
-		(pin "3"
-			(uuid "5dc1a81e-9ca2-4c8a-a871-c588f227269c")
-		)
-		(pin "6"
-			(uuid "c11badfb-5650-4dac-a598-8bec129d16b6")
-		)
-		(pin "4"
-			(uuid "80ff9f46-0790-461d-9a22-ba4fa797150e")
-		)
-		(pin "5"
-			(uuid "149cdb42-c239-4f69-b1f2-af5893616d31")
-		)
-		(pin "1"
-			(uuid "2d9f9d11-4ac9-400e-85e1-ead6439075f3")
-		)
-		(instances
-			(project "gatebench"
-				(path "/f24451ff-caac-4926-9774-6edc1451b63f"
-					(reference "D1")
-					(unit 2)
-				)
-			)
-		)
-	)(no_connect
-		(at 278.13 27.94)
-		(uuid "f85f22ae-793a-424e-97e6-ef1b164b26a6")
-	)(no_connect
-		(at 270.51 22.86)
-		(uuid "ee7265f6-ad19-44e9-bd70-41d437b1a67e")
-	)(no_connect
-		(at 285.75 22.86)
-		(uuid "d807f708-3e6d-48ed-b0e7-0b940dc190c1")
-	)
+	
 	(sheet_instances
 		(path "/"
 			(page "1")
