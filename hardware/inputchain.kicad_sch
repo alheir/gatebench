@@ -5620,7 +5620,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22397158"
+		(property "JLCPCB" "C557625"
 			(at 168.91 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6304,7 +6304,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22397158"
+		(property "JLCPCB" "C557625"
 			(at 133.35 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7369,7 +7369,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22397158"
+		(property "JLCPCB" "C557625"
 			(at 168.91 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -10731,7 +10731,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22397158"
+		(property "JLCPCB" "C557625"
 			(at 205.74 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11763,7 +11763,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22397158"
+		(property "JLCPCB" "C557625"
 			(at 168.91 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -12121,7 +12121,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C5299503"
+		(property "JLCPCB" "C99421"
 			(at 125.73 170.18 0)
 			(hide yes)
 			(show_name no)
