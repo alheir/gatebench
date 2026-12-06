@@ -5226,17 +5226,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C12624"
-			(at 236.22 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "cd875c8a-9767-4db4-b826-346eeacd6346")
 		)
@@ -5506,17 +5495,6 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.22 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2287"
 			(at 236.22 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5806,17 +5784,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C12624"
-			(at 236.22 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "73ba6e44-f19a-4e6a-8853-70b2b241fd68")
 		)
@@ -5906,17 +5873,6 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.22 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C12624"
 			(at 236.22 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7133,17 +7089,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2287"
-			(at 236.22 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8c65cd2b-e117-4459-be73-847981be9f0a")
 		)
@@ -7233,17 +7178,6 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.22 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2287"
 			(at 236.22 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -8009,17 +7943,6 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.22 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2287"
 			(at 236.22 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9535,17 +9458,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C12624"
-			(at 236.22 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "9fd3caac-94fd-4aba-92b8-38ccead404bf")
 		)
@@ -9713,17 +9625,6 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.22 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C12624"
 			(at 236.22 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9913,17 +9814,6 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.22 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2287"
 			(at 236.22 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -10628,17 +10518,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2287"
-			(at 236.22 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "d3d4bd93-3941-4c99-affb-6911a8a8574e")
 		)
@@ -10961,17 +10840,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C12624"
-			(at 236.22 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "f10bf322-0148-408f-974b-873601714060")
 		)
@@ -11150,17 +11018,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2287"
-			(at 236.22 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "de6d8db2-6a1e-4448-92e4-3baca6711a8d")
 		)
@@ -11328,17 +11185,6 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.22 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2287"
 			(at 236.22 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -11567,17 +11413,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C12624"
-			(at 236.22 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "3ba216c0-de2d-4947-89a4-19d3f55ace1e")
 		)
@@ -11667,17 +11502,6 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 236.22 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C12624"
 			(at 236.22 52.07 0)
 			(hide yes)
 			(show_name no)

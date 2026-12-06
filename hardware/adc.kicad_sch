@@ -4469,17 +4469,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C18185602"
-			(at 41.275 106.045 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "4"
 			(uuid "cc760461-e64a-44f5-9f87-6762476c1185")
 		)
@@ -7336,17 +7325,6 @@
 			)
 		)
 		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-			(at 67.31 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C470307"
 			(at 67.31 38.1 0)
 			(hide yes)
 			(show_name no)

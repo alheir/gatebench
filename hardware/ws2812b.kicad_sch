@@ -2729,17 +2729,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2843785"
-			(at 204.47 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "9af8cfc5-340d-44b2-81ed-c2fa7239ed4d")
 		)
@@ -3948,17 +3937,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2843785"
-			(at 182.88 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "3753b900-d8e1-4798-8e37-9c11343bf34e")
 		)
@@ -4126,17 +4104,6 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 161.29 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2843785"
 			(at 161.29 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4485,17 +4452,6 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 139.7 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2843785"
 			(at 139.7 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5437,17 +5393,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2843785"
-			(at 204.47 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "3416d0d6-5b04-4185-8331-d67649547b2b")
 		)
@@ -5613,17 +5558,6 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 139.7 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2843785"
 			(at 139.7 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6494,17 +6428,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2843785"
-			(at 161.29 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "81fd33b8-719e-433e-9dbd-05f31a2c38df")
 		)
@@ -6592,17 +6515,6 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller"
-			(at 182.88 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2843785"
 			(at 182.88 116.84 0)
 			(hide yes)
 			(show_name no)
