@@ -45,7 +45,7 @@ SPI. La placa enseña serializando.
 |---|--------|-------|---------|
 | 1 | Clock | 1 | `CLK_12M` → `gpio_35` |
 | 2 | VGA 3-3-3 | 11 | R[2:0], G[2:0], B[2:0], HS, VS |
-| 3 | Cadena de scan I/O | 5 | `SER_OUT`, `SCLK`, `RCLK`, `SH/LD`, `SER_IN` |
+| 3 | Cadena de scan I/O | 6 | `SOUT_DIN`, `SOUT_SCLK`, `SOUT_RCLK`, `SIN_SHLD`, `SIN_SCLK`, `SIN_DOUT` |
 | 4 | Bus SPI | 3 | `SCK`, `MOSI`, `MISO` |
 | 5 | CS del DAC R-2R | 1 | `CS_DAC` |
 | 6 | CS del ADC | 1 | `CS_ADC` |
@@ -56,6 +56,9 @@ SPI. La placa enseña serializando.
 | 11 | Pulsador directo | 1 | `BTN0` (reset / clock manual) |
 | 12 | GPIO libre | 3 | `IO0`, `IO1`, `IO2` a header |
 | | **Total** | **32** | |
+
+> Presupuesto original. En el esquemático la cadena terminó con un clock por lado (6 pines, §4.3) y
+> la reserva de GPIO pasó al Pmod; el pinout final es el del esquemático.
 
 **Clock (1 pin).** La UPduino trae el oscilador de 12 MHz en el pin 41 del header; el jumper R16
 lo lleva a `gpio_20`, pero `gpio_35` es el pin ideal para clock porque permite ubicar el PLL al
@@ -83,7 +86,7 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 | Encoder rotativo (A/B/SW) | cadena 165 | 0 |
 | 16 LEDs 0805 (verdes con 4.7 K, amarillos con 1 K, en arrays de 4) | cadena 595 | 0 |
 | Display 4 dígitos 7 seg, ánodo común | cadena 595 | 0 |
-| 4×74HC595 + 4×74HC165 | las cadenas | 5 |
+| 4×74HC595 + 4×74HC165 | las cadenas | 6 |
 | DAC R-2R 8 bits (74HC595 + escalera + opamp) | bus SPI | 1 (CS) |
 | ADC MCP3204 (4 canales, 12 bit) | bus SPI | 1 (CS) |
 | Potenciómetro 10 K | → ADC CH0 | 0 |
@@ -137,11 +140,14 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 
 ### 4.3 Pines y timing
 
-`SCLK` es **compartido** entre las dos cadenas: el 595 desplaza en flanco ascendente de SRCLK y
-el 165 desplaza en flanco ascendente de CLK con SH/LD alto. Es full-duplex, igual que SPI.
+Cada cadena tiene **su propio clock**: `SOUT_SCLK` va a los SRCLK de las 595 y `SIN_SCLK` a los CP
+de las 165. La BSP los mueve juntos (full-duplex, igual que SPI: el 595 desplaza en flanco
+ascendente de SRCLK y el 165 en flanco ascendente de CP con SH/LD alto), pero separados cada
+cadena se puede usar sola: el TP2 maneja las 595 sin tocar las 165. Unirlos liberaría un pin;
+se puede hacer en el gateware (`assign sin_sclk = sout_sclk`) sin cambiar la placa.
 
-- `SER_OUT`, `SCLK`, `RCLK` (latch de salida)
-- `SH/LD`, `SER_IN`
+- Salida: `SOUT_DIN`, `SOUT_SCLK`, `SOUT_RCLK` (latch)
+- Entrada: `SIN_SHLD`, `SIN_SCLK`, `SIN_DOUT`
 - `/OE` del 595 atado a masa (o a `RCLK` invertido si aparece ghosting)
 
 74HC a 3.3 V anda cómodo hasta ~5 MHz. Una vuelta completa de 32 bits a 2 MHz son 16 µs, o sea
@@ -168,8 +174,9 @@ module gb_board_io (
     input  wire [3:0]  digit_sel,
     input  wire [3:0]  key_col,
     // pines físicos
-    output wire ser_out, sclk, rclk, shld,
-    input  wire ser_in
+    output wire sout_din, sout_sclk, sout_rclk,
+    output wire sin_shld, sin_sclk,
+    input  wire sin_dout
 );
 ```
 
