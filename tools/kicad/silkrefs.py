@@ -1,6 +1,8 @@
 # Silkscreen reference cleanup: 1.0 mm text, values off silk, each reference moved to the first free side
 # of its footprint (top, bottom, left, right); hidden (kept on Fab) when nothing fits.
-import pcbnew
+# usage: silkrefs.py [REF ...]  -> only those references move; every other silk reference stays put as an obstacle
+import pcbnew, sys
+ONLY = set(sys.argv[1:])
 
 PCB = 'D:/dev/itba/gatebench/hardware/gatebench.kicad_pcb'
 H, T, GAP = 1.0, 0.15, 0.25
@@ -32,7 +34,14 @@ def prio(f):
     return (0 if r[0] in 'UJ' or r.startswith(('595', '165', 'SW', 'BTN', 'LED', 'RN', 'KEY')) else 1, r)
 
 placed, hidden, moved = [], [], 0
+if ONLY:
+    for f in b.GetFootprints():
+        r_ = f.Reference()
+        if f.GetReference() not in ONLY and r_.IsVisible() and r_.GetLayer() == pcbnew.F_SilkS:
+            obst.append(box(r_.GetBoundingBox(), 0.1))
 for f in sorted(b.GetFootprints(), key=prio):
+    if ONLY and f.GetReference() not in ONLY:
+        continue
     v = f.Value()
     if v.GetLayer() == pcbnew.F_SilkS:
         v.SetLayer(pcbnew.F_Fab)

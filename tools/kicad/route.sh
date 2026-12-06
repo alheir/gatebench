@@ -11,11 +11,20 @@ import pcbnew
 b=pcbnew.LoadBoard('D:/dev/itba/gatebench/hardware/gatebench.kicad_pcb')
 print('dsn', pcbnew.ExportSpecctraDSN(b, '$WIN/raw.dsn'))" 2>&1 | grep -v "Warn\|leak"
 python - <<'EOF'
-import re
+import os, re
 t = open('raw.dsn').read()
 for n in ('GND', '+3V3'):
     t, k = re.subn(r'\(net ' + re.escape(n) + r'\s*\n\s*\(pins[^)]*\)\s*\)', '(net ' + n + ')', t, flags=re.S)
     print('stripped', n, k)
+# ROUTE_ONLY=file: route only the nets listed (one per line); every other net keeps its copper as an obstacle
+# but loses its pins, so Freerouting does not try to "repair" hand-edited copper it cannot accept.
+if os.environ.get('ROUTE_ONLY'):
+    only = set(open(os.environ['ROUTE_ONLY'], encoding='utf-8').read().split('\n')) - {''}
+    def strip(m):
+        name = m.group(1).strip('"')
+        return m.group(0) if name in only else '(net ' + m.group(1) + ')'
+    t, k = re.subn(r'\(net ("[^"]+"|[^\s()]+)\s*\n\s*\(pins[^)]*\)\s*\)', strip, t, flags=re.S)
+    print('route only', len(only), 'of', k)
 open('gatebench.dsn', 'w').write(t)
 open('gatebench.rules', 'w').write('''(rules PCB gatebench
   (autoroute_settings

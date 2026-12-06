@@ -113,7 +113,7 @@ que serigrafía.
 | Freerouting 2.1 nunca termina en modo headless | Usar 2.4.1 (requiere JDK 25, se puede usar portable) |
 | Freerouting 2.4.1 ignora `--max-passes` | Para solo cuando deja de mejorar; usar `-oit 5` y un `timeout` holgado |
 | Autorouter clavado en ~130 sin rutear | Eran los nets de plano: sacarles los pines en el DSN |
-| Ruteo incremental clavado (121 sin rutear con pocas nets libres) | Hacer el ruteo completo de nuevo; es más confiable |
+| Ruteo incremental clavado (121 sin rutear con pocas nets libres) | Freerouting no acepta el cobre editado después del ruteo (chaflanes, stubs finos, arreglos a mano) y se pasa las pasadas "reparándolo". Bloquear todo (`sesmerge.py lock`), rutear con `ROUTE_ONLY=lista` (los demás nets quedan como obstáculo, sin pines) y traer solo esos nets con `sesmerge.py merge`. Si un net largo no pasa, restaurar del backup su tramo que no cambió y dejar que el router cierre lo que falta |
 | DRC con cientos de `via_diameter`/`annular_width` y netclasses perdidas después de un script | `pcbnew` guardó una placa cargada desde fuera de la carpeta del proyecto y reescribió el `.kicad_pro` con valores por defecto. Siempre cargar y guardar la placa en su ruta real; si pasa, `git checkout` del `.kicad_pro` |
 | Footprint de la librería de KiCad sin modelo 3D (el archivo no existe ni en el repo oficial) | `easyeda2kicad --3d --footprint --lcsc_id C…` baja el STEP de EasyEDA; copiarlo a `hardware/3dmodels/` y alinearlo con `align3d.py`. El STEP de EasyEDA puede no coincidir con su propio footprint (pasó con el USB-B: quedó al revés); verificar en el render 3D. easyeda2kicad 1.0.1 además pierde la posición del modelo: el corrimiento XY sale de `c_origin - head` del SVGNODE y la altura se mide con `glbz.py` (la z de EasyEDA no es coherente entre modelos) |
 | `pcbnew` crashea al iterar pistas o zonas después de `Remove()` | Borrar pistas editando el texto del `.kicad_pcb` |
@@ -131,6 +131,7 @@ que serigrafía.
 | La MCP importa SVG sin huecos (logo macizo) | `svglogo.py`: contorno menos la unión de los huecos |
 | Campos de simulación (`Sim.Pins`, `Sim.Device`) aparecen en la serigrafía | No copiarlos al PCB; ocultar todo campo que no sea referencia o valor |
 | Mover piezas después de rutear rompe sus conexiones | Serigrafía sin mover footprints; si hay que mover, volver a rutear |
+| Una pieza movida quedó encima de una pista de otro net (corto) | El chequeo de courtyards no ve el cobre: antes de mover, listar las pistas de la zona en esa capa |
 
 ## 7. Tips & tricks
 

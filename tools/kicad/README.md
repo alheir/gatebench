@@ -27,10 +27,11 @@ Las rutas (`D:/dev/itba/gatebench/...`), el origen de la placa (`X0, Y0 = 72.5, 
 | `legalize.py` | Elimina solapes: fija las piezas grandes y corre las chicas al lugar libre más cercano. Las referencias que se pasan como argumento quedan fijas |
 | `fanout.py` | Via + pista corta junto a cada pad SMD de los nets de plano (GND, +3V3). Esquiva pads, pistas y vias de otros nets. Variables: `FANOUT_VD`, `FANOUT_CL`, `FANOUT_FORCE`; argumentos: sólo esas referencias |
 | `stripnets.py` | Borra pistas y vias de ciertos nets, o las que tocan ciertos puntos (`--at X,Y`), editando el texto |
-| `route.sh` | Receta de ruteo: exporta DSN, saca los nets de plano, prohíbe In1/In2 y corre Freerouting 2.4.1 |
+| `route.sh` | Receta de ruteo: exporta DSN, saca los nets de plano, prohíbe In1/In2 y corre Freerouting 2.4.1. `ROUTE_ONLY=archivo` rutea solo esos nets |
+| `sesmerge.py` | Reruteo parcial: `lock` bloquea todo el cobre; `merge FILE.ses` trae solo los nets nuevos (o los de `ROUTE_ONLY`) y restaura los bloqueos |
 | `powercheck.py` | Mide por el cobre la distancia de cada pin de alimentación a la fuente y a su capacitor más cercano |
 | `railpath.py` | Topología de un riel por el cobre: distancia de cada carga a la fuente y a un capacitor, y si el capacitor queda en el camino. Lista los tramos anchos que solo llegan a un test point; `RAILPATH_NARROW=0.3` los angosta |
-| `silkrefs.py` | Referencias a 1,0 mm, valores fuera de la serigrafía, cada referencia al primer lado libre de su pieza; oculta (queda en Fab) si no entra |
+| `silkrefs.py` | Referencias a 1,0 mm, valores fuera de la serigrafía, cada referencia al primer lado libre de su pieza; oculta (queda en Fab) si no entra. Con referencias como argumento mueve solo esas |
 | `svglogo.py` | Importa un logo SVG a serigrafía conservando huecos (resta booleana) y con espejado opcional para la cara de abajo |
 | `chamfer.py` | Reemplaza esquinas de 90° de pistas por un tramo a 45° (hasta 1 mm por lado), salvo sobre pads o vias. Cargar y guardar en la ruta real del proyecto |
 | `align3d.py` | Monta un modelo 3D hecho para otro footprint (p. ej. EasyEDA vía `easyeda2kicad --3d --footprint --lcsc_id C…`) sobre el nuestro: busca la rotación y traslación que superpone los pads. `REF@ANG` fuerza la rotación si el patrón es simétrico. Siempre revisar en 3D que el conector mire hacia afuera |
@@ -56,4 +57,5 @@ Quedan como ejemplo de uso; tienen referencias y coordenadas de esta placa.
 | `silk8.py` | Mueve los rótulos que quedan tapados por cuerpos (UPduino montada, conectores, botones) al lugar visible libre más cercano |
 | `silk7.py` | Nombres de bloque en pestaña knockout (`DRAW_LINES=True` dibuja además el recuadro poligonal: unión de courtyards y rótulos, cierre morfológico con chaflanes, borde compartido una vez, cortes en pads y textos ajenos). En GateBench se descartaron las líneas |
 | `silktabs.py` | Reubica pestañas de bloque al lugar libre más cercano a un punto (`ANALOG_X ANALOG_Y WS_X WS_Y`) |
+| `display.py` | Reordena el bloque del display: PNP y resistencias de base en grilla bajo 595_1, resistencias de segmento en fila bajo 595_2, las de teclado junto al conector y las serie de la cadena junto a J8. `--refs` ubica sus referencias |
 | `adcswap.py` | Corrige en el cobre el CS/CLK cruzados del ADC: intercambia las llegadas a U10 y mueve el pull-up R63 al tramo de CS. Borra por texto y agrega con `pcbnew` |
