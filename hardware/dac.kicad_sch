@@ -3214,7 +3214,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 206.502 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3257,7 +3257,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 204.47 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3304,7 +3304,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 160.02 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3347,7 +3347,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 160.02 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3394,7 +3394,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 193.802 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3437,7 +3437,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 191.77 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3577,7 +3577,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 164.338 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3620,7 +3620,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 166.37 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3667,7 +3667,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 130.302 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3710,7 +3710,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 128.27 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3835,7 +3835,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 134.62 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3878,7 +3878,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 134.62 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4093,7 +4093,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 189.738 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4136,7 +4136,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 191.77 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4340,7 +4340,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 181.102 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4383,7 +4383,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 179.07 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4563,7 +4563,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 138.938 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4606,7 +4606,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 140.97 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4653,7 +4653,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 117.602 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4696,7 +4696,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 115.57 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4821,7 +4821,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 177.038 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4864,7 +4864,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 179.07 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4989,7 +4989,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 113.538 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5032,7 +5032,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 115.57 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -5177,7 +5177,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 210.82 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5220,7 +5220,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 210.82 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5360,7 +5360,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 172.72 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5403,7 +5403,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 172.72 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5528,7 +5528,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 121.92 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5571,7 +5571,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 121.92 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5870,7 +5870,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 218.44 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5913,7 +5913,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 218.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5960,7 +5960,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 147.32 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6003,7 +6003,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 147.32 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6128,7 +6128,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 143.002 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6171,7 +6171,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 140.97 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6218,7 +6218,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 168.402 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6261,7 +6261,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 166.37 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6387,7 +6387,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 126.238 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6430,7 +6430,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 128.27 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6477,7 +6477,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 151.638 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6520,7 +6520,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 153.67 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6816,7 +6816,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 185.42 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6859,7 +6859,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 185.42 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6906,7 +6906,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 202.438 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6949,7 +6949,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 204.47 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7323,7 +7323,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 155.702 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7366,7 +7366,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 153.67 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7413,7 +7413,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 198.12 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7456,7 +7456,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 198.12 109.22 0)
 			(hide yes)
 			(show_name no)
