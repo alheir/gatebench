@@ -68,31 +68,35 @@ def block(x, y, header, width, cols, h=1.0, ls=1.0):
         o.SetHorizJustify(pcbnew.GR_TEXT_H_ALIGN_LEFT); o.SetVertJustify(pcbnew.GR_TEXT_V_ALIGN_TOP)
         o.SetTextSize(pcbnew.VECTOR2I(MM(hh), MM(hh))); o.SetTextThickness(MM(th))
         o.SetLineSpacing(sp); o.SetPosition(pcbnew.VECTOR2I(MM(xx), MM(yy))); b.Add(o); grp.AddItem(o)
-    put(header, x, y, 1.3, 0.25)
-    s = pcbnew.PCB_SHAPE(b); s.SetShape(pcbnew.SHAPE_T_SEGMENT); s.SetLayer(pcbnew.B_SilkS); s.SetWidth(MM(0.15))
-    s.SetStart(pcbnew.VECTOR2I(MM(x), MM(y + 1.65))); s.SetEnd(pcbnew.VECTOR2I(MM(x - width), MM(y + 1.65)))
-    b.Add(s); grp.AddItem(s)
+    if header:
+        put(header, x, y, 1.3, 0.25)
+        s = pcbnew.PCB_SHAPE(b); s.SetShape(pcbnew.SHAPE_T_SEGMENT); s.SetLayer(pcbnew.B_SilkS); s.SetWidth(MM(0.15))
+        s.SetStart(pcbnew.VECTOR2I(MM(x), MM(y + 1.65))); s.SetEnd(pcbnew.VECTOR2I(MM(x - width), MM(y + 1.65)))
+        b.Add(s); grp.AddItem(s)
+        y += 2.7
     for dx, lines in cols:
-        put('\n'.join(lines), x - dx, y + 2.7, h, 0.15, ls)
+        put('\n'.join(lines), x - dx, y, h, 0.15, ls)
 
-# Boole cheat sheet between POWER and N° PLACA (free area x 159.5-200.5, y 113.2-137.7)
-rows = [('identidad', 'A+0 = A', 'A·1 = A'),
-        ('nulo', 'A+1 = 1', 'A·0 = 0'),
+# Boolean algebra cheat sheet between POWER and the board number box (free area x 159.5-200.5, y 113.2-137.7)
+rows = [('identity', 'A+0 = A', 'A·1 = A'),
+        ('null', 'A+1 = 1', 'A·0 = 0'),
         ('idempot.', 'A+A = A', 'A·A = A'),
         ('complem.', 'A+~{A} = 1', 'A·~{A} = 0'),
-        ('absorción', 'A+AB = A', 'A(A+B) = A'),
+        ('absorption', 'A+AB = A', 'A(A+B) = A'),
         ('', 'A+~{A}B = A+B', 'A(~{A}+B) = AB'),
         ('distrib.', 'A+BC = (A+B)(A+C)', 'A(B+C) = AB+AC'),
         ('De Morgan', '~{A+B} = ~{A}·~{B}', '~{A·B} = ~{A}+~{B}'),
-        ('consenso', 'AB+~{A}C+BC = AB+~{A}C', '')]
-block(200.0, 113.4, 'ÁLGEBRA DE BOOLE', 36.0,
+        ('consensus', 'AB+~{A}C+BC = AB+~{A}C', '')]
+block(200.0, 113.4, 'BOOLEAN ALGEBRA', 36.0,
       [(0, [r[0] for r in rows] + ['dual:']),
-       (9.5, [r[1] for r in rows] + ['+ por ·,  0 por 1']),
+       (9.5, [r[1] for r in rows] + ['swap + and ·, 0 and 1']),
        (26.5, [r[2] for r in rows])], ls=1.3)   # 1.3: room for the overbars
 
-# Verilog of the same flip-flop, between the UPduino header rows (free area x 75.5-138.5, y 35-50)
-block(130.0, 38.3, 'FLIP-FLOP D  (Verilog)', 44.0,
-      [(0, ['module dff (input clk, d, output reg q);',
+# Verilog of the same flip-flop, untitled, as plain code between the UPduino header rows
+# (free area x 75.5-138.5, y 35-50)
+block(128.0, 38.2, None, 0,
+      [(0, ['// q samples d on every rising clk edge',
+            'module dff (input clk, d, output reg q);',
             '  always @(posedge clk)',
             '    q <= d;',
             'endmodule'])], h=1.1)

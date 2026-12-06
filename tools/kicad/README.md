@@ -58,5 +58,5 @@ Quedan como ejemplo de uso; tienen referencias y coordenadas de esta placa.
 | `silk7.py` | Nombres de bloque en pestaña knockout (`DRAW_LINES=True` dibuja además el recuadro poligonal: unión de courtyards y rótulos, cierre morfológico con chaflanes, borde compartido una vez, cortes en pads y textos ajenos). En GateBench se descartaron las líneas |
 | `silktabs.py` | Reubica pestañas de bloque al lugar libre más cercano a un punto (`ANALOG_X ANALOG_Y WS_X WS_Y`) |
 | `display.py` | Reordena el bloque del display: PNP y resistencias de base en grilla bajo 595_1, resistencias de segmento en fila bajo 595_2, las de teclado junto al conector y las serie de la cadena junto a J8. `--refs` ubica sus referencias |
-| `art.py` | Arte en el silk bottom: diagrama de tiempos de un flip-flop D (CLK, D, Q), su Verilog bajo la UPduino y una tabla de álgebra de Boole. Todo en el grupo `art`; correrlo de nuevo lo reemplaza |
+| `art.py` | Arte en el silk bottom: diagrama de tiempos de un flip-flop D (CLK, D, Q), su Verilog (sin título) bajo la UPduino y una tabla de álgebra de Boole, todo en inglés. Todo en el grupo `art`; correrlo de nuevo lo reemplaza |
 | `adcswap.py` | Corrige en el cobre el CS/CLK cruzados del ADC: intercambia las llegadas a U10 y mueve el pull-up R63 al tramo de CS. Borra por texto y agrega con `pcbnew` |
