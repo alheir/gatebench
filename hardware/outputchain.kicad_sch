@@ -13163,6 +13163,15 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 180.34 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "CHAIN_EXT"
 			(at 180.34 83.82 0)
 			(show_name no)

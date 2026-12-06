@@ -6753,6 +6753,15 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 68.58 109.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "WS2812_OUT"
 			(at 68.58 119.38 0)
 			(show_name no)

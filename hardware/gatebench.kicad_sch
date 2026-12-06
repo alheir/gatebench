@@ -5068,6 +5068,15 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 129.54 163.83 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "SW_Push"
 			(at 129.54 166.37 0)
 			(show_name no)
@@ -6836,6 +6845,15 @@
 				(justify right)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 94.742 25.4 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "+3V3_UP"
 			(at 87.1221 22.86 0)
 			(hide yes)
@@ -7013,6 +7031,15 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 56.388 25.4 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Value" "+5V_UP"
@@ -8008,6 +8035,15 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 135.89 161.798 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Value" "BTN_CLK"

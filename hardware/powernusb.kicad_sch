@@ -5013,6 +5013,15 @@
 				(justify right)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 203.2 131.3181 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "+3V3_ANA"
 			(at 198.12 132.5879 0)
 			(hide yes)
@@ -5344,6 +5353,15 @@
 			(at 37.7825 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 37.7825 52.07 90)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5796,6 +5814,15 @@
 				(justify left)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 252.73 131.7624 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "GND"
 			(at 252.73 133.0324 0)
 			(hide yes)
@@ -5879,6 +5906,15 @@
 			(at 246.0625 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 246.0625 128.27 90)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6385,6 +6421,15 @@
 			(at 111.76 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 111.76 54.61 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7127,6 +7172,15 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 55.88 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "Jumper_2_Open"
 			(at 55.88 133.35 0)
 			(show_name no)
@@ -7467,6 +7521,15 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 251.46 137.9219 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Value" "GND"
@@ -8232,6 +8295,15 @@
 				(justify right)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 71.12 65.2781 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "VBUS"
 			(at 66.04 66.5479 0)
 			(hide yes)
@@ -8577,6 +8649,15 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 39.37 80.3274 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Value" "GND"
@@ -9831,6 +9912,15 @@
 				(justify right)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 179.324 31.75 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "+5V"
 			(at 172.2121 29.21 0)
 			(hide yes)
@@ -9918,6 +10008,15 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 151.13 131.3181 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Value" "+3V3"
@@ -10272,6 +10371,15 @@
 				(justify right)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 245.11 137.9219 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "GND"
 			(at 250.19 136.6521 0)
 			(hide yes)
@@ -10354,6 +10462,15 @@
 			(at 26.67 67.818 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 26.67 67.818 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
