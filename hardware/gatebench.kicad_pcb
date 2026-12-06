@@ -2912,7 +2912,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "fb55c25b-8320-42db-854d-89a92062ec02")
@@ -2957,7 +2957,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6085,7 +6085,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "2104ec6d-29fa-4f91-b181-24d9fb6af9a2")
@@ -6130,7 +6130,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14465,7 +14465,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "32b62a7e-1e30-458d-b9af-6f1b1ce34070")
@@ -14510,7 +14510,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16965,7 +16965,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "6d521824-7c29-4fd6-b097-149b8aed976d")
@@ -17010,7 +17010,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19143,7 +19143,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "26113c25-798f-403b-9059-b33b14825868")
@@ -19188,7 +19188,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20381,7 +20381,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "0ce46614-21ad-4e0c-9219-40d024e15257")
@@ -20426,7 +20426,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31289,7 +31289,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "5fb058f9-c15b-4bf1-bacd-fa99faa7d0f1")
@@ -31334,7 +31334,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32901,7 +32901,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "c6600ac2-100d-45c6-8edd-e2d36ea67485")
@@ -32946,7 +32946,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33073,7 +33073,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "863010b9-100a-419f-9e20-718a2d31dccf")
@@ -33118,7 +33118,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39296,7 +39296,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "bf78df14-a582-4e27-9dd5-64df48ff9e50")
@@ -39341,7 +39341,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40398,7 +40398,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "6b0e4a4e-acce-4b2f-a7a2-c931a731e0a7")
@@ -40443,7 +40443,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44135,7 +44135,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "8cd15968-7d96-4219-a097-ff2b93968fb0")
@@ -44180,7 +44180,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47134,7 +47134,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "d7c14997-64af-48cf-8642-6234068d4606")
@@ -47179,7 +47179,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51544,7 +51544,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "246754c7-e212-47c1-bf68-c2bcfcd0bd2f")
@@ -51589,7 +51589,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55362,7 +55362,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "1eb050b6-601d-4ac3-bd1a-037d26306340")
@@ -55407,7 +55407,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56650,7 +56650,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "3c3a8347-c563-46cd-bea3-fd2697b28cd1")
@@ -56695,7 +56695,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56821,7 +56821,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "f1c2aef7-1eb8-4e31-8696-10d6a6ca8265")
@@ -56866,7 +56866,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58762,7 +58762,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "c3f171bc-1c7b-4c22-8058-617ade57360e")
@@ -58807,7 +58807,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -60727,7 +60727,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "37b1f0b2-21b5-4530-9a5d-4f584967cf0e")
@@ -60772,7 +60772,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -61374,7 +61374,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "c1f22046-8aff-4512-92c1-9631116ed2a1")
@@ -61419,7 +61419,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -63374,6 +63374,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -67226,7 +67227,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "c6abd9de-6c4a-4fd4-922c-9e0dc8a79333")
@@ -67271,7 +67272,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -68394,7 +68395,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "ee451f66-e206-42c6-aff5-58811d573946")
@@ -68439,7 +68440,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -68737,7 +68738,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "a0e5377c-60fc-4362-9e5e-67352e543623")
@@ -68782,7 +68783,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -69993,7 +69994,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "e053880b-5f40-4e02-816e-869c227ceb19")
@@ -70038,7 +70039,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -72020,7 +72021,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10k 0.1%"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "c145a90a-a03b-4293-a006-4a7cc4699a51")
@@ -72065,7 +72066,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C25804"
+		(property "JLCPCB" "C95204"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")

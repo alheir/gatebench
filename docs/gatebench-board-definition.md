@@ -258,11 +258,16 @@ valor sale invertido bit a bit. El driver manda el byte LSB first (o lo invierte
 El MCP3204, en el mismo bus, sigue siendo MSB first: el orden se elige por transacción, según el CS.
 
 **Sobre los bits:** un R-2R de 8 bits con resistores al 1% **no garantiza monotonicidad**. La
-precisión depende del apareamiento de relaciones, no del valor absoluto. Opciones: poblar con
-0.1% (en 0603 no es caro) → 8 bits reales; o poblar con 1% y asumir ~6 bits efectivos.
+precisión depende del apareamiento de relaciones, no del valor absoluto. Por eso la escalera
+(R74–R89, R91–R99) va con **thin film 0.1%** (Yageo RT0603BRD0710KL, C95204). Con 1% el peor
+escalón cae en 127→128, media escala, que es justo el cruce por cero de la salida de audio con
+acople AC. Además, con 0.1% el autotest por CH3 tiene un umbral de pasa/no pasa real
+(DNL > ~0.5 LSB = falla de montaje). Cuesta ~$0.80 por placa más un cargo de extended.
 
-En cualquiera de los dos casos, **medir INL y DNL de esa escalera es un TP de laboratorio
-buenísimo** y justifica solo el bloque.
+**Medir INL y DNL de esa escalera es un TP de laboratorio buenísimo** y justifica solo el bloque.
+Con 0.1% el error queda en décimas de LSB y lo que limita pasa a ser la resistencia de salida del
+74HC595 (decenas de Ω, distinta por salida y por estado, frente a 20 k por rama). El caso 1% se
+puede mostrar en simulación con tolerancias aleatorias.
 
 ### 5.5 ADC: MCP3204, 4 canales
 
