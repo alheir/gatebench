@@ -2415,7 +2415,7 @@
 				)
 			)
 		)
-		(property "Note" "VGA HD15 hembra RA (verificar footprint antes de comprar)"
+		(property "Note" "VGA HD15 hembra RA, CONNFLY DS1038-15FBNSiA74-0CC (footprint verificado contra plano)"
 			(at 157.48 95.25 0)
 			(hide yes)
 			(effects
@@ -2435,7 +2435,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C138387"
+		(property "JLCPCB" "C75754"
 			(at 157.48 95.25 0)
 			(hide yes)
 			(show_name no)
