@@ -3,8 +3,10 @@
 #   fab/<name>-bom.csv  JLC BOM: Comment, Designator, Footprint, LCSC  (grouped by value+footprint+LCSC)
 #   fab/<name>-cpl.csv  JLC CPL: Designator, Mid X, Mid Y, Layer, Rotation
 #   fab/<name>-hand.csv parts marked Assembly=hand (soldered at the lab), with LCSC as purchase reference
+#   fab/<name>-lcsc.csv the same hand parts grouped by LCSC number, ready for the LCSC BOM tool: quantity per
+#                       board times FAB_BOARDS (default 5). A symbol field Qty multiplies (2 header strips for U1)
 # Parts that are DNP or excluded from the BOM go nowhere; parts in the BOM without an LCSC number are reported.
-# usage: python.exe (KiCad) fab.py
+# usage: [FAB_BOARDS=10] python.exe (KiCad) fab.py
 import collections, csv, os, re, subprocess, zipfile
 import pcbnew
 
@@ -39,7 +41,7 @@ for f in b.GetFootprints():
     lcsc = fields.get('JLCPCB', '').strip()
     fp = str(f.GetFPID().GetLibItemName())
     if fields.get('Assembly', '').strip().lower() == 'hand':
-        hand.append((ref, f.GetValue(), fp, lcsc, fields.get('Note', '')))
+        hand.append((ref, f.GetValue(), fp, lcsc, fields.get('Note', ''), int(fields.get('Qty', '') or 1)))
         continue
     if not lcsc:
         missing.append((ref, f.GetValue(), fp))
@@ -66,9 +68,21 @@ with open(f'{OUT}/{NAME}-hand.csv', 'w', newline='', encoding='utf-8') as fh:
     w = csv.writer(fh)
     w.writerow(['Designator', 'Value', 'Footprint', 'LCSC (reference)', 'Note'])
     for h in sorted(hand, key=lambda r: natkey(r[0])):
-        w.writerow(h)
+        w.writerow(h[:5])
+
+BOARDS = int(os.environ.get('FAB_BOARDS', 5))
+order = collections.defaultdict(lambda: [0, [], ''])
+for ref, val, fp, lcsc, note, qty in hand:
+    if lcsc:
+        o = order[lcsc]; o[0] += qty; o[1].append(ref); o[2] = o[2] or val
+with open(f'{OUT}/{NAME}-lcsc.csv', 'w', newline='', encoding='utf-8') as fh:
+    w = csv.writer(fh)
+    w.writerow(['LCSC Part Number', 'Quantity', 'Qty per board', 'Comment', 'Designator'])
+    for lcsc, (n, refs, val) in sorted(order.items(), key=lambda kv: natkey(sorted(kv[1][1], key=natkey)[0])):
+        w.writerow([lcsc, n * BOARDS, n, val, ','.join(sorted(refs, key=natkey))])
 
 print('gerber files:', len(os.listdir(g)))
 print('BOM lines:', len(groups), ' placed parts:', len(rows))
 print('hand-soldered:', [h[0] for h in sorted(hand, key=lambda r: natkey(r[0]))])
 print('without LCSC number:', missing if missing else 'none')
+print(f'LCSC order ({BOARDS} boards): {len(order)} lines; hand parts without LCSC:', [h[0] for h in hand if not h[3]] or 'none')
