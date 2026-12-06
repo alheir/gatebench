@@ -63366,6 +63366,17 @@
 				)
 			)
 		)
+		(property "Qty" "2"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6adb87d0-05d0-4293-b0f7-ce01f255310a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/c55aadc3-8d15-430c-9ea3-e9052445c40f")
 		(sheetname "/")
 		(sheetfile "gatebench.kicad_sch")

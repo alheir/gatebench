@@ -8701,6 +8701,15 @@
 				)
 			)
 		)
+		(property "Qty" "2"
+			(at 160.02 53.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "UPduinoV3_1Board"
 			(at 160.02 55.88 0)
 			(show_name no)
