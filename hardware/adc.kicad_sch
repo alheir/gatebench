@@ -4499,6 +4499,15 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 41.275 84.455 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "PJ-320A"
 			(at 41.275 86.995 0)
 			(show_name no)
@@ -5463,6 +5472,15 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 93.345 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "ANALOG_SEL"
 			(at 93.345 83.82 0)
 			(show_name no)
@@ -6164,6 +6182,15 @@
 				(justify left)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 66.04 68.2624 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "ANALOG_IN"
 			(at 65.0874 66.04 90)
 			(hide yes)
@@ -6251,6 +6278,15 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 66.04 79.6924 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Value" "AUDIO_IN"
@@ -7805,6 +7841,15 @@
     				)
     			)
     )
+		(property "Assembly" "hand"
+			(at 160.02 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
     (property "Value" "GND"
       (at 160.02 148.59 0)
       (show_name no)

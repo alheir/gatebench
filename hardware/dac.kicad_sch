@@ -5081,6 +5081,15 @@
 				(justify left)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 41.91 131.7624 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "DAC_OUT"
 			(at 40.9574 129.54 90)
 			(hide yes)
@@ -7496,6 +7505,15 @@
 				(justify left)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 41.91 148.9074 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "RDAC_OUT"
 			(at 41.91 150.1774 90)
 			(hide yes)
@@ -8272,6 +8290,15 @@
 			(at 99.695 147.955 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 99.695 147.955 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -4969,6 +4969,15 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 144.78 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Value" "PMOD"
 			(at 144.78 68.58 0)
 			(show_name no)
@@ -6405,6 +6414,15 @@
 			(at 101.6 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 101.6 60.96 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
