@@ -8090,17 +8090,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C18305"
-			(at 146.05 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "950f899a-13e9-4405-bbc6-ca3de226e4ac")
 		)
@@ -9228,17 +9217,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2286"
-			(at 234.95 99.06 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "24a05731-2af4-4a72-9355-e218d6e095c9")
 		)
@@ -9609,17 +9587,6 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 248.92 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C2286"
-			(at 248.92 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -7644,15 +7644,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C82155"
-			(at 220.98 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(pin "1"
 			(uuid "f9ef4e8e-6ae8-43bd-8d76-7622ff683ed3")
 		)

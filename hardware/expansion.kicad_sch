@@ -4270,17 +4270,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C558418"
-			(at 50.8 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "24ca7b1b-2ce4-44a1-b8d5-29c3311bc3ad")
 		)
@@ -5153,17 +5142,6 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C51940130"
-			(at 135.89 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "493b1d8a-b2bb-4de7-baee-135ca7706ef2")
 		)
@@ -5422,17 +5400,6 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes with Low Clamping Voltage, SOT-23-6"
-			(at 50.8 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C558418"
 			(at 50.8 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6273,17 +6240,6 @@
 			)
 		)
 		(property "Description" "ESD Protection Diodes with Low Clamping Voltage, SOT-23-6"
-			(at 50.8 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C558418"
 			(at 50.8 143.51 0)
 			(hide yes)
 			(show_name no)
