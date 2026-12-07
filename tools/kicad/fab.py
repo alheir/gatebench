@@ -4,7 +4,7 @@
 #   fab/<name>-cpl.csv  JLC CPL: Designator, Mid X, Mid Y, Layer, Rotation
 #   fab/<name>-hand.csv parts marked Assembly=hand (soldered at the lab), with LCSC as purchase reference
 #   fab/<name>-lcsc.csv the same hand parts grouped by LCSC number, ready for the LCSC BOM tool: quantity per
-#                       board times FAB_BOARDS (default 1: set the multiplier in the LCSC BOM tool). A symbol field Qty multiplies (2 header strips for U1)
+#                       board times FAB_BOARDS (default 10). A symbol field Qty multiplies (2 header strips for U1)
 #                       Male PinHeader_NxM footprints become 40-column breakaway strips (count = first-fit packing)
 # Parts that are DNP or excluded from the BOM go nowhere; parts in the BOM without an LCSC number are reported.
 # usage: [FAB_BOARDS=5] python.exe (KiCad) fab.py
@@ -71,7 +71,7 @@ with open(f'{OUT}/{NAME}-hand.csv', 'w', newline='', encoding='utf-8') as fh:
     for h in sorted(hand, key=lambda r: natkey(r[0])):
         w.writerow(h[:5])
 
-BOARDS = int(os.environ.get('FAB_BOARDS', 1))
+BOARDS = int(os.environ.get('FAB_BOARDS', 10))
 # Male 2.54 mm headers are bought as 40-column breakaway strips and cut by hand (no per-size MOQ)
 STRIPS = {('1', 'Vertical'): 'C2337', ('1', 'Horizontal'): 'C74252',
           ('2', 'Vertical'): 'C2333', ('2', 'Horizontal'): 'C3410'}
