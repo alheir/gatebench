@@ -65,12 +65,6 @@ with open(f'{OUT}/{NAME}-cpl.csv', 'w', newline='', encoding='utf-8') as fh:
     for ref, x, y, layer, rot in sorted(rows, key=lambda r: natkey(r[0])):
         w.writerow([ref, f'{x:.4f}mm', f'{y:.4f}mm', layer, f'{rot:.1f}'])
 
-with open(f'{OUT}/{NAME}-hand.csv', 'w', newline='', encoding='utf-8') as fh:
-    w = csv.writer(fh)
-    w.writerow(['Designator', 'Value', 'Footprint', 'LCSC (reference)', 'Note'])
-    for h in sorted(hand, key=lambda r: natkey(r[0])):
-        w.writerow(h[:5])
-
 BOARDS = int(os.environ.get('FAB_BOARDS', 10))
 # Male 2.54 mm headers are bought as 40-column breakaway strips and cut by hand (no per-size MOQ)
 STRIPS = {('1', 'Vertical'): 'C2337', ('1', 'Horizontal'): 'C74252',
@@ -84,12 +78,21 @@ def strips_needed(lengths, cols=40):          # first-fit decreasing: whole piec
 assert strips_needed([16] * 5) == 3 and strips_needed([1] * 40) == 1 and strips_needed([8] * 6) == 2
 pieces = collections.defaultdict(lambda: [[], []])
 order = collections.defaultdict(lambda: [0, [], ''])
+def strip_of(fp):
+    m = re.fullmatch(r'PinHeader_(\d)x\d+_P2\.54mm_(Vertical|Horizontal)', fp)
+    return m and STRIPS[(m[1], m[2])]
 for ref, val, fp, lcsc, note, qty in hand:
-    m = re.fullmatch(r'PinHeader_(\d)x(\d+)_P2\.54mm_(Vertical|Horizontal)', fp)
-    if m:
-        p = pieces[STRIPS[(m[1], m[3])]]; p[0] += [int(m[2])] * qty * BOARDS; p[1].append(ref)
+    if strip_of(fp):
+        cols = int(re.search(r'x(\d+)_', fp)[1])
+        p = pieces[strip_of(fp)]; p[0] += [cols] * qty * BOARDS; p[1].append(ref)
     elif lcsc:
         o = order[lcsc]; o[0] += qty; o[1].append(ref); o[2] = o[2] or val
+with open(f'{OUT}/{NAME}-hand.csv', 'w', newline='', encoding='utf-8') as fh:
+    w = csv.writer(fh)
+    w.writerow(['Designator', 'Value', 'Footprint', 'LCSC (reference)', 'Note'])
+    for ref, val, fp, lcsc, note, qty in sorted(hand, key=lambda r: natkey(r[0])):
+        s = strip_of(fp)
+        w.writerow([ref, val, fp, s or lcsc, f'cut from {s} strip' if s else note])
 with open(f'{OUT}/{NAME}-lcsc.csv', 'w', newline='', encoding='utf-8') as fh:
     w = csv.writer(fh)
     w.writerow(['LCSC Part Number', 'Quantity', 'Qty per board', 'Comment', 'Designator'])

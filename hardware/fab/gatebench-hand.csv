@@ -8,17 +8,17 @@ BTN_UP1,SW_Push,SW_PUSH_6mm_H8.5mm,C557625,
 J1,Screw_Terminal_01x02,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",C7509570,
 J2,USB_B,USB_B_OST_USB-B1HSxx_Horizontal,C456014,
 J3,Conn_01x02_Pin,Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical,C225477,
-J4,LA_PROBE,PinHeader_2x16_P2.54mm_Vertical,C124382,
-J5,PMOD,PinHeader_2x06_P2.54mm_Horizontal,C492434,
-J7,Conn_01x02_Pin,PinHeader_1x02_P2.54mm_Vertical,C492401,
-J8,CHAIN_EXT,PinHeader_1x06_P2.54mm_Vertical,C37208,
-J9,ANALOG_SEL,PinHeader_1x03_P2.54mm_Vertical,C49257,
+J4,LA_PROBE,PinHeader_2x16_P2.54mm_Vertical,C2333,cut from C2333 strip
+J5,PMOD,PinHeader_2x06_P2.54mm_Horizontal,C3410,cut from C3410 strip
+J7,Conn_01x02_Pin,PinHeader_1x02_P2.54mm_Vertical,C2337,cut from C2337 strip
+J8,CHAIN_EXT,PinHeader_1x06_P2.54mm_Vertical,C2337,cut from C2337 strip
+J9,ANALOG_SEL,PinHeader_1x03_P2.54mm_Vertical,C2337,cut from C2337 strip
 J10,AUDIO_OUT,PJ-320A,C18185602,
 J11,DE15_Socket_HighDensity_MountingHoles,DSUB-15-HD_Socket_Horizontal_P2.29x2.54mm_EdgePinOffset8.35mm_Housed_MountingHolesOffset10.89mm,C75754,"VGA HD15 hembra RA, CONNFLY DS1038-15FBNSiA74-0CC (footprint verificado contra plano)"
 J12,WS2812_OUT,JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal,C157928,
-J13,BUZ,PinHeader_1x02_P2.54mm_Vertical,C492401,
-JP3,Jumper_2_Open,PinHeader_1x02_P2.54mm_Vertical,C492401,
-KEYBOARD1,KEYBOARD,PinHeader_1x08_P2.54mm_Horizontal,C492416,
+J13,BUZ,PinHeader_1x02_P2.54mm_Vertical,C2337,cut from C2337 strip
+JP3,Jumper_2_Open,PinHeader_1x02_P2.54mm_Vertical,C2337,cut from C2337 strip
+KEYBOARD1,KEYBOARD,PinHeader_1x08_P2.54mm_Horizontal,C74252,cut from C74252 strip
 LS1,MLT-8530,BUZ-SMD_4P-L8.5-W8.5-P8.50-BR,C94599,
 R70,R_Photo,R_LDR_7x6mm_P5.1mm_Vertical,C10081,
 RV1,10k,Potentiometer_Alps_RK09K_Single_Vertical,C202373,Alps RK09K 10k lineal: verificar valor y curva del codigo antes de comprar
@@ -41,24 +41,24 @@ SW16,SW_SPDT,SW_Slide_SPDT_Straight_CK_OS102011MS2Q,C22435632,
 SW17,RotaryEncoder,RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm,C255515,
 SW18,SW_DIP_x02,SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm,C99421,
 TH1,Ihold=750mA,R_1206_3216Metric,C976304,
-TP1,+5V_UP,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP2,+3V3_UP,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP7,BTN_CLK,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP8,+5V,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP9,5V_EXT,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP10,VBUS,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP13,GND,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP16,GND,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP17,GND,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP18,+3V3,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP19,+3V3_ANA,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP20,GND,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP21,GND,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP23,ANALOG_IN,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP24,AUDIO_IN,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP27,GND,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP29,DAC_OUT,PinHeader_1x01_P2.54mm_Vertical,C492400,
-TP30,RDAC_OUT,PinHeader_1x01_P2.54mm_Vertical,C492400,
+TP1,+5V_UP,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP2,+3V3_UP,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP7,BTN_CLK,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP8,+5V,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP9,5V_EXT,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP10,VBUS,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP13,GND,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP16,GND,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP17,GND,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP18,+3V3,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP19,+3V3_ANA,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP20,GND,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP21,GND,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP23,ANALOG_IN,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP24,AUDIO_IN,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP27,GND,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP29,DAC_OUT,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
+TP30,RDAC_OUT,PinHeader_1x01_P2.54mm_Vertical,C2337,cut from C2337 strip
 U1,UPduinoV3_1Board,upduino_v3_1,C2883741,"2 tiras hembra 1x24 2,54 mm 8,5 mm (la UPduino va enchufada)"
 U9,CA56-12EWA,CA56-12EWA,C38183,FJ5461BH (verificar pinout contra CA56-12EWA)
 U11,PJ-320A,PJ-320A,C18185602,
