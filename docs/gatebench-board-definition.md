@@ -91,6 +91,7 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 | ADC MCP3204 (4 canales, 12 bit) | bus SPI | 1 (CS) |
 | Potenciómetro 10 K | → ADC CH0 | 0 |
 | 8× WS2812B + 74AHCT1G125 | | 1 |
+| Buzzer MLT-8530 + AO3400A | header `BUZ`, cable a cualquier pin de J4 | 0 |
 | VGA: escaleras + DB15 | | 11 |
 | CH340N + USB-B (UART) | | 2 |
 | EEPROM M24C02 + bus I²C | | 2 |
@@ -335,6 +336,21 @@ CH340N es barato y tiene drivers en todos lados. Consola serie de la FPGA a la P
 proyectos habilita y el mejor mecanismo de debug que van a tener.
 
 **No intentar multiplexar el FT232H de la UPduino:** está en modo MPSSE para programar.
+
+### 5.9b Buzzer
+
+Buzzer magnético pasivo MLT-8530 (LS1) desde +3V3, con AO3400A low-side (Q5), 1N4148W de flyback (D18)
+y pulldown de 100 k en el gate (R116): es el mismo circuito que pdpsu. No tiene un pin propio, porque
+el presupuesto de pines está en 32/32. El gate sale al header J13 (`BUZ` / `GND`), junto al buzzer, y
+se maneja con un cable Dupont desde cualquier pin del header del analizador (J4). **Por convención,
+la BSP usa P4 (`PMOD_4`)**, y cada kit trae un cable hembra-hembra corto para eso. Sin cable el buzzer
+queda mudo por el pulldown, y el Pmod queda entero para quien lo necesite.
+
+Ejercicio natural de la guía 4: un divisor de clock que alterna el pin (la resonancia del MLT-8530
+está en ~2,7 kHz), y después melodías con una FSM.
+
+> Se descartó un jumper fijo a `PMOD_4`: la pista tenía que cruzar ~65 mm por debajo del teclado y
+> del display, y la zona por donde pasa `PMOD_4` es un bus de ~20 pistas en F.Cu.
 
 ### 5.10 Descartados
 
