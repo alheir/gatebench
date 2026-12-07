@@ -2513,7 +2513,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "2dadb9a7-2e90-4e48-879b-ca5921944159")
 		(property "Reference" "C39"
 			(at 166.37 123.19 90)
@@ -2569,17 +2569,6 @@
 			)
 		)
 		(property "JLCPCB" "C277510"
-			(at 166.37 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Assembly" "hand"
 			(at 166.37 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2966,7 +2955,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "0"
 			(at 166.37 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3009,7 +2998,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22935"
+		(property "JLCPCB" "C21189"
 			(at 166.37 110.49 0)
 			(hide yes)
 			(show_name no)
