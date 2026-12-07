@@ -13,7 +13,8 @@ PCB = HW + 'gatebench.kicad_pcb'
 STD = 'C:/Program Files/KiCad/10.0/share/kicad/footprints/'
 PROJ = {'upduino_v3_1': HW + 'libs/upduino_v3_1/upduino_v3_1.pretty',
         'PJ-320A_Library': HW + 'libs/PJ-320A/PJ-320A_Library.pretty',
-        'footprints': HW + 'libs/SM04B-SRSS-TB-LF-SN/footprints.pretty'}
+        'footprints': HW + 'libs/SM04B-SRSS-TB-LF-SN/footprints.pretty',
+        'MLT-8530': HW + 'libs/MLT-8530/MLT-8530.pretty'}
 
 # 1) strip routing (pcbnew Remove() on tracks crashes in this build); PCBSYNC_KEEP=1 keeps it
 import os
