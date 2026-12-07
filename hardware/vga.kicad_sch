@@ -2579,6 +2579,17 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 166.37 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc22fc57-0fc5-4f62-ac7a-ad370b74abe9")
 		)

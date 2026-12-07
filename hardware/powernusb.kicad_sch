@@ -5578,6 +5578,15 @@
 				)
 			)
 		)
+		(property "Assembly" "hand"
+			(at 125.73 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Temperature dependent resistor, positive temperature coefficient"
 			(at 125.73 45.72 0)
 			(hide yes)
@@ -7991,6 +8000,17 @@
 			)
 		)
 		(property "JLCPCB" "C277510"
+			(at 99.06 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
 			(at 99.06 83.82 0)
 			(hide yes)
 			(show_name no)
