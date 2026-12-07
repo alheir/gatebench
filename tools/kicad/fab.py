@@ -5,6 +5,7 @@
 #   fab/<name>-hand.csv parts marked Assembly=hand (soldered at the lab), with LCSC as purchase reference
 #   fab/<name>-lcsc.csv the same hand parts grouped by LCSC number, ready for the LCSC BOM tool: quantity per
 #                       board times FAB_BOARDS (default 5). A symbol field Qty multiplies (2 header strips for U1)
+#                       Male PinHeader_NxM footprints become 40-column breakaway strips (count = first-fit packing)
 # Parts that are DNP or excluded from the BOM go nowhere; parts in the BOM without an LCSC number are reported.
 # usage: [FAB_BOARDS=10] python.exe (KiCad) fab.py
 import collections, csv, os, re, subprocess, zipfile
@@ -71,15 +72,32 @@ with open(f'{OUT}/{NAME}-hand.csv', 'w', newline='', encoding='utf-8') as fh:
         w.writerow(h[:5])
 
 BOARDS = int(os.environ.get('FAB_BOARDS', 5))
+# Male 2.54 mm headers are bought as 40-column breakaway strips and cut by hand (no per-size MOQ)
+STRIPS = {('1', 'Vertical'): 'C2337', ('1', 'Horizontal'): 'C74252',
+          ('2', 'Vertical'): 'C2333', ('2', 'Horizontal'): 'C3410'}
+def strips_needed(lengths, cols=40):          # first-fit decreasing: whole pieces, a cut piece never spans strips
+    bins = []
+    for n in sorted(lengths, reverse=True):
+        i = next((k for k, used in enumerate(bins) if used + n <= cols), None)
+        bins.append(n) if i is None else bins.__setitem__(i, bins[i] + n)
+    return len(bins)
+assert strips_needed([16] * 5) == 3 and strips_needed([1] * 40) == 1 and strips_needed([8] * 6) == 2
+pieces = collections.defaultdict(lambda: [[], []])
 order = collections.defaultdict(lambda: [0, [], ''])
 for ref, val, fp, lcsc, note, qty in hand:
-    if lcsc:
+    m = re.fullmatch(r'PinHeader_(\d)x(\d+)_P2\.54mm_(Vertical|Horizontal)', fp)
+    if m:
+        p = pieces[STRIPS[(m[1], m[3])]]; p[0] += [int(m[2])] * qty * BOARDS; p[1].append(ref)
+    elif lcsc:
         o = order[lcsc]; o[0] += qty; o[1].append(ref); o[2] = o[2] or val
 with open(f'{OUT}/{NAME}-lcsc.csv', 'w', newline='', encoding='utf-8') as fh:
     w = csv.writer(fh)
     w.writerow(['LCSC Part Number', 'Quantity', 'Qty per board', 'Comment', 'Designator'])
     for lcsc, (n, refs, val) in sorted(order.items(), key=lambda kv: natkey(sorted(kv[1][1], key=natkey)[0])):
         w.writerow([lcsc, n * BOARDS, n, val, ','.join(sorted(refs, key=natkey))])
+    for lcsc, (lengths, refs) in pieces.items():
+        w.writerow([lcsc, strips_needed(lengths) + 1, '', 'header strip 40 col, cut by hand (+1 spare)', ','.join(sorted(refs, key=natkey))])
+        order[lcsc] = None
 
 print('gerber files:', len(os.listdir(g)))
 print('BOM lines:', len(groups), ' placed parts:', len(rows))
