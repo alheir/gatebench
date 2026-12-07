@@ -17538,7 +17538,7 @@
 			)
 		)
 		(path "/f1e36a76-d4f7-4739-93d9-8a7e171e9ab1/781e8be5-e9cb-4929-b896-bc76e2a97e22")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)
@@ -27276,7 +27276,7 @@
 			)
 		)
 		(path "/a3c4557c-c544-4f42-ade0-8584472233ea/2dadb9a7-2e90-4e48-879b-ca5921944159")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)
@@ -33113,7 +33113,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "0"
 			(at 0 1.43 180)
 			(layer "F.Fab")
 			(uuid "d89fcbcb-235c-4cce-9218-c620a3d5a793")
@@ -33158,7 +33158,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22935"
+		(property "JLCPCB" "C21189"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35969,7 +35969,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "0"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "afb2beb4-1ba1-4b1f-a229-4445eee4b105")
@@ -36014,7 +36014,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22935"
+		(property "JLCPCB" "C21189"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

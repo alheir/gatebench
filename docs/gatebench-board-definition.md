@@ -454,10 +454,12 @@ que la FPGA no puede dar.
 - SMD ensamblado en JLCPCB, LEDs incluidos (0805, más fáciles de ver que 0603). Se
   prioriza la lista *basic* de JLC; cada parte *extended* suma un cargo fijo, así que se repiten
   partes donde se puede (los dos jacks son el mismo PJ-320A). Through-hole para switches,
-  pulsadores y conectores, que es lo que se rompe y se reemplaza. Excepción: cuatro SMD
-  *extended* grandes y no críticos van a mano con lo THT para ahorrar el cargo (buzzer LS1,
-  PTC TH1 1206, C4/C39 1 nF 250 V 0603). Sin TH1 no llega el VBUS del USB; C4/C39 son el
-  RC de blindaje de los shells USB y VGA (con R23/R112) y la placa anda sin ellos.
+  pulsadores y conectores, que es lo que se rompe y se reemplaza. Excepción: dos SMD
+  *extended* grandes y no críticos van a mano con lo THT para ahorrar el cargo (buzzer LS1 y
+  PTC TH1 1206; sin TH1 no llega el VBUS del USB).
+- Carcasas de USB y VGA directo a GND (R23/R112 de 0 Ω), como en Arduino o Basys 3. El RC
+  1M ∥ 1 nF de chasis solo sirve con gabinete metálico a tierra, y las masas de PC y monitor
+  ya se unen por los pines GND. C4/C39 quedan DNP con su footprint por si la rev B lo quiere.
 - Serigrafía con el nombre de cada señal al lado de cada conector, como hace bien el Basys 3.
   `GATEBENCH rev.A` + fecha + QR al repo. Patas de goma (el Basys 3 tiene F1–F4 para eso).
 
