@@ -31,6 +31,7 @@ fp-info-cache
 # Exported BOM files (KiCad dumps these next to the project)
 *.xml
 hardware/**/*.csv
+!hardware/fab/*.csv
 
 ### KiCad Patch ###
 rescue-backup/

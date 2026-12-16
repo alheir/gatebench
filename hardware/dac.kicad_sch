@@ -5,6 +5,235 @@
 	(uuid "a3c663dc-667b-4176-8714-7896b97f5243")
 	(paper "A4")
 	(lib_symbols
+		(symbol "PJ-320A_Library:PJ-320A"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PJ-320A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PJ-320A_0_1"
+				(rectangle
+					(start -3.175 1.27)
+					(end 3.175 1.905)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 13.335) (xy -0.635 16.51) (xy 0.635 16.51) (xy 1.905 13.335) (xy -1.905 13.335)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.905 12.7)
+					(end 1.905 13.335)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -1.905 9.525)
+					(end 1.905 12.7)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.905 8.89)
+					(end 1.905 9.525)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -1.905 5.715)
+					(end 1.905 8.89)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.905 5.08)
+					(end 1.905 5.715)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -1.905 1.905)
+					(end 1.905 5.08)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PJ-320A_1_1"
+				(pin passive line
+					(at 0.635 3.175 180)
+					(length 2.54)
+					(name "Sleeve"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.6096 0.6096)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0.635 14.605 180)
+					(length 2.0066)
+					(name "Tip"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.6096 0.6096)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0.635 10.795 180)
+					(length 2.54)
+					(name "Ring1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.6096 0.6096)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0.635 6.985 180)
+					(length 2.54)
+					(name "Ring2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.6096 0.6096)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "74xx:74HC595"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1560,7 +1789,395 @@
 			)
 			(embedded_fonts no)
 		)
-	)
+		(symbol "Amplifier_Operational:MCP6002-xSN"
+			(pin_names
+				(offset 0.127)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MCP6002-xSN"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1MHz, Low-Power Op Amp, SOIC-8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "dual opamp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MCP6002-xSN_1_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "MCP6002-xSN_2_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "MCP6002-xSN_3_1"
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	
+        	(symbol "power:PWR_FLAG"
+    		(power global)
+    		(pin_numbers
+    			(hide yes)
+    		)
+    		(pin_names
+    			(offset 0)
+    			(hide yes)
+    		)
+    		(exclude_from_sim no)
+    		(in_bom yes)
+    		(on_board yes)
+    		(in_pos_files yes)
+    		(duplicate_pin_numbers_are_jumpers no)
+    		(property "Reference" "#FLG"
+    			(at 0 1.905 0)
+    			(show_name no)
+    			(do_not_autoplace no)
+    			(hide yes)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    		)
+    		(property "Value" "PWR_FLAG"
+    			(at 0 3.81 0)
+    			(show_name no)
+    			(do_not_autoplace no)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    		)
+    		(property "Footprint" ""
+    			(at 0 0 0)
+    			(show_name no)
+    			(do_not_autoplace no)
+    			(hide yes)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    		)
+    		(property "Datasheet" ""
+    			(at 0 0 0)
+    			(show_name no)
+    			(do_not_autoplace no)
+    			(hide yes)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    		)
+    		(property "Description" "Special symbol for telling ERC where power comes from"
+    			(at 0 0 0)
+    			(show_name no)
+    			(do_not_autoplace no)
+    			(hide yes)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    		)
+    		(property "ki_keywords" "flag power"
+    			(at 0 0 0)
+    			(show_name no)
+    			(do_not_autoplace no)
+    			(hide yes)
+    			(effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    		)
+    		(symbol "PWR_FLAG_0_0"
+    			(pin power_out line
+    				(at 0 0 90)
+    				(length 0)
+    				(name ""
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    				(number "1"
+    					(effects
+    						(font
+    							(size 1.27 1.27)
+    						)
+    					)
+    				)
+    			)
+    		)
+    		(symbol "PWR_FLAG_0_1"
+    			(polyline
+    				(pts
+    					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+    				)
+    				(stroke
+    					(width 0)
+    					(type default)
+    				)
+    				(fill
+    					(type none)
+    				)
+    			)
+    		)
+    		(embedded_fonts no)
+    	)
+  )
 	(text "Connected to ADC_CH3\nfor autocalibration"
 		(exclude_from_sim no)
 		(at 60.706 101.6 0)
@@ -1609,12 +2226,6 @@
 		(uuid "5a4a1992-d313-4acd-850d-1edb286026c1")
 	)
 	(junction
-		(at 38.1 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5f3b83e5-a86a-42b2-a036-bcfe8d7ae6ea")
-	)
-	(junction
 		(at 220.98 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1655,12 +2266,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9f62f2a-77c4-46d4-be89-9696ff1fdb84")
-	)
-	(junction
-		(at 38.1 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fab61cdf-b951-4dc6-bbdf-cc276650e032")
 	)
 	(no_connect
 		(at 210.82 92.71)
@@ -2108,16 +2713,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 137.16) (xy 36.83 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9de8dac8-064d-4c93-a254-ec70783e5be2")
-	)
-	(wire
-		(pts
 			(xy 210.82 85.09) (xy 191.77 85.09)
 		)
 		(stroke
@@ -2295,16 +2890,6 @@
 			(type default)
 		)
 		(uuid "ee58ba84-fd05-4322-a83c-cdd7467ee1c2")
-	)
-	(wire
-		(pts
-			(xy 38.1 143.51) (xy 36.83 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb497ab1-8c19-46e3-9fbd-a43c145b3674")
 	)
 	(wire
 		(pts
@@ -2529,7 +3114,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "031f99f4-6473-4e76-8280-a507ade74c48")
-		(property "Reference" "R86"
+		(property "Reference" "R90"
 			(at 59.69 113.792 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2582,7 +3167,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C22775"
 			(at 59.69 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -2602,7 +3187,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R86")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -2619,7 +3204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0df091e1-960b-4b11-a437-7e475d99e1cf")
-		(property "Reference" "R109"
+		(property "Reference" "R89"
 			(at 202.438 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2629,7 +3214,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 206.502 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2672,7 +3257,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 204.47 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2692,7 +3277,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R109")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -2709,7 +3294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f08c94c-8d85-4d9e-9c72-32cc1904effa")
-		(property "Reference" "R98"
+		(property "Reference" "R94"
 			(at 160.02 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2719,7 +3304,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 160.02 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2762,7 +3347,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 160.02 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2782,7 +3367,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R98")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -2799,7 +3384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "124bc452-5c0b-435f-9918-ca764789d662")
-		(property "Reference" "R106"
+		(property "Reference" "R87"
 			(at 189.738 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2809,7 +3394,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 193.802 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2852,7 +3437,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 191.77 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2872,7 +3457,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R106")
+					(reference "R87")
 					(unit 1)
 				)
 			)
@@ -2890,7 +3475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "133f4adc-956c-49c9-b58f-360e6377c53d")
-		(property "Reference" "C23"
+		(property "Reference" "C34"
 			(at 261.62 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2912,7 +3497,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 258.7752 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -2945,7 +3530,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C1705"
+		(property "JLCPCB" "C14663"
 			(at 257.81 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -2965,7 +3550,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "C23")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -2982,7 +3567,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1378f942-6521-4015-aaef-177e4f70854d")
-		(property "Reference" "R99"
+		(property "Reference" "R83"
 			(at 168.402 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2992,7 +3577,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 164.338 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3035,7 +3620,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 166.37 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3055,100 +3640,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R99")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:FerriteBead")
-		(at 220.98 50.8 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1bb1d12f-1839-45a3-bbe4-5ea8f5ea3d2a")
-		(property "Reference" "FB3"
-			(at 217.17 49.5807 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BLM18HE152SN1D"
-			(at 217.17 52.1207 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 219.202 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Ferrite bead"
-			(at 220.98 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C82155"
-			(at 220.98 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3bdc8e48-46b5-47fa-8648-a73c4a7dbea7")
-		)
-		(pin "1"
-			(uuid "9f84cb6a-8f67-4ffa-8b27-e2d4c1f87840")
-		)
-		(instances
-			(project "gatebench"
-				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "FB3")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -3165,7 +3657,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27b2402a-48c5-4866-b20a-84ba052bf2df")
-		(property "Reference" "R91"
+		(property "Reference" "R77"
 			(at 126.238 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3175,7 +3667,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 130.302 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3218,7 +3710,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 128.27 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3238,7 +3730,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R91")
+					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -3343,7 +3835,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 134.62 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3386,7 +3878,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 134.62 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3407,86 +3899,6 @@
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
 					(reference "R92")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Alt")
-		(at 36.83 137.16 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "38ebf992-2bee-423e-9e60-ca73e80437be")
-		(property "Reference" "TP30"
-			(at 26.416 137.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint_Alt"
-			(at 34.7979 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 36.83 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 36.83 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5d7d342-8803-4afe-a3b3-4fcf4ac3c234")
-		)
-		(instances
-			(project "gatebench"
-				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "TP30")
 					(unit 1)
 				)
 			)
@@ -3581,7 +3993,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3cc27976-a348-4bba-b926-d0f9a79662c8")
-		(property "Reference" "R112"
+		(property "Reference" "R73"
 			(at 240.538 64.516 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3634,7 +4046,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C25804"
 			(at 243.84 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3654,7 +4066,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R112")
+					(reference "R73")
 					(unit 1)
 				)
 			)
@@ -3671,7 +4083,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3dceb577-dc11-4395-91f6-67d66caf9ac4")
-		(property "Reference" "R105"
+		(property "Reference" "R86"
 			(at 193.802 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3681,7 +4093,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 189.738 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3724,7 +4136,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 191.77 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3744,7 +4156,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R105")
+					(reference "R86")
 					(unit 1)
 				)
 			)
@@ -3918,7 +4330,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d26db33-1eb8-41c3-8cf7-146e03fa89a4")
-		(property "Reference" "R103"
+		(property "Reference" "R85"
 			(at 177.038 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3928,7 +4340,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 181.102 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3971,7 +4383,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 179.07 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3991,7 +4403,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R103")
+					(reference "R85")
 					(unit 1)
 				)
 			)
@@ -4047,6 +4459,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C5947"
+			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4132,7 +4553,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63f89b2e-acc4-4e6f-9c80-fae160f055d9")
-		(property "Reference" "R93"
+		(property "Reference" "R78"
 			(at 143.002 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4142,7 +4563,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 138.938 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4185,7 +4606,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 140.97 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4205,7 +4626,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R93")
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -4222,7 +4643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "641a83fc-63f5-4e2d-be4e-e466edc412ca")
-		(property "Reference" "R88"
+		(property "Reference" "R75"
 			(at 113.538 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4232,7 +4653,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 117.602 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4275,7 +4696,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 115.57 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4295,7 +4716,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R88")
+					(reference "R75")
 					(unit 1)
 				)
 			)
@@ -4390,7 +4811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f6e3bdf-61f3-40d3-ba94-6929c74b4066")
-		(property "Reference" "R102"
+		(property "Reference" "R84"
 			(at 181.102 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4400,7 +4821,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 177.038 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4443,7 +4864,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 179.07 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4463,7 +4884,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R102")
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -4558,7 +4979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f024fe5-5c0a-48ff-a989-f582bf15de57")
-		(property "Reference" "R87"
+		(property "Reference" "R74"
 			(at 117.602 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4568,7 +4989,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 113.538 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4611,7 +5032,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 115.57 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4631,7 +5052,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R87")
+					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -4649,7 +5070,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80fae5a8-335b-46d3-aa87-a0922f7ce1fa")
-		(property "Reference" "TP32"
+		(property "Reference" "TP29"
 			(at 41.91 131.7624 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4660,7 +5081,16 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint_Probe"
+		(property "Assembly" "hand"
+			(at 41.91 131.7624 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DAC_OUT"
 			(at 40.9574 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -4672,7 +5102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 43.18 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4688,6 +5118,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C492400"
+			(at 38.1 133.35 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4711,7 +5150,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "TP32")
+					(reference "TP29")
 					(unit 1)
 				)
 			)
@@ -4728,7 +5167,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84943f6f-6381-44e4-946e-6d38f4bbe29b")
-		(property "Reference" "R110"
+		(property "Reference" "R98"
 			(at 210.82 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4738,7 +5177,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 210.82 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4781,7 +5220,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 210.82 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4801,7 +5240,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R110")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -4819,7 +5258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "861b140d-6551-4bcd-a033-510f29db7136")
-		(property "Reference" "C19"
+		(property "Reference" "C37"
 			(at 72.39 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4841,7 +5280,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 69.5452 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4874,7 +5313,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C1705"
+		(property "JLCPCB" "C14663"
 			(at 68.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4894,7 +5333,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "C19")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -4911,7 +5350,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e7a7775-3ee2-4c33-8747-5e1ca074dea6")
-		(property "Reference" "R101"
+		(property "Reference" "R95"
 			(at 172.72 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4921,7 +5360,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 172.72 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4964,7 +5403,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 172.72 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4984,7 +5423,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R101")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -5079,7 +5518,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90706f20-ab20-4e7b-bd8c-cc521ec9a235")
-		(property "Reference" "R89"
+		(property "Reference" "R91"
 			(at 121.92 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5089,7 +5528,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 121.92 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5132,7 +5571,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 121.92 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5152,7 +5591,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R89")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -5170,7 +5609,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "942cfbe8-b4f3-424d-814e-54f6367f965d")
-		(property "Reference" "C20"
+		(property "Reference" "C35"
 			(at 104.14 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5181,7 +5620,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0805"
+		(property "Value" "DNP"
 			(at 104.14 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5192,7 +5631,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 106.9848 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5225,7 +5664,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C1705"
+		(property "JLCPCB" ""
 			(at 107.95 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5245,7 +5684,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "C20")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -5337,12 +5776,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a80bbfd0-921a-4a81-bb03-96a80f9ac216")
-		(property "Reference" "TP34"
+		(property "Reference" "TP28"
 			(at 95.504 103.378 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5353,7 +5792,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint_Alt"
+		(property "Value" "R2R"
 			(at 95.25 107.1879 0)
 			(hide yes)
 			(show_name no)
@@ -5365,7 +5804,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 92.71 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5404,7 +5843,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "TP34")
+					(reference "TP28")
 					(unit 1)
 				)
 			)
@@ -5421,7 +5860,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8fb8f7d-a2f8-4f86-9c01-de8662cfe6f9")
-		(property "Reference" "R111"
+		(property "Reference" "R99"
 			(at 218.44 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5431,7 +5870,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 218.44 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5474,7 +5913,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 218.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5494,7 +5933,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R111")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -5511,7 +5950,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac55a74c-ecd7-40b8-a3b4-98df84381101")
-		(property "Reference" "R95"
+		(property "Reference" "R93"
 			(at 147.32 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5521,7 +5960,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 147.32 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5564,7 +6003,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 147.32 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5584,7 +6023,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R95")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -5679,7 +6118,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b38dac39-ce78-45f7-8c70-f875bf010dc3")
-		(property "Reference" "R94"
+		(property "Reference" "R79"
 			(at 138.938 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5689,7 +6128,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 143.002 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5732,7 +6171,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 140.97 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5752,7 +6191,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R94")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -5769,7 +6208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b79df5e7-c412-486c-bfff-fcab190e4cb2")
-		(property "Reference" "R100"
+		(property "Reference" "R82"
 			(at 164.338 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5779,7 +6218,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 168.402 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5822,7 +6261,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 166.37 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5842,7 +6281,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R100")
+					(reference "R82")
 					(unit 1)
 				)
 			)
@@ -5938,7 +6377,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6951ada-0419-4503-a1a7-1ed8edbb16c2")
-		(property "Reference" "R90"
+		(property "Reference" "R76"
 			(at 130.302 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5948,7 +6387,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 126.238 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5991,7 +6430,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 128.27 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6011,7 +6450,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R90")
+					(reference "R76")
 					(unit 1)
 				)
 			)
@@ -6028,7 +6467,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca858e16-778f-4ef1-9fef-c0f8e1a60b06")
-		(property "Reference" "R96"
+		(property "Reference" "R80"
 			(at 155.702 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6038,7 +6477,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 151.638 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6081,7 +6520,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 153.67 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6101,7 +6540,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R96")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -6197,7 +6636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db7684cb-80a1-4086-af8f-1f29929a74a9")
-		(property "Reference" "C22"
+		(property "Reference" "C32"
 			(at 243.84 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6219,7 +6658,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 240.9952 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6252,7 +6691,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C1705"
+		(property "JLCPCB" "C14663"
 			(at 240.03 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6272,99 +6711,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "C22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:MCP6001-OT")
-		(at 77.47 111.76 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e026cc44-1c1b-48c5-a49f-dc7dd5671945")
-		(property "Reference" "U8"
-			(at 83.1281 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "MCP6001-OT"
-			(at 83.1281 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 80.01 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf"
-			(at 77.47 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1MHz, Low-Power Op Amp, SOT-23-5"
-			(at 77.47 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "d24c57de-5cc4-4d2c-a248-184fde5941e8")
-		)
-		(pin "2"
-			(uuid "d2664aae-89a8-409c-bc36-5e378a19c484")
-		)
-		(pin "3"
-			(uuid "9841a388-44d4-4802-b441-f79a7fab2251")
-		)
-		(pin "4"
-			(uuid "8eb718d9-0785-4467-af82-5e7c2745bccb")
-		)
-		(pin "1"
-			(uuid "e6f1c780-80f3-4ddf-baa0-a51a44f696b7")
-		)
-		(instances
-			(project "gatebench"
-				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "U8")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -6459,7 +6806,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4cba945-8f2f-47b4-8446-fbfc8e371f93")
-		(property "Reference" "R104"
+		(property "Reference" "R96"
 			(at 185.42 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6469,7 +6816,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 185.42 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6512,7 +6859,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 185.42 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6532,7 +6879,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R104")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -6549,7 +6896,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4e751c0-ed6b-499c-9df6-d1aaeb3f7ce5")
-		(property "Reference" "R108"
+		(property "Reference" "R88"
 			(at 206.502 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6559,7 +6906,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 202.438 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6602,7 +6949,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 204.47 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6622,7 +6969,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R108")
+					(reference "R88")
 					(unit 1)
 				)
 			)
@@ -6796,7 +7143,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ede4adb7-13c1-4d3e-bcfa-c2732b348b6b")
-		(property "Reference" "C21"
+		(property "Reference" "C36"
 			(at 119.38 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6818,7 +7165,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 116.5352 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6851,7 +7198,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C1705"
+		(property "JLCPCB" "C1671"
 			(at 115.57 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -6871,7 +7218,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "C21")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -6966,7 +7313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f23d436f-aef6-4238-a767-a7db56d6c480")
-		(property "Reference" "R97"
+		(property "Reference" "R81"
 			(at 151.638 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6976,7 +7323,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 155.702 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7019,7 +7366,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 153.67 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7039,7 +7386,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R97")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -7056,7 +7403,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f27221da-4436-40ea-850b-67eb70f11895")
-		(property "Reference" "R107"
+		(property "Reference" "R97"
 			(at 198.12 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7066,7 +7413,7 @@
 				)
 			)
 		)
-		(property "Value" "10k1%"
+		(property "Value" "10k 0.1%"
 			(at 198.12 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7109,7 +7456,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C22356621"
+		(property "JLCPCB" "C95204"
 			(at 198.12 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7129,87 +7476,7 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "R107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Alt")
-		(at 36.83 143.51 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f35ed29f-061a-4cc7-a6ec-bf46272742c0")
-		(property "Reference" "TP31"
-			(at 26.416 143.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint_Alt"
-			(at 34.7979 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 36.83 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 36.83 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point (alternative shape)"
-			(at 36.83 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "57d405d4-5ba0-455b-9962-a9d2855d39ba")
-		)
-		(instances
-			(project "gatebench"
-				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "TP31")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -7227,7 +7494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8773812-2de6-43c5-aaf1-0e1eda17a34f")
-		(property "Reference" "TP33"
+		(property "Reference" "TP30"
 			(at 41.91 148.9074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7238,7 +7505,16 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint_Probe"
+		(property "Assembly" "hand"
+			(at 41.91 148.9074 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RDAC_OUT"
 			(at 41.91 150.1774 90)
 			(hide yes)
 			(show_name no)
@@ -7250,7 +7526,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.60mm_Drill0.9mm_Beaded"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 38.1 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7266,6 +7542,15 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C492400"
+			(at 38.1 147.32 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7289,10 +7574,1015 @@
 		(instances
 			(project "gatebench"
 				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
-					(reference "TP33")
+					(reference "TP30")
 					(unit 1)
 				)
 			)
 		)
 	)
+	(symbol
+		(lib_id "Device:R")
+		(at 220.98 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "49bd70ef-d15d-4f74-9904-96fcc2965835")
+		(property "Reference" "R72"
+			(at 224.79 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10"
+			(at 224.79 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 219.202 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ferrite bead"
+			(at 220.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9ef4e8e-6ae8-43bd-8d76-7622ff683ed3")
+		)
+		(pin "2"
+			(uuid "345ca631-2eae-4afe-93bd-5e390179f0cb")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+					(reference "R72")
+					(unit 1)
+				)
+			)
+		)
+		(property "JLCPCB" "C22859"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:MCP6002-xSN")
+		(at 77.47 111.76 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1f43cb0-058f-472f-96e6-50bc99cd491d")
+		(property "Reference" "U12"
+			(at 77.47 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCP6002"
+			(at 77.47 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 77.47 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf"
+			(at 77.47 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1MHz, Low-Power Op Amp, SOT-23-5"
+			(at 77.47 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf3ec441-3c26-4f07-bfc9-02fc4b43b233")
+		)
+		(pin "2"
+			(uuid "f37e28a7-773b-4105-9fb1-333ea95e135c")
+		)
+		(pin "3"
+			(uuid "08ef6dec-821a-45a7-a0b6-3714cb4bd233")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+		(property "JLCPCB" "C7377"
+			(at 77.47 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:MCP6002-xSN")
+		(at 77.47 111.76 0)
+		(mirror y)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc672435-e46c-4c3c-898d-38fb5683fe6c")
+		(property "Reference" "U12"
+			(at 77.47 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCP6002"
+			(at 77.47 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 77.47 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"
+			(at 77.47 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C7377"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1MHz, Low-Power Op Amp, SOIC-8"
+			(at 77.47 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "0612cdaf-0eaf-4b19-b88a-0c47023785e2")
+		)
+		(pin "8"
+			(uuid "93440830-af14-4373-bf85-46bab943fb6a")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+					(reference "U12")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 247.65 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "839aaac3-e325-42cf-b167-b261e549ddb7")
+		(property "Reference" "C33"
+			(at 251.46 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 251.46 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 248.615 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C19702"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 247.65 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65ca1b3a-f157-43d0-85ee-b02574bfaf0d")
+		)
+		(pin "2"
+			(uuid "676604ad-f176-45c5-a598-1f5eeb632998")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 247.65 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a67c5ddb-46d9-4535-bf52-0944acc090a5")
+		(property "Reference" "#PWR0404"
+			(at 247.65 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 247.65 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 247.65 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dad7bb4e-2eec-46cc-b00d-cf5bfc1c3fa9")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+					(reference "#PWR0404")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 240.03 35.56) (xy 247.65 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8912c61-8225-4559-83a7-101614dec704")
+	)
+	(wire
+		(pts
+			(xy 247.65 43.18) (xy 247.65 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01beb705-04eb-4459-b715-8bc7154fef84")
+	)
+	(junction
+		(at 240.03 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de7ec33a-76b5-4869-9268-07768ff5fcab")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 55.88 162.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e18e2c2e-586e-4a80-bd9d-8c1c3f55d693")
+		(property "Reference" "C38"
+			(at 55.88 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 55.88 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 52.07 161.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C19702"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 55.88 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50d7bd74-1a6b-4d8f-a228-6ebaac73cc47")
+		)
+		(pin "2"
+			(uuid "26016e4a-9d92-4323-a313-af1c8bcd9309")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3132b550-c4e7-48b7-b135-768f9e5f5936")
+		(property "Reference" "R100"
+			(at 77.47 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 77.47 171.45000000000002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 71.882 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25803"
+			(at 0 0 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 73.66 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37560458-c873-40cf-8f40-d23044b3c25f")
+		)
+		(pin "2"
+			(uuid "822a46c1-6d8e-460e-8c07-07ae789f05f7")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+					(reference "R100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "RDAC_OUT"
+		(at 52.07 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "478c32b5-8a4d-47d4-ba72-495602afdb1c")
+	)
+	(global_label "AUDIO_OUT"
+		(at 59.690000000000005 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4445e013-f1b1-41fc-ac0e-e3e1f4fb8972")
+	)
+	(global_label "AUDIO_OUT"
+		(at 73.66 166.37 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "16f47de4-b452-4140-9360-815a44c34c4e")
+	)
+	(global_label "GND"
+		(at 73.66 173.99 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2726e4f5-02f4-49f9-89f3-38c96515f98d")
+	)
+
+	(symbol
+		(lib_id "PJ-320A_Library:PJ-320A")
+		(at 99.695 165.735 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb6a5ae0-108d-45b4-9f7f-b17ab2b2a543")
+		(property "Reference" "J10"
+			(at 99.695 147.955 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "hand"
+			(at 99.695 147.955 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AUDIO_OUT"
+			(at 99.695 146.685 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PJ-320A_Library:PJ-320A"
+			(at 99.695 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.695 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.695 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C18185602"
+			(at 99.695 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "6ad9d8f6-265e-4c62-9e21-18ea576f7836")
+		)
+		(pin "1"
+			(uuid "1fe5a29f-4748-4524-ae24-4c856894b139")
+		)
+		(pin "3"
+			(uuid "358849f6-1eb7-4d5f-9c46-a196354456bb")
+		)
+		(pin "2"
+			(uuid "691226bb-aca8-4a10-b2fd-d3895412204a")
+		)
+		(instances
+			(project "gatebench"
+				(path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 100.33 151.13) (xy 106.68 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8b04f2f-2a5f-464d-99ef-2daaf36939eb")
+	)
+	(wire
+		(pts
+			(xy 100.33 154.94) (xy 106.68 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2811698-5aba-47b4-b658-1264c37a45b6")
+	)
+	(wire
+		(pts
+			(xy 106.68 151.13) (xy 106.68 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cec494e0-b7f7-4fae-bdba-737f12406b29")
+	)
+	(junction
+		(at 106.68 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "377284a2-02e8-4dd8-a2f9-d43a99234f2e")
+	)
+	(wire
+		(pts
+			(xy 100.33 162.56) (xy 104.14 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2812209f-127f-4b15-a73e-e9eea4538adb")
+	)
+	(wire
+		(pts
+			(xy 104.14 162.56) (xy 104.14 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "832e2a2d-2227-492f-b7e2-f9b5d38bbc42")
+	)
+	(no_connect
+		(at 100.33 158.75)
+		(uuid "686862c9-69fa-4889-8370-6da499e20d1c")
+	)
+	(wire
+		(pts
+			(xy 106.68 151.13) (xy 111.76 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a7c02fe-132e-40c3-a533-50058ac78cf7")
+	)
+	(global_label "AUDIO_OUT"
+		(at 111.76 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa3ad58d-af9f-4c46-80f3-e8dee0e5a776")
+	)
+  (symbol (lib_id "power:GND") (at 104.14 165.1 0) (unit 1)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (uuid "610b6eb3-f938-4115-a48d-1051c444cd0f")
+    (property "Reference" "#PWR0405"
+      (at 104.14 158.75 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Value" "GND"
+      (at 104.14 161.29 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Footprint" ""
+      (at 104.14 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Datasheet" ""
+      (at 104.14 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 104.14 165.1 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+    )
+    (pin "1" (uuid "f050b939-d8f0-4a9a-ac0f-9d8ac2990edf"))
+    (instances
+      (project "gatebench"
+        (path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+          (reference "#PWR0405")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (symbol (lib_id "power:PWR_FLAG") (at 240.03 35.56 0) (unit 1)
+    (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no)
+    (uuid "e1e8fad7-d1ee-41fe-a842-1bc900d8840e")
+    (property "Reference" "#FLG0401"
+      (at 240.03 37.465 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    )
+    (property "Value" "PWR_FLAG"
+      (at 240.03 39.37 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    )
+    (property "Footprint" ""
+      (at 240.03 35.56 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    )
+    (property "Datasheet" ""
+      (at 240.03 35.56 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    )
+    (property "Description" "Special symbol for telling ERC where power comes from"
+      (at 240.03 35.56 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+    				(font
+    					(size 1.27 1.27)
+    				)
+    			)
+    )
+    (pin "1" (uuid "a4f765eb-6b4d-4bd8-96db-fd68b4d5707e"))
+    (instances
+      (project "gatebench"
+        (path "/f24451ff-caac-4926-9774-6edc1451b63f/8e294191-7331-44e7-ae7c-baaccd25773c"
+          (reference "#FLG0401")
+          (unit 1)
+        )
+      )
+    )
+  )
 )

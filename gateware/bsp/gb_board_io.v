@@ -2,10 +2,15 @@
 
 // gb_board_io: the board's slow I/O behind the two scan chains, as parallel ports.
 //
-//   Output chain, 4x74HC595 (SOUT_DIN, SOUT_SCLK, SOUT_RCLK), MSB first:
-//     31..16 led   15..8 seg (A..G, DP = bit 15)   7..4 digit_sel (digit 3 = bit 7)   3..0 key_col
-//   Input chain, 4x74HC165 (SIN_SHLD, SIN_SCLK, SIN_DOUT), bit 31 comes out first:
-//     31..16 sw   15..11 btn   10..7 key_row   6..5 enc A/B   4 enc_sw   3..2 dip   1..0 spare
+// Bit maps taken from the schematic netlist (hardware/, 2026-11-29). Bit 0 is the last bit shifted.
+//   Output chain SOUT_DIN -> 595_1 -> 595_2 -> 595_3 -> 595_4, MSB first:
+//     31..16 led[15:0] (595_4, 595_3; LEDn = led[n-1])
+//     15..8  segments A,B,C,D,E,F,G,DP (595_2 QH..QA), so the port seg = {DP,G,F,E,D,C,B,A} goes out reversed
+//     7..4   digit_sel[3:0] (595_1 QH..QE, PNP bases of digits 4..1)
+//     3..0   key_col[3:0]   (595_1 QD..QA, keypad columns 4..1)
+//   Input chain SER_RET -> 165_2 -> 165_1 -> 165_3 -> 165_4 -> SIN_DOUT, bit 31 (165_4 D7) first:
+//     31 dip[1]   30..26 up, down, left, right, center (btn[0..4])   25..24 ext[1:0] (J4)
+//     23 dip[0]   22 enc_sw   21..20 enc {B, A}   19..16 key_row[3:0]   15..0 sw[15:0] (SWn = sw[n-1])
 //
 // User side is active high: seg and digit_sel are inverted here for the common-anode display
 // (segment cathodes on the 595, digit anodes through PNPs, both on at 0). key_col goes out as is;
@@ -26,6 +31,7 @@ module gb_board_io #(
     output reg  [1:0]  enc,
     output reg         enc_sw,
     output reg  [1:0]  dip,
+    output reg  [1:0]  ext,
     input  wire [15:0] led,
     input  wire [7:0]  seg,
     input  wire [3:0]  digit_sel,
@@ -56,11 +62,18 @@ module gb_board_io #(
             if (step == 7'd0) begin
                 sout_rclk <= 1'b0;
                 sin_shld  <= 1'b0;      // the 165s load while SH/LD is low
-                so <= {led, ~seg, ~digit_sel, key_col};
+                so <= {led, ~seg[0], ~seg[1], ~seg[2], ~seg[3], ~seg[4], ~seg[5], ~seg[6], ~seg[7],
+                       ~digit_sel, key_col};
             end else if (step == 7'd65) begin
                 {sout_sclk, sin_sclk} <= 2'b00;
                 sout_rclk <= 1'b1;      // 595 storage registers take the frame
-                {sw, btn, key_row, enc, enc_sw, dip} <= si[31:2];
+                sw      <= si[15:0];
+                key_row <= si[19:16];
+                enc     <= si[21:20];
+                enc_sw  <= si[22];
+                ext     <= si[25:24];
+                btn     <= {si[26], si[27], si[28], si[29], si[30]};  // {C, R, L, D, U}
+                dip     <= {si[31], si[23]};
             end else if (step[0]) begin // low half: next bit out
                 sin_shld <= 1'b1;
                 {sout_sclk, sin_sclk} <= 2'b00;

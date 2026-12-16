@@ -45,7 +45,7 @@ SPI. La placa enseña serializando.
 |---|--------|-------|---------|
 | 1 | Clock | 1 | `CLK_12M` → `gpio_35` |
 | 2 | VGA 3-3-3 | 11 | R[2:0], G[2:0], B[2:0], HS, VS |
-| 3 | Cadena de scan I/O | 5 | `SER_OUT`, `SCLK`, `RCLK`, `SH/LD`, `SER_IN` |
+| 3 | Cadena de scan I/O | 6 | `SOUT_DIN`, `SOUT_SCLK`, `SOUT_RCLK`, `SIN_SHLD`, `SIN_SCLK`, `SIN_DOUT` |
 | 4 | Bus SPI | 3 | `SCK`, `MOSI`, `MISO` |
 | 5 | CS del DAC R-2R | 1 | `CS_DAC` |
 | 6 | CS del ADC | 1 | `CS_ADC` |
@@ -56,6 +56,9 @@ SPI. La placa enseña serializando.
 | 11 | Pulsador directo | 1 | `BTN0` (reset / clock manual) |
 | 12 | GPIO libre | 3 | `IO0`, `IO1`, `IO2` a header |
 | | **Total** | **32** | |
+
+> Presupuesto original. En el esquemático la cadena terminó con un clock por lado (6 pines, §4.3) y
+> la reserva de GPIO pasó al Pmod; el pinout final es el del esquemático.
 
 **Clock (1 pin).** La UPduino trae el oscilador de 12 MHz en el pin 41 del header; el jumper R16
 lo lleva a `gpio_20`, pero `gpio_35` es el pin ideal para clock porque permite ubicar el PLL al
@@ -79,18 +82,19 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 |---|---|---|
 | 16 switches SPST + pull-down 10 K | entran a la cadena 165 | 0 |
 | 5 pulsadores (U/D/L/R/C) | cadena 165 | 0 |
-| DIP 2 bits (selector de clock lento) | cadena 165 | 0 |
+| DIP 2 bits de uso general (p. ej. selector de clock lento) | cadena 165 | 0 |
 | Encoder rotativo (A/B/SW) | cadena 165 | 0 |
-| 16 LEDs + 330 Ω | cadena 595 | 0 |
+| 16 LEDs 0805 (verdes con 4.7 K, amarillos con 1 K, en arrays de 4) | cadena 595 | 0 |
 | Display 4 dígitos 7 seg, ánodo común | cadena 595 | 0 |
-| 4×74HC595 + 4×74HC165 | las cadenas | 5 |
+| 4×74HC595 + 4×74HC165 | las cadenas | 6 |
 | DAC R-2R 8 bits (74HC595 + escalera + opamp) | bus SPI | 1 (CS) |
 | ADC MCP3204 (4 canales, 12 bit) | bus SPI | 1 (CS) |
 | Potenciómetro 10 K | → ADC CH0 | 0 |
-| 8× WS2812B + 74AHCT125 | | 1 |
+| 8× WS2812B + 74AHCT1G125 | | 1 |
+| Buzzer MLT-8530 + AO3400A | header `BUZ`, cable a cualquier pin de J4 | 0 |
 | VGA: escaleras + DB15 | | 11 |
-| CP2102N + USB-C (UART) | | 2 |
-| EEPROM 24LC + bus I²C | | 2 |
+| CH340N + USB-B (UART) | | 2 |
+| EEPROM M24C02 + bus I²C | | 2 |
 | Pulsador con RC + 74HC14 bypasseable | | 1 |
 | Alimentación (ver §6) | | 0 |
 
@@ -107,8 +111,8 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 | Salida WS2812 | JST 3 pines + 5 V | extender tira externa | 0 |
 | Entrada analógica externa | 2 pines o jack | → ADC CH1 | 0 |
 | GPIO libre | 1×4 (3 señales + GND) | reserva de diseño | 3 |
-| Salida DAC | jack 3.5 mm y/o BNC | osciloscopio, parlante activo | 0 |
-| Alimentación | USB-C | ver §6 | 0 |
+| Salida DAC | jack 3.5 mm (line out, acople AC) + ganchos en DAC_OUT y RDAC_OUT | osciloscopio, parlante activo | 0 |
+| Alimentación | USB-B, o 5 V externos por bornera o Molex | ver §6 | 0 |
 
 ---
 
@@ -132,16 +136,19 @@ armar nada); todo lo que amplía el alcance va en conector estándar.
 | 10..7 | filas del teclado matricial (del conector) |
 | 6..5 | encoder A/B |
 | 4 | pulsador del encoder |
-| 3..2 | DIP selector de clock lento |
+| 3..2 | DIP (uso general; p. ej. selector de clock lento) |
 | 1..0 | reserva (test points) |
 
 ### 4.3 Pines y timing
 
-`SCLK` es **compartido** entre las dos cadenas: el 595 desplaza en flanco ascendente de SRCLK y
-el 165 desplaza en flanco ascendente de CLK con SH/LD alto. Es full-duplex, igual que SPI.
+Cada cadena tiene **su propio clock**: `SOUT_SCLK` va a los SRCLK de las 595 y `SIN_SCLK` a los CP
+de las 165. La BSP los mueve juntos (full-duplex, igual que SPI: el 595 desplaza en flanco
+ascendente de SRCLK y el 165 en flanco ascendente de CP con SH/LD alto), pero separados cada
+cadena se puede usar sola: el TP2 maneja las 595 sin tocar las 165. Unirlos liberaría un pin;
+se puede hacer en el gateware (`assign sin_sclk = sout_sclk`) sin cambiar la placa.
 
-- `SER_OUT`, `SCLK`, `RCLK` (latch de salida)
-- `SH/LD`, `SER_IN`
+- Salida: `SOUT_DIN`, `SOUT_SCLK`, `SOUT_RCLK` (latch)
+- Entrada: `SIN_SHLD`, `SIN_SCLK`, `SIN_DOUT`
 - `/OE` del 595 atado a masa (o a `RCLK` invertido si aparece ghosting)
 
 74HC a 3.3 V anda cómodo hasta ~5 MHz. Una vuelta completa de 32 bits a 2 MHz son 16 µs, o sea
@@ -168,8 +175,9 @@ module gb_board_io (
     input  wire [3:0]  digit_sel,
     input  wire [3:0]  key_col,
     // pines físicos
-    output wire ser_out, sclk, rclk, shld,
-    input  wire ser_in
+    output wire sout_din, sout_sclk, sout_rclk,
+    output wire sin_shld, sin_sclk,
+    input  wire sin_dout
 );
 ```
 
@@ -186,8 +194,8 @@ y ve la cadena. Esto es tan importante como el PCB.
 al header de GPIO libre. El Basys 3 usa 4 bits por canal (escalera 4K/2K/1K/510 Ω por canal,
 hoja 2 de su esquemático); acá se usa el mismo principio con un resistor menos por canal.
 
-Los footprints del cuarto resistor por canal **quedan puestos y sin poblar**, por si en una
-revisión futura se liberan pines.
+Los footprints del cuarto resistor por canal **no se pusieron**: con el presupuesto de 32 pines
+no hay forma de liberar los 3 que harían falta, y ocupaban lugar al lado del DB15.
 
 Escalera binaria terminando en los 75 Ω del monitor. Calcular los valores para que el fondo de
 escala dé 0.7 V sobre 75 Ω es un ejercicio de guía directo.
@@ -212,7 +220,9 @@ Dimensionamiento, siguiendo lo que hace el Basys 3 (100 Ω por segmento, PNP en 
 - Con duty 25%: promedio 3.3 mA por segmento
 - Pico por dígito con los 8 segmentos: ~104 mA a través del PNP
 
-Un MMBT3906 (200 mA) queda justo. **Usar MMBT2907A o un P-MOS pequeño**, que además cae menos.
+Ese cálculo ignora la resistencia de salida del 595 a 3.3 V (~50 Ω) y la caída del PNP. Con
+100 Ω el pico real queda en ~7 mA por segmento y ~56 mA por dígito, así que **se usa MMBT3906**
+(200 mA, parte preferida en JLCPCB). Promedio con duty 25%: ~1.7 mA por segmento.
 
 ### 5.3 Teclado matricial: sólo conector
 
@@ -222,8 +232,9 @@ comerciales de 4×4, que traen justamente un flex de 8 vías con ese paso.
 Ventajas sobre montarlo onboard: no ocupa área de PCB, permite usar el teclado del TP3 sin
 modificaciones, y el teclado de membrana es reemplazable y barato.
 
-Las columnas salen de los bits 3..0 de la cadena 595 y las filas entran por los bits 10..7 de la
-cadena 165. Costo en pines de FPGA: cero.
+Las columnas salen de los bits 3..0 de la cadena 595 y las filas entran por los bits 19..16 de la
+cadena 165 (mapa completo de bits en el encabezado de `gateware/bsp/gb_board_io.v`). Costo en
+pines de FPGA: cero.
 
 **A verificar en el esquemático:** los teclados de membrana no traen pull-ups. La cadena 165
 necesita pull-downs de 10 K en las cuatro filas, en la placa.
@@ -233,18 +244,31 @@ necesita pull-downs de 10 K en las cuatro filas, en la placa.
 Los finales piden textualmente *"una FPGA y un DAC paralelo... señal triangular de 100 kHz de
 8 bits signados"*. Un R-2R de 8 bits directo se come 8 pines, así que:
 
-> **74HC595 dedicado + escalera R-2R de 8 bits + buffer con opamp (MCP6002 / TLV9062) + salida a
-> jack 3.5 mm y BNC.** Cuelga del bus SPI con su propio CS (que además hace de RCLK). Actualizar
+> **74HC595 dedicado + escalera R-2R de 8 bits + buffer con MCP6002 + salida a jack 3.5 mm.**
+> El segundo canal del MCP6002 bufferea la entrada de audio del ADC. El 595 del DAC tiene su
+> propio filtro RC (10 Ω + 10 µF) desde 3.3 V, porque su VCC es la referencia de la escalera.
+> Cuelga del bus SPI con su propio CS (que además hace de RCLK). Actualizar
 > son 8 clocks: a 5 MHz eso es 1.6 µs, o sea ~600 kSps. Sobra para el triangular de 100 kHz.
 
 Es un DAC SPI hecho con lógica discreta. Didácticamente vale más que un chip.
 
-**Sobre los bits:** un R-2R de 8 bits con resistores al 1% **no garantiza monotonicidad**. La
-precisión depende del apareamiento de relaciones, no del valor absoluto. Opciones: poblar con
-0.1% (en 0603 no es caro) → 8 bits reales; o poblar con 1% y asumir ~6 bits efectivos.
+**Orden de los bits: el DAC se escribe LSB first.** En la escalera, QA del 595 es el MSB (el nodo
+que va al buffer, U12 pin 3) y QH el LSB (el nodo con la terminación R98+R99 a masa). El 595
+desplaza SER → QA → … → QH, así que el primer bit que entra termina en QH: con SPI MSB first el
+valor sale invertido bit a bit. El driver manda el byte LSB first (o lo invierte antes de mandarlo).
+El MCP3204, en el mismo bus, sigue siendo MSB first: el orden se elige por transacción, según el CS.
 
-En cualquiera de los dos casos, **medir INL y DNL de esa escalera es un TP de laboratorio
-buenísimo** y justifica solo el bloque.
+**Sobre los bits:** un R-2R de 8 bits con resistores al 1% **no garantiza monotonicidad**. La
+precisión depende del apareamiento de relaciones, no del valor absoluto. Por eso la escalera
+(R74–R89, R91–R99) va con **thin film 0.1%** (Yageo RT0603BRD0710KL, C95204). Con 1% el peor
+escalón cae en 127→128, media escala, que es justo el cruce por cero de la salida de audio con
+acople AC. Además, con 0.1% el autotest por CH3 tiene un umbral de pasa/no pasa real
+(DNL > ~0.5 LSB = falla de montaje). Cuesta ~$0.80 por placa más un cargo de extended.
+
+**Medir INL y DNL de esa escalera es un TP de laboratorio buenísimo** y justifica solo el bloque.
+Con 0.1% el error queda en décimas de LSB y lo que limita pasa a ser la resistencia de salida del
+74HC595 (decenas de Ω, distinta por salida y por estado, frente a 20 k por rama). El caso 1% se
+puede mostrar en simulación con tolerancias aleatorias.
 
 ### 5.5 ADC: MCP3204, 4 canales
 
@@ -264,6 +288,10 @@ Autotest de fábrica y ejercicio de laboratorio en el mismo cable.
 
 No hace falta hardware: la UPduino tiene 12 MHz y la división se hace adentro. El bloque físico
 es sólo un **DIP de 2 bits + un pulsador**, ambos en la cadena 165, costo cero en pines.
+
+El DIP y el pulsador son entradas comunes: la función de selector de clock **la define el gateware**
+(`gb_slow_clock`), no la placa. Por eso la serigrafía dice solo `DIP` con el número de bit de cada
+llave, y cualquier otro diseño puede usarlos para lo que quiera. Convención sugerida:
 
 | DIP | Clock del usuario |
 |---|---|
@@ -288,18 +316,41 @@ ahora con hardware real en la mano.
 
 8 en línea + conector para extender tira externa. Necesita:
 
-- Level shifter 3.3 → 5 V (74AHCT125 o SN74LVC1T45): obligatorio, no opcional
+- Level shifter 3.3 → 5 V (74AHCT1G125): obligatorio, no opcional
 - 330 Ω en serie en DIN
-- 470–1000 µF de bulk en el riel de 5 V
+- Bulk de 470 µF + 1 Ω (C40, R113) **no poblado (DNP)**, con el footprint en la placa. El rebote LC al
+  enchufar ya queda amortiguado por la resistencia del cable y del PTC (~0,6 Ω frente a ~0,2 Ω de
+  impedancia característica), y con el brillo limitado los pulsos de los LED los cubren los 10 µF de cada
+  punta de la cadena y los 100 nF por LED. Sin el bulk, la placa respeta el límite de 10 µF de USB al
+  conectar. Si en las pruebas aparece caída o rebote, se sueldan a mano. Para la rev B: load switch con
+  arranque suave y bulk sin resistencia junto a los LEDs
+- Brillo máximo limitado en la BSP (~25%): 8 LEDs en blanco pleno son ~480 mA, casi todo lo que
+  da un puerto USB 2.0. El PTC de 750 mA protege si alguien saltea el límite
 
 El protocolo NRZ de 800 kbps es un ejercicio de timing y FSM excelente, y visualmente paga.
 
 ### 5.9 UART
 
-CP2102N o CH340 + USB-C propio. Consola serie de la FPGA a la PC. Es el periférico que más
+CH340N + USB-B propio. El USB-B aguanta mejor que un USB-C el uso de decenas de alumnos, y el
+CH340N es barato y tiene drivers en todos lados. Consola serie de la FPGA a la PC. Es el periférico que más
 proyectos habilita y el mejor mecanismo de debug que van a tener.
 
 **No intentar multiplexar el FT232H de la UPduino:** está en modo MPSSE para programar.
+
+### 5.9b Buzzer
+
+Buzzer magnético pasivo MLT-8530 (LS1) desde +3V3, con AO3400A low-side (Q5), 1N4148W de flyback (D18)
+y pulldown de 100 k en el gate (R116): es el mismo circuito que pdpsu. No tiene un pin propio, porque
+el presupuesto de pines está en 32/32. El gate sale al header J13 (`BUZ` / `GND`), junto al buzzer, y
+se maneja con un cable Dupont desde cualquier pin del header del analizador (J4). **Por convención,
+la BSP usa P4 (`PMOD_4`)**, y cada kit trae un cable hembra-hembra corto para eso. Sin cable el buzzer
+queda mudo por el pulldown, y el Pmod queda entero para quien lo necesite.
+
+Ejercicio natural de la guía 4: un divisor de clock que alterna el pin (la resonancia del MLT-8530
+está en ~2,7 kHz), y después melodías con una FSM.
+
+> Se descartó un jumper fijo a `PMOD_4`: la pista tenía que cruzar ~65 mm por debajo del teclado y
+> del display, y la zona por donde pasa `PMOD_4` es un bus de ~20 pistas en F.Cu.
 
 ### 5.10 Descartados
 
@@ -329,15 +380,23 @@ conmutación acoplado al riel analógico), más barato, y no necesita inductor n
 9 V disiparía (9 − 3.3) × 0.4 A ≈ 2.3 W en el regulador, que es inviable en encapsulado SMD.
 Con 5 V la caída es (5 − 3.3) × 0.4 A ≈ 0.7 W, manejable en SOT-223 o DPAK con pour de cobre.
 
-Por eso: **entrada única por USB-C a 5 V. Sin jack de alimentación.** Menos formas de que un
-alumno queme la placa.
+Por eso: **entrada de 5 V por USB-B, o 5 V externos por bornera o Molex** (con Schottky para que
+no se peleen con el USB). **Sin jack de 9–12 V.** Menos formas de que un alumno queme la placa.
 
 ```
-USB-C (5 V)
-  → PTC + protección de polaridad inversa (P-MOSFET)
+USB-B (5 V) ─────────────┐
+5 V externo → Schottky ──┴→ PTC 750 mA → TVS 5 V → ferrite
   → riel 5 V   (WS2812, level shifters)
-  → LDO ≥1 A, SOT-223/DPAK con pour → riel 3.3 V   (74HC, DAC, ADC, periféricos)
+  → AMS1117-3.3 (1 A, SOT-223 con pour) → riel 3.3 V   (74HC, 595 del DAC vía RC, periféricos)
+  → ferrite propia → AP2112K-3.3 dedicado → riel 3.3 V_ANA   (ADC, opamp)
 ```
+
+La rama del LDO analógico sale de la entrada de 5 V por su propia ferrite (net `+5V_ANA`), así no
+comparte pista con la cadena de WS2812 y no ve sus picos de corriente.
+
+El LDO aparte para el riel analógico cuesta centavos y saca del ADC los escalones de carga
+digital (LEDs, display, FPGA) que el regulador principal no filtra. Reemplaza a la ferrite que
+había entre los dos rieles, que además podía resonar con los cerámicos.
 
 **Presupuesto estimado del riel de 3.3 V:** 16 LEDs (~80 mA), display multiplexado (~100 mA
 pico, ~26 mA promedio), 8×74HC (~10 mA), CP2102N (~20 mA), DAC + ADC + opamp (~30 mA). Total
@@ -358,7 +417,7 @@ pico, ~26 mA promedio), 8×74HC (~10 mA), CP2102N (~20 mA), DAC + ADC + opamp (~
 ### 6.3 Agregados
 
 - Llave de encendido general
-- LED indicador por riel (5 V y 3.3 V)
+- LED indicador por riel (5 V, 3.3 V y 3.3 V_ANA)
 - **Shunt de sensado + test points en el riel de 3.3 V**, para que puedan medir cuánto consume su
   diseño. Conecta directo con los criterios eléctricos que ya se evalúan en el TP3
 - Bulk de 100 µF por riel, 100 nF local por integrado
@@ -392,8 +451,15 @@ que la FPGA no puede dar.
   de KiCad del repo, no estimarlo.**
 - 4 capas con plano de masa sólido. Con VGA a 25 MHz y clock de 12 MHz dos capas con pour anda,
   pero la diferencia de precio en JLCPCB ya no justifica el riesgo.
-- SMD ensamblado en fábrica (escaleras R-2R apareadas, level shifters, CP2102N); through-hole
-  para switches, pulsadores y LEDs, que es lo que se rompe y se reemplaza.
+- SMD ensamblado en JLCPCB, LEDs incluidos (0805, más fáciles de ver que 0603). Se
+  prioriza la lista *basic* de JLC; cada parte *extended* suma un cargo fijo, así que se repiten
+  partes donde se puede (los dos jacks son el mismo PJ-320A). Through-hole para switches,
+  pulsadores y conectores, que es lo que se rompe y se reemplaza. Excepción: dos SMD
+  *extended* grandes y no críticos van a mano con lo THT para ahorrar el cargo (buzzer LS1 y
+  PTC TH1 1206; sin TH1 no llega el VBUS del USB).
+- Carcasas de USB y VGA directo a GND (R23/R112 de 0 Ω), como en Arduino o Basys 3. El RC
+  1M ∥ 1 nF de chasis solo sirve con gabinete metálico a tierra, y las masas de PC y monitor
+  ya se unen por los pines GND. C4/C39 quedan DNP con su footprint por si la rev B lo quiere.
 - Serigrafía con el nombre de cada señal al lado de cada conector, como hace bien el Basys 3.
   `GATEBENCH rev.A` + fecha + QR al repo. Patas de goma (el Basys 3 tiene F1–F4 para eso).
 
@@ -417,10 +483,17 @@ El PCB es la mitad del trabajo. Lo que hace que la placa se use:
 
 | # | Decisión | Elegido | Razón |
 |---|---|---|---|
-| 1 | Profundidad de color VGA | **3-3-3** | 512 colores alcanzan para el UP5K; libera 3 GPIO de reserva. Footprints del 4º resistor puestos sin poblar |
+| 1 | Profundidad de color VGA | **3-3-3** | 512 colores alcanzan para el UP5K; libera 3 GPIO de reserva. Sin footprints del 4º resistor |
 | 2 | Teclado matricial | **Sólo conector 1×8** | Compatible con membranas comerciales 4×4 y con la placa del TP3. No ocupa área |
 | 3 | Cantidad de dígitos | **4** | Mínimo del TP3, y coincide con el Basys 3 (KW4-281ASB, ánodos A1–A4) |
 | 4 | Regulador 3.3 V | **LDO** | Más silencioso para ADC/DAC, más barato, sin inductor. **Fuerza entrada de 5 V únicamente** |
+| 5 | LDOs | **AMS1117-3.3 + AP2112K-3.3 para el riel analógico** | AMS1117 es basic en JLC y aguanta 1 A en SOT-223; el AP2112K separa el ADC de la carga digital |
+| 6 | UART y USB | **CH340N + USB-B** | Barato, drivers en todos lados, conector robusto |
+| 7 | Alimentación | **USB-B o 5 V externos (bornera/Molex)** | La entrada externa sirve para demos sin PC; sigue siendo 5 V por el LDO |
+| 8 | LEDs | **SMD 0805, ensamblados en JLC** | Los tres colores son basic en 0805; resistencias elegidas para vista directa a 3.3 V |
+| 9 | PNP del display | **MMBT3906** | Alcanza con la corriente real (~56 mA por dígito) y es preferida en JLC |
+| 10 | WS2812 | **8 + salida encadenable** | Brillo limitado en la BSP para no pasar los 500 mA de un USB; bulk de 470 µF previsto pero no poblado |
+| 11 | Salida del DAC | **Jack 3.5 mm line out, sin BNC** | Mismo PJ-320A que la entrada (una sola parte extended); los ganchos sirven para el osciloscopio |
 
 ### Pendiente
 

@@ -7,14 +7,14 @@ module gb_board_io_tb;
     reg clk = 0, rst = 1;
     always #41.667 clk = ~clk;          // 12 MHz
 
-    wire [15:0] sw; wire [4:0] btn; wire [3:0] key_row; wire [1:0] enc, dip; wire enc_sw;
+    wire [15:0] sw; wire [4:0] btn; wire [3:0] key_row; wire [1:0] enc, dip, ext; wire enc_sw;
     reg  [15:0] led = 0; reg [7:0] seg = 0; reg [3:0] digit_sel = 0, key_col = 0;
     wire sout_din, sout_sclk, sout_rclk, sin_shld, sin_sclk;
     wire sin_dout;
 
     gb_board_io dut (
         .clk(clk), .rst(rst),
-        .sw(sw), .btn(btn), .key_row(key_row), .enc(enc), .enc_sw(enc_sw), .dip(dip),
+        .sw(sw), .btn(btn), .key_row(key_row), .enc(enc), .enc_sw(enc_sw), .dip(dip), .ext(ext),
         .led(led), .seg(seg), .digit_sel(digit_sel), .key_col(key_col),
         .sout_din(sout_din), .sout_sclk(sout_sclk), .sout_rclk(sout_rclk),
         .sin_shld(sin_shld), .sin_sclk(sin_sclk), .sin_dout(sin_dout)
@@ -40,20 +40,30 @@ module gb_board_io_tb;
         end
     endtask
 
+    // Expected chain images, written from the schematic's bit map (see gb_board_io.v header).
+    function [31:0] out_img(input [15:0] l, input [7:0] s, input [3:0] ds, input [3:0] kc);
+        out_img = {l, ~s[0], ~s[1], ~s[2], ~s[3], ~s[4], ~s[5], ~s[6], ~s[7], ~ds, kc};
+    endfunction
+    function [31:0] in_user(input [31:0] dd);   // what the ports should show for 165 image dd
+        in_user = {dd[15:0], dd[19:16], dd[21:20], dd[22], dd[25:24],
+                   dd[26], dd[27], dd[28], dd[29], dd[30], dd[31], dd[23]};
+    endfunction
+
     localparam FRAME = 66 * 4 * 83.333;
     initial begin
         #200 rst = 0;
-        // Pattern 1
+        // Pattern 1 (seg 8'h3F = digit "0": A..F on, G and DP off)
         led = 16'hA55A; seg = 8'h3F; digit_sel = 4'b0100; key_col = 4'b0010;
-        d = {16'hBEEF, 5'b10110, 4'b1001, 2'b01, 1'b1, 2'b10, 2'b00};
+        d = 32'hC3A5_BEEF;
         #(3 * FRAME);
-        check(q, {16'hA55A, ~8'h3F, ~4'b0100, 4'b0010}, "out chain");
-        check({sw, btn, key_row, enc, enc_sw, dip}, d[31:2], "in chain");
+        check(q, out_img(led, seg, digit_sel, key_col), "out chain");
+        check(q[15:8], 8'b0000_0011, "seg A..F low");
+        check({sw, key_row, enc, enc_sw, ext, btn, dip}, in_user(d), "in chain");
         // Pattern 2: every bit flips
         led = ~led; seg = ~seg; digit_sel = ~digit_sel; key_col = ~key_col; d = ~d;
         #(3 * FRAME);
-        check(q, {~16'hA55A, 8'h3F, 4'b0100, ~4'b0010}, "out chain 2");
-        check({sw, btn, key_row, enc, enc_sw, dip}, d[31:2], "in chain 2");
+        check(q, out_img(led, seg, digit_sel, key_col), "out chain 2");
+        check({sw, key_row, enc, enc_sw, ext, btn, dip}, in_user(d), "in chain 2");
         if (errors == 0) $display("PASS");
         else $display("FAIL (%0d)", errors);
         $finish;
